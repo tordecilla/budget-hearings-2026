@@ -1,0 +1,3184 @@
+{
+  "hearing": {
+    "hearing_id": 112,
+    "title": "Senate Plenary: FY 2027 General Appropriations Bill Part 2 - November 27, 2026",
+    "hearing_date": "2026-11-27",
+    "official_url": "https://www.youtube.com/watch?v=bU5kDyW1kDQ"
+  },
+  "digest_url": "https://tordecilla.github.io/budget-hearings-2026/digests/h112/",
+  "notice": "AI-assisted working draft. AI can make errors. Always verify consequential interpretations and wording against the cited transcript and official video.",
+  "at_a_glance": [
+    {
+      "label": "CHED: student funding, faculty capacity and curriculum review",
+      "text": "Senator Paolo Benigno \"Bam\" Aquino IV asked about scholarship access and future student awards. Senator Joel Villanueva clarified that the Tertiary Education Subsidy (TES) and Presidential Merit Scholarship Program (PMSP) together faced a funding need, and members discussed seeking support through the Higher Education Development Fund. Senator Pia S. Cayetano pressed on allied-health programs, faculty coordination, Smart Campus reporting and research outputs. Senator Robinhood C. Padilla asked about Philippine history in the curriculum; Villanueva reported that consultations were complete, an academic report had been submitted for discussion, and a national summit was planned, with a commitment to invite Padilla and history experts.",
+      "citations": []
+    },
+    {
+      "label": "DMW and OWWA: household-worker protections and unresolved cases",
+      "text": "Senator Risa Hontiveros pressed the Department of Migrant Workers (DMW) and Overseas Workers Welfare Administration (OWWA) on household-service-worker wage protections, Filipino-language contracts, recruitment monitoring and legal assistance. Senator Joel Villanueva described stronger screening and monitoring, targets for new bilateral labor agreements and plans to improve assistance processing. On seafarer bond requirements, he said implementation authority rested with the Department of Labor and Employment and the National Labor Relations Commission, while DMW would recommend suspension. He also said reports about Filipino workers in Ukraine were still being verified.",
+      "citations": []
+    },
+    {
+      "label": "DPWH: distribution, documentation and project accountability",
+      "text": "Senator Panfilo \"Ping\" M. Lacson questioned the distribution of multi-purpose buildings, documentation for projects and reported potential duplicate funding, including examples involving local government support. Sponsor Senator Joseph Victor \"JV\" G. Ejercito described documentary and completion checks and relayed a commitment to review geographic distribution and provide more specific project descriptions. On Senator Robinhood C. Padilla's allegation of a payment demand tied to the North Luzon East Expressway, Senate President Sherwin \"Win\" T. Gatchalian approved referral to the Senate Blue Ribbon Committee as primary and Public Works Committee as secondary; Gatchalian also reported DPWH's agreement to an internal investigation and project-file review.",
+      "citations": []
+    },
+    {
+      "label": "Congress: staff recognition and conditional relocation planning",
+      "text": "Senators recognized Senate and Congress staff for their extended work during budget and impeachment proceedings. Majority Leader Senator Juan Miguel \"Migz\" F. Zubiri asked whether a modest addition could be considered for a possible move to a new Senate building. Ejercito supported preparing a contingency fund if needed, subject to Senate President Gatchalian's direction.",
+      "citations": []
+    },
+    {
+      "label": "Closing business: House Bill No. 10858 and adjournment",
+      "text": "The Senate closed interpellation on House Bill No. 10858 but suspended consideration of the bill. Senate President Gatchalian then adjourned the session until 3:00 p.m. on December 4, 2026, unless otherwise advised.",
+      "citations": []
+    }
+  ],
+  "method_note": "The overview keeps FY2027 recommendations, NEP and House comparisons, and FY2026 GAA references distinct as stated in the hearing. It attributes allegations and answers to their speakers and distinguishes proposals, referrals and floor dispositions.",
+  "sections": [
+    {
+      "key": "budget-summary",
+      "label": "Agency budget proposals",
+      "items": [
+        {
+          "label": "Department of Information and Communications Technology and attached agencies",
+          "text": "The DICT continuation ended with the Department and its attached agencies' budgets deemed submitted. No allocation total was stated in Part 2.",
+          "citations": [
+            {
+              "stable_id": "asr-000093",
+              "start_seconds": 840.78,
+              "clock": "00:14:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000093"
+            },
+            {
+              "stable_id": "asr-000096",
+              "start_seconds": 864.88,
+              "clock": "00:14:24",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000096"
+            }
+          ]
+        },
+        {
+          "label": "Commission on Higher Education and State Universities and Colleges",
+          "text": "The FY2027 Senate Committee recommendation for the Commission on Higher Education (CHED) was PHP38.82 billion, PHP8.70 billion below the FY2026 General Appropriations Act (GAA) and PHP4.22 billion above the FY2027 National Expenditure Program (NEP). The recommendation for State Universities and Colleges (SUCs) was PHP138.30 billion in new appropriations, PHP394.7 million above the FY2026 GAA. Original agency request totals were not stated.",
+          "citations": [
+            {
+              "stable_id": "asr-000128",
+              "start_seconds": 1336.1399999999999,
+              "clock": "00:22:16",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000128"
+            },
+            {
+              "stable_id": "asr-000129",
+              "start_seconds": 1347.8600000000001,
+              "clock": "00:22:27",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000129"
+            },
+            {
+              "stable_id": "asr-000130",
+              "start_seconds": 1353.22,
+              "clock": "00:22:33",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000130"
+            },
+            {
+              "stable_id": "asr-000150",
+              "start_seconds": 1517.1,
+              "clock": "00:25:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000150"
+            },
+            {
+              "stable_id": "asr-000151",
+              "start_seconds": 1525.98,
+              "clock": "00:25:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000151"
+            },
+            {
+              "stable_id": "asr-000152",
+              "start_seconds": 1530.1,
+              "clock": "00:25:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000152"
+            },
+            {
+              "stable_id": "asr-000149",
+              "start_seconds": 1506.72,
+              "clock": "00:25:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000149"
+            }
+          ]
+        },
+        {
+          "label": "Department of Migrant Workers and Overseas Workers Welfare Administration",
+          "text": "The FY2027 Senate Committee Report stated a PHP12.835 billion total expenditure program for the Department of Migrant Workers (DMW) and Overseas Workers Welfare Administration (OWWA), comprising PHP11.895 billion in new appropriations and PHP939.9 million in automatic appropriations. The combined new appropriations were reported as PHP874 million above the FY2026 GAA and PHP969.3 million above the House-approved budget; no separate NEP comparison was stated. An original agency request total was not stated.",
+          "citations": [
+            {
+              "stable_id": "asr-001082",
+              "start_seconds": 5830.5,
+              "clock": "01:37:10",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001082"
+            },
+            {
+              "stable_id": "asr-001083",
+              "start_seconds": 5832.12,
+              "clock": "01:37:12",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001083"
+            },
+            {
+              "stable_id": "asr-001084",
+              "start_seconds": 5834.08,
+              "clock": "01:37:14",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001084"
+            },
+            {
+              "stable_id": "asr-001085",
+              "start_seconds": 5834.86,
+              "clock": "01:37:14",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001085"
+            },
+            {
+              "stable_id": "asr-001086",
+              "start_seconds": 5838.06,
+              "clock": "01:37:18",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001086"
+            },
+            {
+              "stable_id": "asr-001087",
+              "start_seconds": 5839.34,
+              "clock": "01:37:19",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001087"
+            },
+            {
+              "stable_id": "asr-001088",
+              "start_seconds": 5843.3,
+              "clock": "01:37:23",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001088"
+            },
+            {
+              "stable_id": "asr-001089",
+              "start_seconds": 5845.82,
+              "clock": "01:37:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001089"
+            },
+            {
+              "stable_id": "asr-001090",
+              "start_seconds": 5847.44,
+              "clock": "01:37:27",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001090"
+            },
+            {
+              "stable_id": "asr-001092",
+              "start_seconds": 5850.0,
+              "clock": "01:37:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001092"
+            },
+            {
+              "stable_id": "asr-001100",
+              "start_seconds": 5865.56,
+              "clock": "01:37:45",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001100"
+            },
+            {
+              "stable_id": "asr-001101",
+              "start_seconds": 5868.3,
+              "clock": "01:37:48",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001101"
+            },
+            {
+              "stable_id": "asr-001102",
+              "start_seconds": 5870.02,
+              "clock": "01:37:50",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001102"
+            },
+            {
+              "stable_id": "asr-001103",
+              "start_seconds": 5871.2,
+              "clock": "01:37:51",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001103"
+            },
+            {
+              "stable_id": "asr-001104",
+              "start_seconds": 5873.68,
+              "clock": "01:37:53",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001104"
+            },
+            {
+              "stable_id": "asr-001099",
+              "start_seconds": 5864.38,
+              "clock": "01:37:44",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001099"
+            }
+          ]
+        },
+        {
+          "label": "Department of Public Works and Highways",
+          "text": "For FY2027, the proposed Department of Public Works and Highways (DPWH) new appropriations were PHP587,902,738,000. Senator Panfilo \"Ping\" M. Lacson described the Senate Committee recommendation as PHP66.2 billion below the House bill and PHP54.71 billion below the NEP. The sponsor had earlier cited a rounded NEP figure of about PHP643 billion. No exact NEP total or original Department of Budget and Management (DBM) request total was stated.",
+          "citations": [
+            {
+              "stable_id": "asr-001405-split-2",
+              "start_seconds": 8357.08,
+              "clock": "02:19:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001405-split-2"
+            },
+            {
+              "stable_id": "asr-001406",
+              "start_seconds": 8370.0,
+              "clock": "02:19:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001406"
+            },
+            {
+              "stable_id": "asr-001554",
+              "start_seconds": 9344.74,
+              "clock": "02:35:44",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001554"
+            },
+            {
+              "stable_id": "asr-001555",
+              "start_seconds": 9351.9,
+              "clock": "02:35:51",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001555"
+            },
+            {
+              "stable_id": "asr-002080",
+              "start_seconds": 10472.96,
+              "clock": "02:54:32",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002080"
+            },
+            {
+              "stable_id": "asr-002081",
+              "start_seconds": 10477.44,
+              "clock": "02:54:37",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002081"
+            },
+            {
+              "stable_id": "asr-002082",
+              "start_seconds": 10479.48,
+              "clock": "02:54:39",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002082"
+            },
+            {
+              "stable_id": "asr-002083",
+              "start_seconds": 10482.86,
+              "clock": "02:54:42",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002083"
+            },
+            {
+              "stable_id": "asr-002084",
+              "start_seconds": 10487.08,
+              "clock": "02:54:47",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002084"
+            },
+            {
+              "stable_id": "asr-002085",
+              "start_seconds": 10489.88,
+              "clock": "02:54:49",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002085"
+            }
+          ]
+        },
+        {
+          "label": "Congress of the Philippines",
+          "text": "Senator Joseph Victor \"JV\" G. Ejercito stated PHP30,609,551,000 in recommended new appropriations for the proposed FY2027 Congress of the Philippines budget. The presentation did not state a separate original request or comparable NEP total.",
+          "citations": [
+            {
+              "stable_id": "asr-002864",
+              "start_seconds": 13868.38,
+              "clock": "03:51:08",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002864"
+            },
+            {
+              "stable_id": "asr-002865",
+              "start_seconds": 13874.38,
+              "clock": "03:51:14",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002865"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "budget-commission-on-higher-education-and-state-universities-and-co",
+      "label": "Commission on Higher Education and State Universities and Colleges budget",
+      "items": [
+        {
+          "label": "CHED UAQTEA and Senate additions over House GAB",
+          "text": "Senator Joel Villanueva said PHP29.89 billion of the Commission on Higher Education (CHED) Senate-recommended amount was for the Universal Access to Quality Tertiary Education (UAQTEA) program, covering the Tertiary Education Subsidy (TES) and free higher education at CHED-recognized local universities and colleges. The Committee recommended PHP350.94 million in additions over the House General Appropriations Bill (GAB): PHP250 million additional for the medical-school SEED Fund, bringing that fund to PHP400 million; PHP100 million for Related Learning Experience (RLE) support for allied-health students' required clinical training; and PHP940,000 for standards and monitoring under the Expanded Tertiary Education Equivalency and Accreditation Program (ETEEAP) and related programs.",
+          "citations": [
+            {
+              "stable_id": "asr-000131",
+              "start_seconds": 1376.22,
+              "clock": "00:22:56",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000131"
+            },
+            {
+              "stable_id": "asr-000132",
+              "start_seconds": 1377.8600000000001,
+              "clock": "00:22:57",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000132"
+            },
+            {
+              "stable_id": "asr-000133",
+              "start_seconds": 1390.06,
+              "clock": "00:23:10",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000133"
+            },
+            {
+              "stable_id": "asr-000136",
+              "start_seconds": 1407.8600000000001,
+              "clock": "00:23:27",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000136"
+            },
+            {
+              "stable_id": "asr-000137",
+              "start_seconds": 1418.02,
+              "clock": "00:23:38",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000137"
+            },
+            {
+              "stable_id": "asr-000138",
+              "start_seconds": 1426.5,
+              "clock": "00:23:46",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000138"
+            },
+            {
+              "stable_id": "asr-000139",
+              "start_seconds": 1435.94,
+              "clock": "00:23:55",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000139"
+            },
+            {
+              "stable_id": "asr-000140",
+              "start_seconds": 1446.04,
+              "clock": "00:24:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000140"
+            }
+          ]
+        },
+        {
+          "label": "SUC Smart Campus 2.0 recommendation",
+          "text": "For the State Universities and Colleges (SUCs), Villanueva said the Committee recommended PHP855 million for Smart Campus 2.0, or at least PHP7.5 million for each of 114 SUCs, to improve connectivity, modernize classrooms and digital-learning systems, and strengthen cybersecurity.",
+          "citations": [
+            {
+              "stable_id": "asr-000164",
+              "start_seconds": 1594.32,
+              "clock": "00:26:34",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000164"
+            },
+            {
+              "stable_id": "asr-000165",
+              "start_seconds": 1604.24,
+              "clock": "00:26:44",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000165"
+            }
+          ]
+        },
+        {
+          "label": "SUC campus, research, health-facility and staffing additions",
+          "text": "Villanueva listed further Committee-recommended projects: PHP300 million for engineering and academic buildings at the Polytechnic University of the Philippines (PUP); PHP223 million for four academic buildings at Eastern Samar State University (ESSU); nearly PHP150 million to complete the five-story research and academic facility at the institution identified as BSU; PHP60 million for Mindanao State University (MSU) in General Santos and Marawi; PHP300 million for a Resilience Institute building at University of the Philippines Diliman (UP Diliman); PHP60 million for academic, fisheries and marine-research facilities in Capiz; PHP50 million for a School of Medicine at University of the Philippines Mindanao (UP Mindanao); and PHP24.2 million for additional personnel in the Philippine General Hospital (PGH) Division of Developmental and Behavioral Pediatrics.",
+          "citations": [
+            {
+              "stable_id": "asr-000167",
+              "start_seconds": 1613.4,
+              "clock": "00:26:53",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000167"
+            },
+            {
+              "stable_id": "asr-000168",
+              "start_seconds": 1618.8400000000001,
+              "clock": "00:26:58",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000168"
+            },
+            {
+              "stable_id": "asr-000169",
+              "start_seconds": 1623.9,
+              "clock": "00:27:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000169"
+            },
+            {
+              "stable_id": "asr-000170",
+              "start_seconds": 1626.88,
+              "clock": "00:27:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000170"
+            },
+            {
+              "stable_id": "asr-000171",
+              "start_seconds": 1632.76,
+              "clock": "00:27:12",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000171"
+            },
+            {
+              "stable_id": "asr-000172",
+              "start_seconds": 1641.1399999999999,
+              "clock": "00:27:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000172"
+            },
+            {
+              "stable_id": "asr-000173",
+              "start_seconds": 1643.4,
+              "clock": "00:27:23",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000173"
+            },
+            {
+              "stable_id": "asr-000174",
+              "start_seconds": 1647.44,
+              "clock": "00:27:27",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000174"
+            },
+            {
+              "stable_id": "asr-000175",
+              "start_seconds": 1651.6599999999999,
+              "clock": "00:27:31",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000175"
+            },
+            {
+              "stable_id": "asr-000176",
+              "start_seconds": 1657.78,
+              "clock": "00:27:37",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000176"
+            },
+            {
+              "stable_id": "asr-000177",
+              "start_seconds": 1661.42,
+              "clock": "00:27:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000177"
+            },
+            {
+              "stable_id": "asr-000178",
+              "start_seconds": 1669.1999999999998,
+              "clock": "00:27:49",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000178"
+            }
+          ]
+        },
+        {
+          "label": "Allied-health training and Related Learning Experience support",
+          "text": "Cayetano pressed the Commission on Higher Education (CHED) and State Universities and Colleges (SUCs) to expand allied-health programs beyond medicine and nursing. Villanueva cited scholarship and support programs for doctors, medical technologists, pharmacists, allied-health students and medical students in SUCs. He described the committee's Related Learning Experience (RLE) support for allied-health students' mandatory clinical training. He also said CHED would look to the Higher Education Development Fund for dentistry and radiologic-technology needs. Cayetano said Senate committees could not add personal-services positions at that stage and urged the Department of Health (DOH) and SUCs to line up faculty requests with the Department of Budget and Management (DBM) ahead of Senate deliberations, so later committee additions could support infrastructure and equipment.",
+          "citations": [
+            {
+              "stable_id": "asr-000203",
+              "start_seconds": 1770.04,
+              "clock": "00:29:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000203"
+            },
+            {
+              "stable_id": "asr-000295",
+              "start_seconds": 2073.38,
+              "clock": "00:34:33",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000295"
+            },
+            {
+              "stable_id": "asr-000310",
+              "start_seconds": 2108.84,
+              "clock": "00:35:08",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000310"
+            },
+            {
+              "stable_id": "asr-000314",
+              "start_seconds": 2133.46,
+              "clock": "00:35:33",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000314"
+            },
+            {
+              "stable_id": "asr-000341",
+              "start_seconds": 2283.24,
+              "clock": "00:38:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000341"
+            }
+          ]
+        },
+        {
+          "label": "Tertiary Education Subsidy shortfall and student awards",
+          "text": "Senator Pia S. Cayetano cited a current-year PHP4.2 billion Tertiary Education Subsidy (TES) shortfall affecting 70,471 students. She recalled earlier TES support of PHP60,000 per private-college student and PHP40,000 per public-college student per school year, later reduced to PHP20,000 for both sectors; she said the current levels were PHP27,000 for private-college students and PHP20,000 for public-college students. She asked whether new students would be covered without reducing continuing students' support as they reached more expensive laboratory years. Senator Joel Villanueva estimated about 70,000 continuing scholars and 177,000 new entrants, and said at least PHP4.5 billion was needed. He said about PHP2 billion had been identified, leaving another PHP2.5 billion to find, excluding the Presidential Merit Scholarship Program. He said Senate members were committed to helping both continuing and new beneficiaries. For new TES beneficiaries in the technical-vocational sector, Villanueva said there was no funding and Secretary Benitez would look for it.",
+          "citations": [
+            {
+              "stable_id": "asr-000351",
+              "start_seconds": 2324.0,
+              "clock": "00:38:44",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000351"
+            },
+            {
+              "stable_id": "asr-000355",
+              "start_seconds": 2340.82,
+              "clock": "00:39:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000355"
+            },
+            {
+              "stable_id": "asr-000356",
+              "start_seconds": 2347.24,
+              "clock": "00:39:07",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000356"
+            },
+            {
+              "stable_id": "asr-000357",
+              "start_seconds": 2352.3,
+              "clock": "00:39:12",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000357"
+            },
+            {
+              "stable_id": "asr-000360",
+              "start_seconds": 2365.7,
+              "clock": "00:39:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000360"
+            },
+            {
+              "stable_id": "asr-000361",
+              "start_seconds": 2374.36,
+              "clock": "00:39:34",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000361"
+            },
+            {
+              "stable_id": "asr-000370",
+              "start_seconds": 2395.04,
+              "clock": "00:39:55",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000370"
+            },
+            {
+              "stable_id": "asr-000378",
+              "start_seconds": 2425.04,
+              "clock": "00:40:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000378"
+            },
+            {
+              "stable_id": "asr-000379",
+              "start_seconds": 2430.08,
+              "clock": "00:40:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000379"
+            },
+            {
+              "stable_id": "asr-000381",
+              "start_seconds": 2438.1,
+              "clock": "00:40:38",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000381"
+            },
+            {
+              "stable_id": "asr-000382",
+              "start_seconds": 2442.46,
+              "clock": "00:40:42",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000382"
+            },
+            {
+              "stable_id": "asr-000386",
+              "start_seconds": 2459.98,
+              "clock": "00:40:59",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000386"
+            },
+            {
+              "stable_id": "asr-000394",
+              "start_seconds": 2489.76,
+              "clock": "00:41:29",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000394"
+            },
+            {
+              "stable_id": "asr-000395",
+              "start_seconds": 2496.96,
+              "clock": "00:41:36",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000395"
+            },
+            {
+              "stable_id": "asr-000398",
+              "start_seconds": 2514.84,
+              "clock": "00:41:54",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000398"
+            },
+            {
+              "stable_id": "asr-000403",
+              "start_seconds": 2544.84,
+              "clock": "00:42:24",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000403"
+            },
+            {
+              "stable_id": "asr-000404",
+              "start_seconds": 2546.42,
+              "clock": "00:42:26",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000404"
+            },
+            {
+              "stable_id": "asr-000405",
+              "start_seconds": 2549.36,
+              "clock": "00:42:29",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000405"
+            },
+            {
+              "stable_id": "asr-000409",
+              "start_seconds": 2574.84,
+              "clock": "00:42:54",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000409"
+            },
+            {
+              "stable_id": "asr-000410",
+              "start_seconds": 2583.02,
+              "clock": "00:43:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000410"
+            },
+            {
+              "stable_id": "asr-000411",
+              "start_seconds": 2595.92,
+              "clock": "00:43:15",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000411"
+            },
+            {
+              "stable_id": "asr-000413",
+              "start_seconds": 2604.32,
+              "clock": "00:43:24",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000413"
+            },
+            {
+              "stable_id": "asr-000414",
+              "start_seconds": 2612.32,
+              "clock": "00:43:32",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000414"
+            },
+            {
+              "stable_id": "asr-000416",
+              "start_seconds": 2622.26,
+              "clock": "00:43:42",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000416"
+            },
+            {
+              "stable_id": "asr-000290",
+              "start_seconds": 2038.58,
+              "clock": "00:33:58",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000290"
+            },
+            {
+              "stable_id": "asr-000291",
+              "start_seconds": 2044.3,
+              "clock": "00:34:04",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000291"
+            },
+            {
+              "stable_id": "asr-000292",
+              "start_seconds": 2050.5,
+              "clock": "00:34:10",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000292"
+            }
+          ]
+        },
+        {
+          "label": "Smart Campus 2.0 and SUC technology oversight",
+          "text": "Explaining Smart Campus 2.0, Villanueva said the original plan was PHP10 million per SUC, but fiscal space reduced the allocation to PHP7.5 million for each of 114 SUCs. He said the funding would support ICT infrastructure, smart classrooms, campus connectivity, learning-management systems, cybersecurity and technology-enabled services. Each SUC was to use its approved Information Systems Strategic Plan (ISSP) and comply with budget, procurement and audit rules. Cayetano asked what the campuses were doing with artificial intelligence (AI); Villanueva and Philippine Association of State Universities and Colleges (PASUC) President Tirso Ronquillo, committed to submit the requested information.",
+          "citations": [
+            {
+              "stable_id": "asr-000572",
+              "start_seconds": 3621.84,
+              "clock": "01:00:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000572"
+            },
+            {
+              "stable_id": "asr-000594",
+              "start_seconds": 3666.22,
+              "clock": "01:01:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000594"
+            },
+            {
+              "stable_id": "asr-000595",
+              "start_seconds": 3668.7,
+              "clock": "01:01:08",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000595"
+            },
+            {
+              "stable_id": "asr-000596",
+              "start_seconds": 3671.66,
+              "clock": "01:01:11",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000596"
+            },
+            {
+              "stable_id": "asr-000597",
+              "start_seconds": 3673.56,
+              "clock": "01:01:13",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000597"
+            },
+            {
+              "stable_id": "asr-000609",
+              "start_seconds": 3697.46,
+              "clock": "01:01:37",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000609"
+            },
+            {
+              "stable_id": "asr-000614",
+              "start_seconds": 3709.06,
+              "clock": "01:01:49",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000614"
+            },
+            {
+              "stable_id": "asr-000628",
+              "start_seconds": 3737.84,
+              "clock": "01:02:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000628"
+            },
+            {
+              "stable_id": "asr-000641",
+              "start_seconds": 3766.58,
+              "clock": "01:02:46",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000641"
+            }
+          ]
+        },
+        {
+          "label": "Futures Thinking Fund outputs and regional research example",
+          "text": "Cayetano said 25 SUCs received Futures Thinking Fund support and stressed that future funding should follow useful outputs. She cited Davao de Oro State College's research-and-development framework to reclaim the region's coffee industry as an example of research aimed at local and regional benefit, and encouraged funded SUCs to share useful outputs with her office.",
+          "citations": [
+            {
+              "stable_id": "asr-000645",
+              "start_seconds": 3778.24,
+              "clock": "01:02:58",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000645"
+            },
+            {
+              "stable_id": "asr-000689",
+              "start_seconds": 3864.7799999999997,
+              "clock": "01:04:24",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000689"
+            },
+            {
+              "stable_id": "asr-000704",
+              "start_seconds": 3898.1,
+              "clock": "01:04:58",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000704"
+            },
+            {
+              "stable_id": "asr-000720",
+              "start_seconds": 3928.1,
+              "clock": "01:05:28",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000720"
+            }
+          ]
+        },
+        {
+          "label": "FY2027 scholarship reach and CHED request reductions",
+          "text": "During his manifestation on the Commission on Higher Education (CHED) and State Universities and Colleges (SUCs) budgets, Senator Paolo Benigno \"Bam\" Aquino IV asked whether about 187,600 students risked losing scholarships after budget cuts. Sponsor Senator Joel Villanueva answered that the exposure was greater: the Tertiary Education Subsidy (TES) alone had about 177,000 new entrants and at least 70,000 continuing students. Asked whether the Department of Budget and Management, rather than CHED, made the cuts, Villanueva said CHED's request to the Department had been cut by about PHP30 billion, then said about PHP15 billion had been lost from the request. The exchange does not reconcile how those two reduction descriptions relate.",
+          "citations": [
+            {
+              "stable_id": "asr-000792",
+              "start_seconds": 4124.96,
+              "clock": "01:08:44",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000792"
+            },
+            {
+              "stable_id": "asr-000793",
+              "start_seconds": 4131.9,
+              "clock": "01:08:51",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000793"
+            },
+            {
+              "stable_id": "asr-000796",
+              "start_seconds": 4140.36,
+              "clock": "01:09:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000796"
+            },
+            {
+              "stable_id": "asr-000797",
+              "start_seconds": 4143.86,
+              "clock": "01:09:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000797"
+            },
+            {
+              "stable_id": "asr-000798",
+              "start_seconds": 4150.06,
+              "clock": "01:09:10",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000798"
+            },
+            {
+              "stable_id": "asr-000799",
+              "start_seconds": 4152.46,
+              "clock": "01:09:12",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000799"
+            },
+            {
+              "stable_id": "asr-000809",
+              "start_seconds": 4169.4,
+              "clock": "01:09:29",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000809"
+            },
+            {
+              "stable_id": "asr-000810",
+              "start_seconds": 4176.28,
+              "clock": "01:09:36",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000810"
+            },
+            {
+              "stable_id": "asr-000811",
+              "start_seconds": 4180.98,
+              "clock": "01:09:40",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000811"
+            },
+            {
+              "stable_id": "asr-000812",
+              "start_seconds": 4188.24,
+              "clock": "01:09:48",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000812"
+            }
+          ]
+        },
+        {
+          "label": "Combined TES and Presidential Merit Scholarship funding need",
+          "text": "Aquino first estimated that less than PHP5 billion needed to be found to keep current scholarships going. Villanueva clarified the combined need at about PHP5.5 billion for the TES shortfall and the Presidential Merit Scholarship Program (PMSP), which he said remained unfunded despite its executive sponsorship. Aquino confirmed that this combined amount covered both programs. He and Villanueva considered the Higher Education Development Fund (HEDF) as a possible source. Aquino said they would work on the funding during the next amendment period; Senate President Sherwin \"Win\" T. Gatchalian said he had ideas for filling the shortfall and would submit a proposal to Villanueva.",
+          "citations": [
+            {
+              "stable_id": "asr-000877",
+              "start_seconds": 4495.88,
+              "clock": "01:14:55",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000877"
+            },
+            {
+              "stable_id": "asr-000878",
+              "start_seconds": 4500.0,
+              "clock": "01:15:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000878"
+            },
+            {
+              "stable_id": "asr-000882",
+              "start_seconds": 4540.54,
+              "clock": "01:15:40",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000882"
+            },
+            {
+              "stable_id": "asr-000883",
+              "start_seconds": 4545.3,
+              "clock": "01:15:45",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000883"
+            },
+            {
+              "stable_id": "asr-000884",
+              "start_seconds": 4550.32,
+              "clock": "01:15:50",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000884"
+            },
+            {
+              "stable_id": "asr-000887",
+              "start_seconds": 4563.78,
+              "clock": "01:16:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000887"
+            },
+            {
+              "stable_id": "asr-000889",
+              "start_seconds": 4579.94,
+              "clock": "01:16:19",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000889"
+            },
+            {
+              "stable_id": "asr-000890",
+              "start_seconds": 4583.16,
+              "clock": "01:16:23",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000890"
+            },
+            {
+              "stable_id": "asr-000932",
+              "start_seconds": 4809.24,
+              "clock": "01:20:09",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000932"
+            },
+            {
+              "stable_id": "asr-000933",
+              "start_seconds": 4817.2,
+              "clock": "01:20:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000933"
+            },
+            {
+              "stable_id": "asr-000934",
+              "start_seconds": 4822.58,
+              "clock": "01:20:22",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000934"
+            },
+            {
+              "stable_id": "asr-000942",
+              "start_seconds": 4867.94,
+              "clock": "01:21:07",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000942"
+            },
+            {
+              "stable_id": "asr-000910",
+              "start_seconds": 4715.12,
+              "clock": "01:18:35",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000910"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "budget-department-of-migrant-workers-and-overseas-workers-welfare-a",
+      "label": "Department of Migrant Workers and Overseas Workers Welfare Administration budget",
+      "items": [
+        {
+          "label": "DMW and OWWA new-appropriation components",
+          "text": "Senator Joel Villanueva reported FY2027 new appropriations of PHP7.007 billion for the Department of Migrant Workers (DMW) Office of the Secretary (OSEC) and PHP4.888 billion for the Overseas Workers Welfare Administration (OWWA). These are the two components of the combined new-appropriation account.",
+          "citations": [
+            {
+              "stable_id": "asr-001093",
+              "start_seconds": 5851.74,
+              "clock": "01:37:31",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001093"
+            },
+            {
+              "stable_id": "asr-001094",
+              "start_seconds": 5854.18,
+              "clock": "01:37:34",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001094"
+            },
+            {
+              "stable_id": "asr-001095",
+              "start_seconds": 5855.84,
+              "clock": "01:37:35",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001095"
+            },
+            {
+              "stable_id": "asr-001096",
+              "start_seconds": 5858.1,
+              "clock": "01:37:38",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001096"
+            },
+            {
+              "stable_id": "asr-001097",
+              "start_seconds": 5859.92,
+              "clock": "01:37:39",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001097"
+            },
+            {
+              "stable_id": "asr-001098",
+              "start_seconds": 5862.62,
+              "clock": "01:37:42",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001098"
+            }
+          ]
+        },
+        {
+          "label": "Senate Committee Report additions for migrant services",
+          "text": "The Senate Committee Report recommendations included PHP650 million for the Emergency Repatriation Fund; PHP250 million for the AKSYON Fund; PHP85 million for Overseas Service Caravans; PHP75.6 million for National Maritime Polytechnic training facilities; PHP60 million to host the Abu Dhabi Dialogue; PHP16.1 million for information systems and information and communications technology (ICT) equipment; and PHP7.5 million for additional Migrant Protection Services.",
+          "citations": [
+            {
+              "stable_id": "asr-001105",
+              "start_seconds": 5876.34,
+              "clock": "01:37:56",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001105"
+            },
+            {
+              "stable_id": "asr-001106",
+              "start_seconds": 5877.52,
+              "clock": "01:37:57",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001106"
+            },
+            {
+              "stable_id": "asr-001107",
+              "start_seconds": 5879.84,
+              "clock": "01:37:59",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001107"
+            },
+            {
+              "stable_id": "asr-001108",
+              "start_seconds": 5881.76,
+              "clock": "01:38:01",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001108"
+            },
+            {
+              "stable_id": "asr-001109",
+              "start_seconds": 5884.06,
+              "clock": "01:38:04",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001109"
+            },
+            {
+              "stable_id": "asr-001110",
+              "start_seconds": 5885.7,
+              "clock": "01:38:05",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001110"
+            },
+            {
+              "stable_id": "asr-001111",
+              "start_seconds": 5887.92,
+              "clock": "01:38:07",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001111"
+            },
+            {
+              "stable_id": "asr-001112",
+              "start_seconds": 5890.46,
+              "clock": "01:38:10",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001112"
+            },
+            {
+              "stable_id": "asr-001113",
+              "start_seconds": 5892.02,
+              "clock": "01:38:12",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001113"
+            },
+            {
+              "stable_id": "asr-001114",
+              "start_seconds": 5893.82,
+              "clock": "01:38:13",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001114"
+            },
+            {
+              "stable_id": "asr-001115",
+              "start_seconds": 5896.08,
+              "clock": "01:38:16",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001115"
+            },
+            {
+              "stable_id": "asr-001116",
+              "start_seconds": 5897.82,
+              "clock": "01:38:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001116"
+            },
+            {
+              "stable_id": "asr-001117",
+              "start_seconds": 5899.82,
+              "clock": "01:38:19",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001117"
+            },
+            {
+              "stable_id": "asr-001118",
+              "start_seconds": 5901.56,
+              "clock": "01:38:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001118"
+            },
+            {
+              "stable_id": "asr-001119",
+              "start_seconds": 5903.9400000000005,
+              "clock": "01:38:23",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001119"
+            },
+            {
+              "stable_id": "asr-001120",
+              "start_seconds": 5906.0,
+              "clock": "01:38:26",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001120"
+            }
+          ]
+        },
+        {
+          "label": "Overseas-worker protection resources and monitoring capacity",
+          "text": "Senator Risa Hontiveros asked whether the Department of Migrant Workers (DMW) had enough resources to regulate recruitment agencies and monitor employers and destination countries. Sponsor Senator Joel Villanueva said he would not object to a proposed budget increase, but described the current allocation as just enough. As the overseas Filipino worker (OFW) population and needs grow, he said, DMW needs stronger staffing, overseas presence and monitoring, particularly in countries with many household service workers.",
+          "citations": [
+            {
+              "stable_id": "asr-001169",
+              "start_seconds": 6013.4400000000005,
+              "clock": "01:40:13",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001169"
+            },
+            {
+              "stable_id": "asr-001188",
+              "start_seconds": 6089.24,
+              "clock": "01:41:29",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001188"
+            },
+            {
+              "stable_id": "asr-001223",
+              "start_seconds": 6282.04,
+              "clock": "01:44:42",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001223"
+            },
+            {
+              "stable_id": "asr-001225",
+              "start_seconds": 6292.22,
+              "clock": "01:44:52",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001225"
+            }
+          ]
+        },
+        {
+          "label": "AKSYON Fund processing delays and proposed-budget measures",
+          "text": "Hontiveros said families seeking AKSYON Fund assistance had reported waits of three to six months and asked how the FY2027 budget would improve service and shorten that wait. Villanueva cited Commission on Audit (COA) recommendations and said DMW had strengthened eligibility review, processing, approval, documentation, disbursement, reporting and accountability. He also described a DMW-wide AKSYON Fund information system for access and monitoring, and confirmed these measures were reflected in the proposed budget. The answer described process changes but gave no turnaround target.",
+          "citations": [
+            {
+              "stable_id": "asr-001244",
+              "start_seconds": 6741.32,
+              "clock": "01:52:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001244"
+            },
+            {
+              "stable_id": "asr-001245",
+              "start_seconds": 6771.32,
+              "clock": "01:52:51",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001245"
+            },
+            {
+              "stable_id": "asr-001246",
+              "start_seconds": 6801.32,
+              "clock": "01:53:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001246"
+            }
+          ]
+        },
+        {
+          "label": "Additional migrant-protection priorities",
+          "text": "At the close of her questions, Hontiveros thanked the sponsor and Senator Joseph Victor \"JV\" G. Ejercito for support and additional budget for the Strengthening Welfare Services and Migrants Protection Program, particularly hosting the Abu Dhabi Dialogue. Villanueva acknowledged the point.",
+          "citations": [
+            {
+              "stable_id": "asr-001354",
+              "start_seconds": 7815.599,
+              "clock": "02:10:15",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001354"
+            },
+            {
+              "stable_id": "asr-001356",
+              "start_seconds": 7836.86,
+              "clock": "02:10:36",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001356"
+            },
+            {
+              "stable_id": "asr-001359",
+              "start_seconds": 7847.52,
+              "clock": "02:10:47",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001359"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "budget-department-of-public-works-and-highways",
+      "label": "Department of Public Works and Highways budget",
+      "items": [
+        {
+          "label": "DPWH project deletions, documentary flags and FAP restoration",
+          "text": "In its recommended Senate version, the committee proposed deleting 3,463 projects valued at PHP97.8 billion. Of those, 3,132 projects valued at PHP87.2 billion had been flagged by Ejercito's office and recommended for deletion because they did not meet DPWH documentary requirements. After reductions made under the House GAB, the committee reported restoring PHP33.097 billion in funding for Foreign-Assisted Projects (FAPs) under DPWH.",
+          "citations": [
+            {
+              "stable_id": "asr-001407",
+              "start_seconds": 8400.0,
+              "clock": "02:20:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001407"
+            },
+            {
+              "stable_id": "asr-001408",
+              "start_seconds": 8430.0,
+              "clock": "02:20:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001408"
+            }
+          ]
+        },
+        {
+          "label": "DPWH foreign-assisted project allocations restored to NEP levels",
+          "text": "Ejercito identified PHP6 billion for the Bataan-Cavite Interlink Bridge Project and PHP14 billion for the Laguna Lakeshore Road Network Project, Phase 1, among major infrastructure projects with restored funding. He then said the committee restored NEP-level funding for several other FAP projects: PHP3.5 million for the Mindanao Transport Connectivity Improvement Project; PHP1.75 billion for the Reconstruction and Development Plan for Greater Marawi, Stage 2; PHP1 billion for the Improving Growth Corridors in Mindanao Road Sector Projects; PHP750 million for the Samar-Pacific Coastal Road Project; and PHP250 million for the Innovation Preparation and Innovation Facility for Water Projects. The Mindanao transport amount was stated as million; it is retained in that unit.",
+          "citations": [
+            {
+              "stable_id": "asr-001409",
+              "start_seconds": 8460.0,
+              "clock": "02:21:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001409"
+            },
+            {
+              "stable_id": "asr-001410",
+              "start_seconds": 8490.0,
+              "clock": "02:21:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001410"
+            }
+          ]
+        },
+        {
+          "label": "Early procurement and disbursement",
+          "text": "In response to Senator Panfilo \"Ping\" M. Lacson's question about reversing the construction slowdown, sponsor Senator Joseph Victor \"JV\" G. Ejercito said DPWH had PHP380 billion in early procurement activities from the NEP. He said spending slowed after the flood-control controversy and added safeguards; DPWH disbursed about PHP60 billion in October and PHP50 billion by 5 p.m. that day in November, and expected to carry the momentum into the first quarter. These are the sponsor's reported procurement and disbursement figures.",
+          "citations": [
+            {
+              "stable_id": "asr-001445",
+              "start_seconds": 8726.52,
+              "clock": "02:25:26",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001445"
+            },
+            {
+              "stable_id": "asr-001473",
+              "start_seconds": 8869.58,
+              "clock": "02:27:49",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001473"
+            },
+            {
+              "stable_id": "asr-001482",
+              "start_seconds": 8942.68,
+              "clock": "02:29:02",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001482"
+            },
+            {
+              "stable_id": "asr-001480",
+              "start_seconds": 8929.58,
+              "clock": "02:28:49",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001480"
+            },
+            {
+              "stable_id": "asr-001474",
+              "start_seconds": 8883.24,
+              "clock": "02:28:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001474"
+            },
+            {
+              "stable_id": "asr-001475",
+              "start_seconds": 8889.96,
+              "clock": "02:28:09",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001475"
+            },
+            {
+              "stable_id": "asr-001481",
+              "start_seconds": 8934.66,
+              "clock": "02:28:54",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001481"
+            }
+          ]
+        },
+        {
+          "label": "MPB funding and income-class distribution",
+          "text": "In his initial answer on multi-purpose buildings (MPBs), Ejercito cited PHP4.5 billion; that figure was not reconciled with the larger allocation figures discussed later. Lacson questioned the distribution: his 2012-2026 inventory counted 79,816 MPBs and PHP760 billion in historical spending; he said first-class municipalities received 53,865 buildings (67.5%), compared with 976 (1.2%) for fifth-class municipalities. He also highlighted historical concentrations: Quezon City had PHP31.5 billion and Taguig PHP16.4 billion; Daraga, Albay had PHP3.347 billion. In the Senate version, Lipa had PHP8.16 billion. For the 2027 Senate version, he cited PHP18.6 billion for cities, with 78% directed to first-class cities, and PHP35.46 billion for towns, with 66% directed to first-class municipalities and a 1.6% share for fifth-class municipalities. Ejercito relayed the DPWH Secretary's commitment to review distribution and prioritize fourth- and fifth-class municipalities.",
+          "citations": [
+            {
+              "stable_id": "asr-001524",
+              "start_seconds": 9150.0,
+              "clock": "02:32:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001524"
+            },
+            {
+              "stable_id": "asr-001544",
+              "start_seconds": 9270.0,
+              "clock": "02:34:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001544"
+            },
+            {
+              "stable_id": "asr-001549",
+              "start_seconds": 9300.0,
+              "clock": "02:35:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001549"
+            },
+            {
+              "stable_id": "asr-001550",
+              "start_seconds": 9310.78,
+              "clock": "02:35:10",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001550"
+            },
+            {
+              "stable_id": "asr-001661",
+              "start_seconds": 9713.74,
+              "clock": "02:41:53",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001661"
+            },
+            {
+              "stable_id": "asr-001695",
+              "start_seconds": 9812.66,
+              "clock": "02:43:32",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001695"
+            },
+            {
+              "stable_id": "asr-001696",
+              "start_seconds": 9814.28,
+              "clock": "02:43:34",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001696"
+            },
+            {
+              "stable_id": "asr-001649",
+              "start_seconds": 9673.76,
+              "clock": "02:41:13",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001649"
+            },
+            {
+              "stable_id": "asr-001650",
+              "start_seconds": 9676.3,
+              "clock": "02:41:16",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001650"
+            },
+            {
+              "stable_id": "asr-001644",
+              "start_seconds": 9658.12,
+              "clock": "02:40:58",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001644"
+            },
+            {
+              "stable_id": "asr-001620",
+              "start_seconds": 9596.380000000001,
+              "clock": "02:39:56",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001620"
+            },
+            {
+              "stable_id": "asr-001583",
+              "start_seconds": 9499.0,
+              "clock": "02:38:19",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001583"
+            },
+            {
+              "stable_id": "asr-001615",
+              "start_seconds": 9588.44,
+              "clock": "02:39:48",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001615"
+            },
+            {
+              "stable_id": "asr-001596",
+              "start_seconds": 9544.66,
+              "clock": "02:39:04",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001596"
+            },
+            {
+              "stable_id": "asr-001584",
+              "start_seconds": 9503.62,
+              "clock": "02:38:23",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001584"
+            },
+            {
+              "stable_id": "asr-001643",
+              "start_seconds": 9652.68,
+              "clock": "02:40:52",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001643"
+            },
+            {
+              "stable_id": "asr-001534",
+              "start_seconds": 9227.86,
+              "clock": "02:33:47",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001534"
+            },
+            {
+              "stable_id": "asr-001704",
+              "start_seconds": 9838.08,
+              "clock": "02:43:58",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001704"
+            },
+            {
+              "stable_id": "asr-001705",
+              "start_seconds": 9840.08,
+              "clock": "02:44:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001705"
+            },
+            {
+              "stable_id": "asr-001556",
+              "start_seconds": 9357.88,
+              "clock": "02:35:57",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001556"
+            }
+          ]
+        },
+        {
+          "label": "Documentary-based project reductions and foreign-assisted projects",
+          "text": "Lacson called for restoring reduced MPB funding to foreign-assisted and main flagship projects. Ejercito said the committee trimmed MPB proposals after applying documentary requirements; DPWH had also voluntarily removed PHP8 billion in projects. He said savings would be directed to foreign-assisted projects (FAPs), flagship projects and government counterpart funding as needed, based on loan proceeds due and the Government of the Philippines (GOP) counterpart. Lacson cited a People's Budget Coalition finding of 1,094 Senate-version projects worth PHP38.5 billion without supporting documents and separately cited PHP99.3 billion in local projects removed in the Senate version. The 1,094-project finding and the wider deletion figure refer to distinct scopes. Ejercito said the committee restored FAPs and flagship projects, including as space became available.",
+          "citations": [
+            {
+              "stable_id": "asr-001746",
+              "start_seconds": 9932.06,
+              "clock": "02:45:32",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001746"
+            },
+            {
+              "stable_id": "asr-001747",
+              "start_seconds": 9934.72,
+              "clock": "02:45:34",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001747"
+            },
+            {
+              "stable_id": "asr-001748",
+              "start_seconds": 9936.78,
+              "clock": "02:45:36",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001748"
+            },
+            {
+              "stable_id": "asr-001870",
+              "start_seconds": 10144.1,
+              "clock": "02:49:04",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001870"
+            },
+            {
+              "stable_id": "asr-001903",
+              "start_seconds": 10203.58,
+              "clock": "02:50:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001903"
+            },
+            {
+              "stable_id": "asr-001911",
+              "start_seconds": 10225.68,
+              "clock": "02:50:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001911"
+            },
+            {
+              "stable_id": "asr-001967",
+              "start_seconds": 10314.88,
+              "clock": "02:51:54",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001967"
+            },
+            {
+              "stable_id": "asr-001970",
+              "start_seconds": 10320.02,
+              "clock": "02:52:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001970"
+            },
+            {
+              "stable_id": "asr-001878",
+              "start_seconds": 10159.14,
+              "clock": "02:49:19",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001878"
+            },
+            {
+              "stable_id": "asr-001879",
+              "start_seconds": 10159.84,
+              "clock": "02:49:19",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001879"
+            },
+            {
+              "stable_id": "asr-002044",
+              "start_seconds": 10423.22,
+              "clock": "02:53:43",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002044"
+            },
+            {
+              "stable_id": "asr-002045",
+              "start_seconds": 10425.16,
+              "clock": "02:53:45",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002045"
+            }
+          ]
+        },
+        {
+          "label": "FALG component and alleged duplicate funding",
+          "text": "Lacson said the Senate version placed PHP61 billion in the financial assistance to local governments (FALG) component and argued that some funding could be redirected to other priorities. He identified 57 line items he considered potentially duplicative, showing five examples: Santa Maria, Maddela, Quirino (PHP40 million in the regular DPWH budget and PHP200 million through the Local Government Support Fund (LGSF)); Jordan, Guimaras (PHP5.25 million and PHP15 million); Barangay Balite, Calumpit, Bulacan (PHP8 million and PHP15 million); Laoag (PHP5 million and PHP10 million); and Passi, Iloilo (PHP7 million and PHP10 million). Ejercito acknowledged that cross-agency top-ups sometimes fund completion when an original allocation is short, and said DPWH requires an implementability certificate, a specific location, and certification on continuation/completion and prior funding. Lacson disputed the explanation for same-year multipurpose projects and said the cited examples should be corrected; he framed the issue as a policy and disbursement problem, not blame of DPWH. As a separate example of cross-agency completion funding, Ejercito cited a PHP400 million building request at the Polytechnic University of the Philippines, of which DPWH funded PHP100 million.",
+          "citations": [
+            {
+              "stable_id": "asr-002147",
+              "start_seconds": 10577.9,
+              "clock": "02:56:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002147"
+            },
+            {
+              "stable_id": "asr-002278",
+              "start_seconds": 10899.6,
+              "clock": "03:01:39",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002278"
+            },
+            {
+              "stable_id": "asr-002291",
+              "start_seconds": 10963.8,
+              "clock": "03:02:43",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002291"
+            },
+            {
+              "stable_id": "asr-002301",
+              "start_seconds": 10994.26,
+              "clock": "03:03:14",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002301"
+            },
+            {
+              "stable_id": "asr-002304",
+              "start_seconds": 11006.34,
+              "clock": "03:03:26",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002304"
+            },
+            {
+              "stable_id": "asr-002320",
+              "start_seconds": 11072.22,
+              "clock": "03:04:32",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002320"
+            },
+            {
+              "stable_id": "asr-002204",
+              "start_seconds": 10697.9,
+              "clock": "02:58:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002204"
+            },
+            {
+              "stable_id": "asr-002206",
+              "start_seconds": 10701.9,
+              "clock": "02:58:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002206"
+            },
+            {
+              "stable_id": "asr-002244",
+              "start_seconds": 10787.9,
+              "clock": "02:59:47",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002244"
+            },
+            {
+              "stable_id": "asr-002239",
+              "start_seconds": 10777.9,
+              "clock": "02:59:37",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002239"
+            },
+            {
+              "stable_id": "asr-002214",
+              "start_seconds": 10719.9,
+              "clock": "02:58:39",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002214"
+            },
+            {
+              "stable_id": "asr-002208",
+              "start_seconds": 10705.9,
+              "clock": "02:58:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002208"
+            },
+            {
+              "stable_id": "asr-002267",
+              "start_seconds": 10841.62,
+              "clock": "03:00:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002267"
+            },
+            {
+              "stable_id": "asr-002266",
+              "start_seconds": 10835.18,
+              "clock": "03:00:35",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002266"
+            },
+            {
+              "stable_id": "asr-002350",
+              "start_seconds": 11208.8,
+              "clock": "03:06:48",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002350"
+            },
+            {
+              "stable_id": "asr-002349",
+              "start_seconds": 11206.64,
+              "clock": "03:06:46",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002349"
+            },
+            {
+              "stable_id": "asr-002164",
+              "start_seconds": 10611.9,
+              "clock": "02:56:51",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002164"
+            },
+            {
+              "stable_id": "asr-002173",
+              "start_seconds": 10629.9,
+              "clock": "02:57:09",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002173"
+            },
+            {
+              "stable_id": "asr-002273",
+              "start_seconds": 10868.92,
+              "clock": "03:01:08",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002273"
+            },
+            {
+              "stable_id": "asr-002272",
+              "start_seconds": 10866.5,
+              "clock": "03:01:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002272"
+            },
+            {
+              "stable_id": "asr-002194",
+              "start_seconds": 10673.9,
+              "clock": "02:57:53",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002194"
+            },
+            {
+              "stable_id": "asr-002195",
+              "start_seconds": 10675.9,
+              "clock": "02:57:55",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002195"
+            },
+            {
+              "stable_id": "asr-002190",
+              "start_seconds": 10665.9,
+              "clock": "02:57:45",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002190"
+            }
+          ]
+        },
+        {
+          "label": "Evacuation-center appropriations, costs, sites and implementation status",
+          "text": "Lacson asked for region-by-region completion data and challenged the PHP180 million per-region lump sum for FY2027 evacuation centers (PHP3.06 billion overall), noting prior allocations of PHP100 million per region in FY2025 and PHP75 million per region in FY2026 without identified sites in the schedules he reviewed. Ejercito said a standard center structure costs PHP75 million, with site-specific requirements raising the estimate to PHP90 million per center; DPWH budgeted for two per region, while the National Disaster Risk Reduction and Management Council (NDRRMC), through the Office of Civil Defense (OCD), identifies sites. He said site listings had been submitted. For the separate 2016-2026 DPWH cohort, Ejercito reported PHP19.674 billion for 503 centers: 464 complete, 28 under construction and 11 in pre-construction as of October 25, 2026. Lacson referred to a broader 2012-2026 inventory and questioned how older multipurpose buildings related to the current evacuation-center program; the two counts cover different stated periods and program/design scopes.",
+          "citations": [
+            {
+              "stable_id": "asr-002363",
+              "start_seconds": 11256.56,
+              "clock": "03:07:36",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002363"
+            },
+            {
+              "stable_id": "asr-002395",
+              "start_seconds": 11441.32,
+              "clock": "03:10:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002395"
+            },
+            {
+              "stable_id": "asr-002423",
+              "start_seconds": 11577.34,
+              "clock": "03:12:57",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002423"
+            },
+            {
+              "stable_id": "asr-002427",
+              "start_seconds": 11595.84,
+              "clock": "03:13:15",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002427"
+            },
+            {
+              "stable_id": "asr-002446",
+              "start_seconds": 11682.26,
+              "clock": "03:14:42",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002446"
+            },
+            {
+              "stable_id": "asr-002450",
+              "start_seconds": 11708.06,
+              "clock": "03:15:08",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002450"
+            },
+            {
+              "stable_id": "asr-002455",
+              "start_seconds": 11775.52,
+              "clock": "03:16:15",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002455"
+            },
+            {
+              "stable_id": "asr-002443",
+              "start_seconds": 11665.78,
+              "clock": "03:14:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002443"
+            },
+            {
+              "stable_id": "asr-002442",
+              "start_seconds": 11660.72,
+              "clock": "03:14:20",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002442"
+            },
+            {
+              "stable_id": "asr-002439",
+              "start_seconds": 11647.28,
+              "clock": "03:14:07",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002439"
+            },
+            {
+              "stable_id": "asr-002441",
+              "start_seconds": 11654.22,
+              "clock": "03:14:14",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002441"
+            },
+            {
+              "stable_id": "asr-002374",
+              "start_seconds": 11335.96,
+              "clock": "03:08:55",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002374"
+            },
+            {
+              "stable_id": "asr-002385",
+              "start_seconds": 11383.44,
+              "clock": "03:09:43",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002385"
+            },
+            {
+              "stable_id": "asr-002369",
+              "start_seconds": 11305.96,
+              "clock": "03:08:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002369"
+            },
+            {
+              "stable_id": "asr-002370",
+              "start_seconds": 11310.78,
+              "clock": "03:08:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002370"
+            },
+            {
+              "stable_id": "asr-002438",
+              "start_seconds": 11638.6,
+              "clock": "03:13:58",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002438"
+            },
+            {
+              "stable_id": "asr-002399",
+              "start_seconds": 11468.86,
+              "clock": "03:11:08",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002399"
+            },
+            {
+              "stable_id": "asr-002402",
+              "start_seconds": 11486.76,
+              "clock": "03:11:26",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002402"
+            },
+            {
+              "stable_id": "asr-002400",
+              "start_seconds": 11475.98,
+              "clock": "03:11:15",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002400"
+            },
+            {
+              "stable_id": "asr-002405",
+              "start_seconds": 11500.0,
+              "clock": "03:11:40",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002405"
+            },
+            {
+              "stable_id": "asr-002407",
+              "start_seconds": 11505.98,
+              "clock": "03:11:45",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002407"
+            },
+            {
+              "stable_id": "asr-002408",
+              "start_seconds": 11508.58,
+              "clock": "03:11:48",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002408"
+            }
+          ]
+        },
+        {
+          "label": "MPB purpose and project-description transparency",
+          "text": "Lacson said the 2027 Senate version contained 2,806 MPB line items worth PHP41 billion described only as multipurpose, without stating their intended function. He asked who requested them and who would operate or maintain the buildings. Ejercito said DPWH and the Department of Budget and Management (DBM) would supply more specific descriptions, and that the committee had recommended identifying whether each project was a market, barangay hall, health center or other facility. Lacson described a Zambales site where a market and another structure stood within the same complex; after checking coordinates, his staff found they were close together, but he did not establish that they were duplicate projects. Ejercito said DPWH would comply with the description requirement.",
+          "citations": [
+            {
+              "stable_id": "asr-002461",
+              "start_seconds": 11840.72,
+              "clock": "03:17:20",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002461"
+            },
+            {
+              "stable_id": "asr-002488",
+              "start_seconds": 11943.52,
+              "clock": "03:19:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002488"
+            },
+            {
+              "stable_id": "asr-002525",
+              "start_seconds": 12071.34,
+              "clock": "03:21:11",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002525"
+            },
+            {
+              "stable_id": "asr-002546",
+              "start_seconds": 12133.3,
+              "clock": "03:22:13",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002546"
+            },
+            {
+              "stable_id": "asr-002462",
+              "start_seconds": 11850.0,
+              "clock": "03:17:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002462"
+            },
+            {
+              "stable_id": "asr-002478",
+              "start_seconds": 11910.0,
+              "clock": "03:18:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002478"
+            },
+            {
+              "stable_id": "asr-002480",
+              "start_seconds": 11916.48,
+              "clock": "03:18:36",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002480"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "budget-congress-of-the-philippines",
+      "label": "Congress of the Philippines budget",
+      "items": [
+        {
+          "label": "Congress agency allocation breakdown",
+          "text": "In the breakdown, Ejercito stated PHP397,496,000 for the Senate Electoral Tribunal, PHP1,565,722,000 for the Commission on Appointments, and PHP22,623,597,000 for the House of Representatives. The Senate line was spoken across two turns as \"5,700,000\" followed by \"358,591,000 pesos\"; the relationship between the figures is unclear, so no Senate total is derived. The House of Representatives Electoral Tribunal entry was likewise spoken across two turns as \"264,000\" and \"227,000,000 pesos\"; the sequence is unclear and no aggregate is asserted.",
+          "citations": [
+            {
+              "stable_id": "asr-002866",
+              "start_seconds": 13882.3,
+              "clock": "03:51:22",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002866"
+            },
+            {
+              "stable_id": "asr-002867",
+              "start_seconds": 13885.08,
+              "clock": "03:51:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002867"
+            },
+            {
+              "stable_id": "asr-002868",
+              "start_seconds": 13887.0,
+              "clock": "03:51:27",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002868"
+            },
+            {
+              "stable_id": "asr-002869",
+              "start_seconds": 13891.88,
+              "clock": "03:51:31",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002869"
+            },
+            {
+              "stable_id": "asr-002870",
+              "start_seconds": 13898.62,
+              "clock": "03:51:38",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002870"
+            },
+            {
+              "stable_id": "asr-002871",
+              "start_seconds": 13905.8,
+              "clock": "03:51:45",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002871"
+            },
+            {
+              "stable_id": "asr-002872",
+              "start_seconds": 13913.38,
+              "clock": "03:51:53",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002872"
+            },
+            {
+              "stable_id": "asr-002873",
+              "start_seconds": 13917.0,
+              "clock": "03:51:57",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002873"
+            }
+          ]
+        },
+        {
+          "label": "Senate reduction and identified agency reallocations",
+          "text": "Ejercito said the Senate budget was reduced by PHP2 billion and identified PHP936.357 million for the Philippine National Police (PNP), PHP427.5 million for the Department of National Defense (DND), PHP100 million for the Sandiganbayan, PHP463.643 million for the Commission on Appointments, and PHP72.5 million for the Senate Electoral Tribunal.",
+          "citations": [
+            {
+              "stable_id": "asr-002874",
+              "start_seconds": 13920.92,
+              "clock": "03:52:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002874"
+            },
+            {
+              "stable_id": "asr-002875",
+              "start_seconds": 13927.78,
+              "clock": "03:52:07",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002875"
+            },
+            {
+              "stable_id": "asr-002876",
+              "start_seconds": 13933.06,
+              "clock": "03:52:13",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002876"
+            },
+            {
+              "stable_id": "asr-002877",
+              "start_seconds": 13938.06,
+              "clock": "03:52:18",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002877"
+            },
+            {
+              "stable_id": "asr-002878",
+              "start_seconds": 13941.3,
+              "clock": "03:52:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002878"
+            },
+            {
+              "stable_id": "asr-002881",
+              "start_seconds": 13947.0,
+              "clock": "03:52:27",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002881"
+            }
+          ]
+        },
+        {
+          "label": "Possible contingency for relocation to a new Senate building",
+          "text": "Majority Leader Senator Juan Miguel \"Migz\" F. Zubiri asked for support for a possible modest addition to cover transfer costs if the Senate moved to a new building the following year. Ejercito supported preparing a contingency fund if needed, while deferring to Senate President Sherwin \"Win\" T. Gatchalian and emphasizing austerity. The request was unquantified.",
+          "citations": [
+            {
+              "stable_id": "asr-002919",
+              "start_seconds": 14111.94,
+              "clock": "03:55:11",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002919"
+            },
+            {
+              "stable_id": "asr-002920",
+              "start_seconds": 14115.34,
+              "clock": "03:55:15",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002920"
+            },
+            {
+              "stable_id": "asr-002939",
+              "start_seconds": 14185.84,
+              "clock": "03:56:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002939"
+            },
+            {
+              "stable_id": "asr-002942",
+              "start_seconds": 14195.44,
+              "clock": "03:56:35",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002942"
+            },
+            {
+              "stable_id": "asr-002946",
+              "start_seconds": 14210.38,
+              "clock": "03:56:50",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002946"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "agency-dict",
+      "label": "Department of Information and Communications Technology and attached agencies",
+      "items": [
+        {
+          "label": "Senator Risa Hontiveros",
+          "text": "DICT office connectivity and secure operational networks: Senator Pia S. Cayetano said government agencies, including the Department of National Defense (DND), use the Department of Information and Communications Technology (DICT) network for office connectivity, while agencies with sensitive and confidential work maintain separate operational networks, as far as DICT understood. Senator Risa Hontiveros noted that DND and the Armed Forces of the Philippines (AFP) were not relying solely on commercial services. She suggested that DICT might eventually host trusted, usable broadband for defense and AFP operations as well. Hontiveros said she would send additional questions to the sponsor in writing for the Department to answer; Cayetano said she would ensure the Department submitted a response.",
+          "citations": [
+            {
+              "stable_id": "asr-000001",
+              "start_seconds": 0.0,
+              "clock": "00:00:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000001"
+            },
+            {
+              "stable_id": "asr-000004",
+              "start_seconds": 26.2,
+              "clock": "00:00:26",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000004"
+            },
+            {
+              "stable_id": "asr-000008",
+              "start_seconds": 61.900000000000006,
+              "clock": "00:01:01",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000008"
+            },
+            {
+              "stable_id": "asr-000009",
+              "start_seconds": 69.16,
+              "clock": "00:01:09",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000009"
+            }
+          ]
+        },
+        {
+          "label": "Senator Joel Villanueva",
+          "text": "Villanueva manifestation and reserved appointment questions: After Senate President Sherwin \"Win\" T. Gatchalian recognized Senator Joel Villanueva, Villanueva said he would ask no further questions on the Department of Information and Communications Technology (DICT) budget because he had met at length with DICT officials the previous day. He reserved additional questions for the Secretary's Commission on Appointments scrutiny. Later, Villanueva reiterated that he would not ask questions, noting that he was due to sponsor the budgets of three agencies. Villanueva thanked the DICT family, saying many officials had helped him and his office during a period when they were facing fake news.\n\nDICT budget and attached agencies deemed submitted: Majority Leader Senator Juan Miguel \"Migz\" F. Zubiri moved to deem submitted the Department of Information and Communications Technology budget with the Office of the Secretary, Cybercrime Investigation and Coordinating Center, National Privacy Commission, and National Telecommunications Commission. Senate President Sherwin \"Win\" T. Gatchalian called for objections; hearing none, he declared the DICT and all its attached agencies deemed submitted for consideration.",
+          "citations": [
+            {
+              "stable_id": "asr-000014",
+              "start_seconds": 86.2,
+              "clock": "00:01:26",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000014"
+            },
+            {
+              "stable_id": "asr-000016",
+              "start_seconds": 105.2,
+              "clock": "00:01:45",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000016"
+            },
+            {
+              "stable_id": "asr-000017",
+              "start_seconds": 108.7,
+              "clock": "00:01:48",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000017"
+            },
+            {
+              "stable_id": "asr-000018",
+              "start_seconds": 116.2,
+              "clock": "00:01:56",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000018"
+            },
+            {
+              "stable_id": "asr-000093",
+              "start_seconds": 840.78,
+              "clock": "00:14:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000093"
+            },
+            {
+              "stable_id": "asr-000096",
+              "start_seconds": 864.88,
+              "clock": "00:14:24",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000096"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "agency-ched-sucs",
+      "label": "Commission on Higher Education and State Universities and Colleges",
+      "items": [
+        {
+          "label": "CHED and SUCs presentation",
+          "text": "Villanueva said free tuition had widened access, while students still faced costs beyond tuition. He framed the proposed investments around access, quality and relevance, noting a digital divide and the risk that students' geography or limited access to technology could hinder them as artificial intelligence and emerging technologies reshape work. He said the Committee welcomed proposals to address remaining higher-education gaps and would continue reforms through the Senate Committee on Higher and Technical Education and the Second Congressional Commission on Education (EDCOM II). He described the measure of budget success as how many Filipinos can study, graduate, find decent work and improve their lives, and said he was ready for questions.",
+          "citations": [
+            {
+              "stable_id": "asr-000134",
+              "start_seconds": 1394.98,
+              "clock": "00:23:14",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000134"
+            },
+            {
+              "stable_id": "asr-000141",
+              "start_seconds": 1456.54,
+              "clock": "00:24:16",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000141"
+            },
+            {
+              "stable_id": "asr-000157",
+              "start_seconds": 1555.94,
+              "clock": "00:25:55",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000157"
+            },
+            {
+              "stable_id": "asr-000179",
+              "start_seconds": 1673.4,
+              "clock": "00:27:53",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000179"
+            },
+            {
+              "stable_id": "asr-000187",
+              "start_seconds": 1703.4,
+              "clock": "00:28:23",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000187"
+            }
+          ]
+        },
+        {
+          "label": "Senator Pia S. Cayetano",
+          "text": "Allied-health workforce gaps and regional training capacity: Cayetano said SUCs usually sent few requests to expand allied-health programs, often focused on nursing, despite shortages reported by DOH across pharmacy, physical and occupational therapy, speech therapy, radiologic technology, psychology and dentistry. She cited 27,500 pharmacy vacancies and 1,630 vacancies in speech pathology. Cayetano and Villanueva agreed that public medical schools had grown from 8 to 35, but Villanueva said speech- and occupational-therapy programs were still absent in several regions. Cayetano described faculty shortages and migration as barriers, urged institutions to develop programs beyond medicine and nursing, and proposed working with labor, migrant-worker and foreign-affairs agencies and receiving countries on arrangements that return some benefit when they recruit Filipino professionals.\n\nCHED targets and progress reports for allied-health programs: After a suspension, Villanueva relayed Chairperson Shirley Castañeda Agrupis' commitment to develop an allied-health program with targets before the next budget deliberation, then report progress each quarter or school year. He said CHED would submit a program and discipline-by-discipline breakdown. Cayetano welcomed the commitment but urged CHED, SUCs and DOH to create a dedicated team because faculty gaps and institutional workload were slowing action.\n\nSmoke-free and vape-free campuses; student physical activity: Cayetano reminded SUC presidents that campuses should be smoke-free and vape-free, citing high youth vaping and urging leaders to be aware and set an example. She also shared studies discussed with DepEd and DOH indicating that children's academic performance improved with more playtime or structured physical activity. She urged SUCs to find ways to make room for activity despite academic time demands, suggesting the findings could also matter for teenagers and young adults.\n\nCoffee-tax proposal and support for coffee farmers: Cayetano rejected a House resource person's proposal to tax coffee, saying the Senate had not taken that position and the proposal was not expected to advance in the House. She emphasized that the Philippines produces coffee and supports its farmers.",
+          "citations": [
+            {
+              "stable_id": "asr-000203",
+              "start_seconds": 1770.04,
+              "clock": "00:29:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000203"
+            },
+            {
+              "stable_id": "asr-000284",
+              "start_seconds": 2016.32,
+              "clock": "00:33:36",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000284"
+            },
+            {
+              "stable_id": "asr-000321",
+              "start_seconds": 2177.88,
+              "clock": "00:36:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000321"
+            },
+            {
+              "stable_id": "asr-000532",
+              "start_seconds": 3510.8,
+              "clock": "00:58:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000532"
+            },
+            {
+              "stable_id": "asr-000547",
+              "start_seconds": 3561.34,
+              "clock": "00:59:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000547"
+            },
+            {
+              "stable_id": "asr-000554",
+              "start_seconds": 3578.44,
+              "clock": "00:59:38",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000554"
+            },
+            {
+              "stable_id": "asr-000474",
+              "start_seconds": 3261.16,
+              "clock": "00:54:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000474"
+            },
+            {
+              "stable_id": "asr-000476",
+              "start_seconds": 3267.42,
+              "clock": "00:54:27",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000476"
+            },
+            {
+              "stable_id": "asr-000477",
+              "start_seconds": 3297.42,
+              "clock": "00:54:57",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000477"
+            },
+            {
+              "stable_id": "asr-000482",
+              "start_seconds": 3340.04,
+              "clock": "00:55:40",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000482"
+            },
+            {
+              "stable_id": "asr-000485",
+              "start_seconds": 3364.8199999999997,
+              "clock": "00:56:04",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000485"
+            },
+            {
+              "stable_id": "asr-000490",
+              "start_seconds": 3393.66,
+              "clock": "00:56:33",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000490"
+            },
+            {
+              "stable_id": "asr-000502",
+              "start_seconds": 3423.22,
+              "clock": "00:57:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000502"
+            },
+            {
+              "stable_id": "asr-000657",
+              "start_seconds": 3803.7,
+              "clock": "01:03:23",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000657"
+            },
+            {
+              "stable_id": "asr-000661",
+              "start_seconds": 3811.58,
+              "clock": "01:03:31",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000661"
+            },
+            {
+              "stable_id": "asr-000663",
+              "start_seconds": 3815.8,
+              "clock": "01:03:35",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000663"
+            },
+            {
+              "stable_id": "asr-000730",
+              "start_seconds": 3952.94,
+              "clock": "01:05:52",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000730"
+            },
+            {
+              "stable_id": "asr-000734",
+              "start_seconds": 3964.64,
+              "clock": "01:06:04",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000734"
+            },
+            {
+              "stable_id": "asr-000737",
+              "start_seconds": 3976.12,
+              "clock": "01:06:16",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000737"
+            },
+            {
+              "stable_id": "asr-000738",
+              "start_seconds": 3979.7799999999997,
+              "clock": "01:06:19",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000738"
+            },
+            {
+              "stable_id": "asr-000744",
+              "start_seconds": 3994.78,
+              "clock": "01:06:34",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000744"
+            },
+            {
+              "stable_id": "asr-000674",
+              "start_seconds": 3838.96,
+              "clock": "01:03:58",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000674"
+            },
+            {
+              "stable_id": "asr-000679",
+              "start_seconds": 3848.48,
+              "clock": "01:04:08",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000679"
+            },
+            {
+              "stable_id": "asr-000683",
+              "start_seconds": 3855.6,
+              "clock": "01:04:15",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000683"
+            },
+            {
+              "stable_id": "asr-000686",
+              "start_seconds": 3860.9,
+              "clock": "01:04:20",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000686"
+            }
+          ]
+        },
+        {
+          "label": "Senator Paolo Benigno \"Bam\" Aquino IV",
+          "text": "Education subsidies, student costs and completion: Aquino and Villanueva argued that free tuition alone does not cover students' costs: Villanueva described the need to pay for transport and food and warned that students may leave school if support stops. Aquino cited a tertiary completion rate of about 66 percent, which Villanueva confirmed. Aquino suggested, while acknowledging there was no formal study, that free tuition and additional subsidies might contribute to the completion rate; Villanueva agreed that free education had been a game-changing government initiative. The proposed causal link remained Aquino's view rather than a cited research finding.",
+          "citations": [
+            {
+              "stable_id": "asr-000825",
+              "start_seconds": 4219.7,
+              "clock": "01:10:19",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000825"
+            },
+            {
+              "stable_id": "asr-000842",
+              "start_seconds": 4269.34,
+              "clock": "01:11:09",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000842"
+            },
+            {
+              "stable_id": "asr-000859",
+              "start_seconds": 4372.56,
+              "clock": "01:12:52",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000859"
+            },
+            {
+              "stable_id": "asr-000860",
+              "start_seconds": 4380.86,
+              "clock": "01:13:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000860"
+            },
+            {
+              "stable_id": "asr-000863",
+              "start_seconds": 4399.72,
+              "clock": "01:13:19",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000863"
+            }
+          ]
+        },
+        {
+          "label": "Senator Robinhood C. Padilla",
+          "text": "History curriculum consultation and summit: Senator Robinhood C. Padilla asked Senator Joel Villanueva for the final status of CHED's review of Philippine history in the curriculum, saying it appeared that history might be removed or reduced to only a few units. Villanueva said the CHED chair had committed to keep Padilla's office updated. He reported that nationwide consultations had concluded and that initial feedback emphasized the importance of Philippine history. A national summit was planned for the first quarter to refine the issue further; the chair committed to invite Padilla, history professors and other experts. Villanueva added that the University of the Philippines Vice President for Academic Affairs had recently submitted a report to be included in the discussion.\n\nCHED and SUCs deemed-submitted disposition: After the exchange, Majority Leader Senator Juan Miguel \"Migz\" F. Zubiri moved that the budgets of the Commission on Higher Education (CHED) and the State Universities and Colleges (SUCs) be deemed submitted. Senate President Sherwin \"Win\" T. Gatchalian called for objections; hearing none, he declared both budgets deemed submitted.",
+          "citations": [
+            {
+              "stable_id": "asr-000955",
+              "start_seconds": 4918.98,
+              "clock": "01:21:58",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000955"
+            },
+            {
+              "stable_id": "asr-000963",
+              "start_seconds": 4967.98,
+              "clock": "01:22:47",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000963"
+            },
+            {
+              "stable_id": "asr-000967",
+              "start_seconds": 4982.98,
+              "clock": "01:23:02",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000967"
+            },
+            {
+              "stable_id": "asr-000984",
+              "start_seconds": 5103.98,
+              "clock": "01:25:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000984"
+            },
+            {
+              "stable_id": "asr-000986",
+              "start_seconds": 5121.98,
+              "clock": "01:25:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000986"
+            },
+            {
+              "stable_id": "asr-000995",
+              "start_seconds": 5180.98,
+              "clock": "01:26:20",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000995"
+            },
+            {
+              "stable_id": "asr-000997",
+              "start_seconds": 5194.98,
+              "clock": "01:26:34",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-000997"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "agency-dmw-owwa",
+      "label": "Department of Migrant Workers and Overseas Workers Welfare Administration",
+      "items": [
+        {
+          "label": "Department of Migrant Workers and Overseas Workers Welfare Administration FY2027 budget presentation",
+          "text": "Villanueva described the Department as a home for overseas Filipino workers (OFWs), supporting them from preparation for departure through return. He reported 2.2 million OFW deployments in 2025: 1.73 million land-based and nearly 470,000 sea-based. He also reported USD35.63 billion in 2025 cash remittances, a record high and 3.3 percent above 2024. Amid the Middle East crisis, he said thousands had lost jobs and OFW deployments fell 20.7 percent from January through September 2026. He reported that OWWA had repatriated 11,157 overseas Filipinos from 20 countries. Villanueva said the aim was to ensure support and safe return, with decent work and stable livelihoods at home so overseas employment could be a choice rather than a necessity.",
+          "citations": [
+            {
+              "stable_id": "asr-001053",
+              "start_seconds": 5771.96,
+              "clock": "01:36:11",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001053"
+            },
+            {
+              "stable_id": "asr-001059",
+              "start_seconds": 5783.9,
+              "clock": "01:36:23",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001059"
+            },
+            {
+              "stable_id": "asr-001061",
+              "start_seconds": 5787.76,
+              "clock": "01:36:27",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001061"
+            },
+            {
+              "stable_id": "asr-001063",
+              "start_seconds": 5791.28,
+              "clock": "01:36:31",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001063"
+            },
+            {
+              "stable_id": "asr-001065",
+              "start_seconds": 5795.86,
+              "clock": "01:36:35",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001065"
+            },
+            {
+              "stable_id": "asr-001066",
+              "start_seconds": 5798.22,
+              "clock": "01:36:38",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001066"
+            },
+            {
+              "stable_id": "asr-001067",
+              "start_seconds": 5799.84,
+              "clock": "01:36:39",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001067"
+            },
+            {
+              "stable_id": "asr-001068",
+              "start_seconds": 5801.64,
+              "clock": "01:36:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001068"
+            },
+            {
+              "stable_id": "asr-001069",
+              "start_seconds": 5803.64,
+              "clock": "01:36:43",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001069"
+            },
+            {
+              "stable_id": "asr-001070",
+              "start_seconds": 5805.76,
+              "clock": "01:36:45",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001070"
+            },
+            {
+              "stable_id": "asr-001127",
+              "start_seconds": 5918.74,
+              "clock": "01:38:38",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001127"
+            },
+            {
+              "stable_id": "asr-001129",
+              "start_seconds": 5923.3,
+              "clock": "01:38:43",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001129"
+            },
+            {
+              "stable_id": "asr-001130",
+              "start_seconds": 5925.0,
+              "clock": "01:38:45",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001130"
+            },
+            {
+              "stable_id": "asr-001132",
+              "start_seconds": 5928.72,
+              "clock": "01:38:48",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001132"
+            },
+            {
+              "stable_id": "asr-001134",
+              "start_seconds": 5933.1,
+              "clock": "01:38:53",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001134"
+            },
+            {
+              "stable_id": "asr-001150",
+              "start_seconds": 5965.24,
+              "clock": "01:39:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001150"
+            }
+          ]
+        },
+        {
+          "label": "Senator Risa Hontiveros",
+          "text": "Household-service worker pay and employment protections: Hontiveros said around 800,000 Filipinos worked overseas as household service workers, many in the Middle East and Southeast Asia, and raised excessive hours, lack of rest and pay below minimum standards. Villanueva said DMW had raised the minimum monthly salary he cited from USD 400 to USD 500. He described pre-deployment contract verification for pay, rest days, accommodation, food and benefits; screening and monitoring of recruitment agencies, foreign principals and employers; direct assistance through Migrant Workers Offices; welfare and legal assistance, repatriation when needed, and a 24/7 hotline. He also described a Know Your Employer scheme and bilateral coordination with destination countries to enforce agreed protections.\n\nUnderstandable employment contracts and bilateral labor agreements: Hontiveros asked for standard employment contracts in Filipino and other Philippine languages. Villanueva said current contracts were written in the host-country language with an English translation, and recruiters were required to explain terms in a language workers understood through pre-departure and post-arrival orientations. He agreed to a Filipino version and said the DMW Secretary supported the suggestion to consider other Philippine-language versions. Hontiveros cited Republic Act 10022 and asked about 2027 bilateral labor agreement (BLA) targets. Villanueva set a target of 8 to 12 BLAs or related cooperation instruments. Villanueva clarified that planned agreements would include additional high-risk destinations after Hontiveros asked whether these were already covered. He separately listed countries across Asia-Pacific, including New Zealand, Japan, Palau, South Korea, Mongolia, Cambodia, Timor-Leste, Sri Lanka, Maldives, Singapore and Bangladesh. Villanueva said migrant-worker organizations already had a consultation mechanism in BLA development, which DMW would broaden and strengthen.\n\nU.S. seafarer cases and assistance: Hontiveros cited Filipino Workers Center documentation of 171 cases involving Filipino seafarers across 28 vessels, eight cruise lines, 10 ports of call and three airports, and asked what assistance DMW had provided. Villanueva said roughly 100 of an estimated 400 affected seafarers had received financial assistance. A job and wellness fair drew 114 seafarers; 74 were assessed as qualified for employment opportunities, with others undergoing further evaluation. DMW had issued advisories to Filipino cruise-ship crew about risks and legal consequences involving child sexual abuse material. Hontiveros relayed seafarers' and the Center's account that immigration and later criminal allegations were fabricated; Villanueva said ongoing assistance included a planned seafarer welfare and crisis-management officer and coordination with the Philippine Embassy, Migrant Workers Office and U.S. Customs and Border Protection. He described a plan for department lawyers to serve seafarers and other OFWs in the United States, with legal counsel, detention monitoring and coordination with local authorities.\n\nSeafarer bond ruling, pending cases and AKSYON Fund distinction: Hontiveros welcomed the Supreme Court decision she described as declaring the seafarer bond requirement unconstitutional and asked how many cases remained pending. Villanueva said DMW had no immediate count and would coordinate with her office and the Department of Labor and Employment (DOLE), National Labor Relations Commission (NLRC) and other agencies. He said DMW would recommend suspending orders requiring a bond while the matter proceeded, but said authority over the judgment-and-award provision in the Magna Carta of Filipino Seafarers implementing rules rested with DOLE and NLRC; DMW would make representations on the rules. Villanueva added that not a single cent from the AKSYON Fund had been spent on seafarer bond payments.\n\nReports of Filipinos seeking return from Ukraine: Hontiveros raised social-media reports of about 30 Filipinos seeking help to return from Russian-occupied parts of Ukraine after being recruited for janitorial or construction work, and asked DMW and the Department of Foreign Affairs (DFA) to locate them and help evacuate them from areas without direct consular access. Villanueva said DMW and DFA were contacting relevant embassies and security agencies, but the information was still raw and being validated. Asked whether a previously arrested illegal recruiter was involved, he said four potential victims had been prevented from being trafficked and two suspects were under investigation. The case was at the build-up stage; the suspects' prior arrest histories had not been established, and he withheld sensitive details while work continued.\n\nDMW and OWWA budgets deemed submitted: After Hontiveros finished her questions, Majority Leader Senator Juan Miguel \"Migz\" F. Zubiri said Senator Robinhood C. Padilla would forgo questions because Hontiveros had covered them. Zubiri moved to have the budgets of DMW, its Office of the Secretary and the Overseas Workers Welfare Administration (OWWA) deemed submitted. Senate President Sherwin \"Win\" T. Gatchalian asked for objections, heard none and declared the DMW and OWWA budgets deemed submitted.",
+          "citations": [
+            {
+              "stable_id": "asr-001170",
+              "start_seconds": 6017.38,
+              "clock": "01:40:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001170"
+            },
+            {
+              "stable_id": "asr-001178",
+              "start_seconds": 6046.1,
+              "clock": "01:40:46",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001178"
+            },
+            {
+              "stable_id": "asr-001188",
+              "start_seconds": 6089.24,
+              "clock": "01:41:29",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001188"
+            },
+            {
+              "stable_id": "asr-001195",
+              "start_seconds": 6120.74,
+              "clock": "01:42:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001195"
+            },
+            {
+              "stable_id": "asr-001196",
+              "start_seconds": 6127.96,
+              "clock": "01:42:07",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001196"
+            },
+            {
+              "stable_id": "asr-001197",
+              "start_seconds": 6133.38,
+              "clock": "01:42:13",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001197"
+            },
+            {
+              "stable_id": "asr-001205",
+              "start_seconds": 6178.58,
+              "clock": "01:42:58",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001205"
+            },
+            {
+              "stable_id": "asr-001209",
+              "start_seconds": 6211.86,
+              "clock": "01:43:31",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001209"
+            },
+            {
+              "stable_id": "asr-001229",
+              "start_seconds": 6323.22,
+              "clock": "01:45:23",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001229"
+            },
+            {
+              "stable_id": "asr-001234",
+              "start_seconds": 6441.32,
+              "clock": "01:47:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001234"
+            },
+            {
+              "stable_id": "asr-001237-split-2",
+              "start_seconds": 6546.96,
+              "clock": "01:49:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001237-split-2"
+            },
+            {
+              "stable_id": "asr-001238-split-2",
+              "start_seconds": 6583.28,
+              "clock": "01:49:43",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001238-split-2"
+            },
+            {
+              "stable_id": "asr-001239",
+              "start_seconds": 6591.32,
+              "clock": "01:49:51",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001239"
+            },
+            {
+              "stable_id": "asr-001240-split-4",
+              "start_seconds": 6638.04,
+              "clock": "01:50:38",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001240-split-4"
+            },
+            {
+              "stable_id": "asr-001242-split-2",
+              "start_seconds": 6695.4,
+              "clock": "01:51:35",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001242-split-2"
+            },
+            {
+              "stable_id": "asr-001243-split-2",
+              "start_seconds": 6713.44,
+              "clock": "01:51:53",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001243-split-2"
+            },
+            {
+              "stable_id": "asr-001247-split-3",
+              "start_seconds": 6838.8,
+              "clock": "01:53:58",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001247-split-3"
+            },
+            {
+              "stable_id": "asr-001248",
+              "start_seconds": 6861.32,
+              "clock": "01:54:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001248"
+            },
+            {
+              "stable_id": "asr-001249",
+              "start_seconds": 6891.32,
+              "clock": "01:54:51",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001249"
+            },
+            {
+              "stable_id": "asr-001250",
+              "start_seconds": 6921.32,
+              "clock": "01:55:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001250"
+            },
+            {
+              "stable_id": "asr-001254",
+              "start_seconds": 7041.32,
+              "clock": "01:57:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001254"
+            },
+            {
+              "stable_id": "asr-001256",
+              "start_seconds": 7101.32,
+              "clock": "01:58:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001256"
+            },
+            {
+              "stable_id": "asr-001256-split-2",
+              "start_seconds": 7114.719,
+              "clock": "01:58:34",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001256-split-2"
+            },
+            {
+              "stable_id": "asr-001257",
+              "start_seconds": 7131.32,
+              "clock": "01:58:51",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001257"
+            },
+            {
+              "stable_id": "asr-001267",
+              "start_seconds": 7256.64,
+              "clock": "02:00:56",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001267"
+            },
+            {
+              "stable_id": "asr-001268",
+              "start_seconds": 7264.32,
+              "clock": "02:01:04",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001268"
+            },
+            {
+              "stable_id": "asr-001271",
+              "start_seconds": 7279.12,
+              "clock": "02:01:19",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001271"
+            },
+            {
+              "stable_id": "asr-001277",
+              "start_seconds": 7339.12,
+              "clock": "02:02:19",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001277"
+            },
+            {
+              "stable_id": "asr-001278",
+              "start_seconds": 7360.56,
+              "clock": "02:02:40",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001278"
+            },
+            {
+              "stable_id": "asr-001300",
+              "start_seconds": 7464.62,
+              "clock": "02:04:24",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001300"
+            },
+            {
+              "stable_id": "asr-001302",
+              "start_seconds": 7479.86,
+              "clock": "02:04:39",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001302"
+            },
+            {
+              "stable_id": "asr-001308",
+              "start_seconds": 7517.52,
+              "clock": "02:05:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001308"
+            },
+            {
+              "stable_id": "asr-001309",
+              "start_seconds": 7525.3,
+              "clock": "02:05:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001309"
+            },
+            {
+              "stable_id": "asr-001314",
+              "start_seconds": 7547.52,
+              "clock": "02:05:47",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001314"
+            },
+            {
+              "stable_id": "asr-001315",
+              "start_seconds": 7553.36,
+              "clock": "02:05:53",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001315"
+            },
+            {
+              "stable_id": "asr-001317",
+              "start_seconds": 7568.3,
+              "clock": "02:06:08",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001317"
+            },
+            {
+              "stable_id": "asr-001322",
+              "start_seconds": 7594.96,
+              "clock": "02:06:34",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001322"
+            },
+            {
+              "stable_id": "asr-001324",
+              "start_seconds": 7607.52,
+              "clock": "02:06:47",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001324"
+            },
+            {
+              "stable_id": "asr-001327",
+              "start_seconds": 7637.52,
+              "clock": "02:07:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001327"
+            },
+            {
+              "stable_id": "asr-001343",
+              "start_seconds": 7727.52,
+              "clock": "02:08:47",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001343"
+            },
+            {
+              "stable_id": "asr-001344",
+              "start_seconds": 7733.88,
+              "clock": "02:08:53",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001344"
+            },
+            {
+              "stable_id": "asr-001347",
+              "start_seconds": 7753.32,
+              "clock": "02:09:13",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001347"
+            },
+            {
+              "stable_id": "asr-001348",
+              "start_seconds": 7757.52,
+              "clock": "02:09:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001348"
+            },
+            {
+              "stable_id": "asr-001350",
+              "start_seconds": 7767.0599999999995,
+              "clock": "02:09:27",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001350"
+            },
+            {
+              "stable_id": "asr-001351",
+              "start_seconds": 7777.58,
+              "clock": "02:09:37",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001351"
+            },
+            {
+              "stable_id": "asr-001352-split-3",
+              "start_seconds": 7797.079,
+              "clock": "02:09:57",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001352-split-3"
+            },
+            {
+              "stable_id": "asr-001364",
+              "start_seconds": 7877.52,
+              "clock": "02:11:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001364"
+            },
+            {
+              "stable_id": "asr-001383",
+              "start_seconds": 7952.94,
+              "clock": "02:12:32",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001383"
+            },
+            {
+              "stable_id": "asr-001387",
+              "start_seconds": 7967.52,
+              "clock": "02:12:47",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001387"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "agency-dpwh",
+      "label": "Department of Public Works and Highways",
+      "items": [
+        {
+          "label": "Senator Panfilo \"Ping\" M. Lacson",
+          "text": "Public construction slowdown and infrastructure response: Lacson cited a 29% average public-construction contraction from January through September and linked the decline to the reported 2.1% GDP growth figure; his chart showed contractions of 31.5% in Q1, 33.4% in Q2 and 15.1% in Q3. Ejercito described a focus on flagship projects, including bridges, the Laguna Lakeshore Highway, Maharlika Highway improvements and bypass roads, alongside early procurement and safeguards after the flood-control controversy. He said the committee restored funding for FAPs and flagship projects to support construction and growth. Lacson asked whether economic internal rates of return were compared; he cited a 10-12% estimate for large projects based on Asian Development Bank or World Bank material.\n\nForeign-assisted priorities, local infrastructure and funding sources: Lacson argued that Senate funding should favor foreign-assisted and high-impact projects over lower-priority local works, and asked how project returns were evaluated. Ejercito explained that the committee restored FAPs and flagship projects while reviewing loan proceeds due and the GOP counterpart needed to deliver them; any additional fiscal space would go to high-impact projects, including the Bataan-Cavite Interlink Bridge, Laguna Lakeshore Highway and regional projects. He estimated that PHP1.3 trillion in infrastructure spending, or about PHP300 billion per quarter, would support a 5-6% growth target. These are the sponsor's stated spending and growth estimates, not a DPWH appropriation total.\n\nGDP targets and closing observations: At the close, Lacson relayed Development Budget Coordination Committee scenarios: 3.5% GDP growth would require 6.7% in the last quarter, while reaching 5% would require 11.7%. These were cited as estimates and targets. Ejercito said timely passage would enable early procurement and faster construction spending; Senate President Sherwin \"Win\" T. Gatchalian thanked Lacson for his scrutiny and said the Senate and department would continue working to improve the FY2027 DPWH budget.",
+          "citations": [
+            {
+              "stable_id": "asr-001439",
+              "start_seconds": 8687.36,
+              "clock": "02:24:47",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001439"
+            },
+            {
+              "stable_id": "asr-001469",
+              "start_seconds": 8839.58,
+              "clock": "02:27:19",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001469"
+            },
+            {
+              "stable_id": "asr-001484",
+              "start_seconds": 8951.76,
+              "clock": "02:29:11",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001484"
+            },
+            {
+              "stable_id": "asr-001854",
+              "start_seconds": 10115.74,
+              "clock": "02:48:35",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001854"
+            },
+            {
+              "stable_id": "asr-001835",
+              "start_seconds": 10082.76,
+              "clock": "02:48:02",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001835"
+            },
+            {
+              "stable_id": "asr-001836",
+              "start_seconds": 10085.0,
+              "clock": "02:48:05",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001836"
+            },
+            {
+              "stable_id": "asr-001846",
+              "start_seconds": 10106.74,
+              "clock": "02:48:26",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001846"
+            },
+            {
+              "stable_id": "asr-001442",
+              "start_seconds": 8714.1,
+              "clock": "02:25:14",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001442"
+            },
+            {
+              "stable_id": "asr-001457",
+              "start_seconds": 8768.78,
+              "clock": "02:26:08",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001457"
+            },
+            {
+              "stable_id": "asr-001449",
+              "start_seconds": 8753.16,
+              "clock": "02:25:53",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001449"
+            },
+            {
+              "stable_id": "asr-001452",
+              "start_seconds": 8759.68,
+              "clock": "02:25:59",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001452"
+            },
+            {
+              "stable_id": "asr-001456",
+              "start_seconds": 8766.82,
+              "clock": "02:26:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001456"
+            },
+            {
+              "stable_id": "asr-001788",
+              "start_seconds": 10007.08,
+              "clock": "02:46:47",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001788"
+            },
+            {
+              "stable_id": "asr-001810",
+              "start_seconds": 10041.98,
+              "clock": "02:47:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001810"
+            },
+            {
+              "stable_id": "asr-001903",
+              "start_seconds": 10203.58,
+              "clock": "02:50:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001903"
+            },
+            {
+              "stable_id": "asr-001929",
+              "start_seconds": 10255.98,
+              "clock": "02:50:55",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001929"
+            },
+            {
+              "stable_id": "asr-001942",
+              "start_seconds": 10277.64,
+              "clock": "02:51:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001942"
+            },
+            {
+              "stable_id": "asr-001755",
+              "start_seconds": 9955.28,
+              "clock": "02:45:55",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001755"
+            },
+            {
+              "stable_id": "asr-001757",
+              "start_seconds": 9959.54,
+              "clock": "02:45:59",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001757"
+            },
+            {
+              "stable_id": "asr-001753",
+              "start_seconds": 9949.46,
+              "clock": "02:45:49",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001753"
+            },
+            {
+              "stable_id": "asr-001754",
+              "start_seconds": 9951.1,
+              "clock": "02:45:51",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-001754"
+            },
+            {
+              "stable_id": "asr-002555",
+              "start_seconds": 12160.68,
+              "clock": "03:22:40",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002555"
+            },
+            {
+              "stable_id": "asr-002576",
+              "start_seconds": 12232.58,
+              "clock": "03:23:52",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002576"
+            },
+            {
+              "stable_id": "asr-002590",
+              "start_seconds": 12258.6,
+              "clock": "03:24:18",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002590"
+            },
+            {
+              "stable_id": "asr-002608",
+              "start_seconds": 12315.74,
+              "clock": "03:25:15",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002608"
+            },
+            {
+              "stable_id": "asr-002564",
+              "start_seconds": 12192.9,
+              "clock": "03:23:12",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002564"
+            },
+            {
+              "stable_id": "asr-002558",
+              "start_seconds": 12174.5,
+              "clock": "03:22:54",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002558"
+            },
+            {
+              "stable_id": "asr-002562",
+              "start_seconds": 12186.88,
+              "clock": "03:23:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002562"
+            },
+            {
+              "stable_id": "asr-002560",
+              "start_seconds": 12179.12,
+              "clock": "03:22:59",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002560"
+            }
+          ]
+        },
+        {
+          "label": "Senator Robinhood C. Padilla",
+          "text": "Central Luzon flooding and basin-scale mitigation plan: Senator Robinhood C. Padilla asked about prolonged flooding in San Simon, Macabebe and Calumpit, where residents had endured floodwater for almost a year and were becoming ill. Sponsor Senator Joseph Victor \"JV\" G. Ejercito said DPWH was following the Pampanga River Basin Master Plan. He described a long-term approach that included five upstream sabo dams to slow water from the Sierra Madre and retain it, as well as detention basins in urban areas. The feasibility studies were expected to finish by the first quarter of 2027. Ejercito said procurement could begin by April 2027, followed by construction, if the necessary budget was protected, and called the plan a priority for Central Luzon flood mitigation and water retention.\n\nNorth Luzon East Expressway: project cost and current PPP approval path: Padilla raised the North Luzon East Expressway (NLEE), a proposed Public-Private Partnership (PPP) tollway he said began in 2007, with a 100-kilometer, four-lane route and a 15.2-million-cubic-meter catchment area. He stated the project cost as PHP15.10 billion and described it as having no government cost. Padilla cited prior awards and actions by the National Economic and Development Authority (NEDA), Department of Justice (DOJ), and DPWH Legal Service, and asked why there was still no notice to proceed. Ejercito replied that the older project had been pursued under the Build-Operate-Transfer (BOT) framework, but approval under the applicable PPP process remained incomplete; DPWH officials had asked the PPP Center, which reported no approval at that time. Ejercito said the project would need to comply with the current PPP process and be resubmitted as a new proposal under the PPP Code. He also stated that the feasibility study was valid for five years.\n\nAlleged payment demand and distinct Senate and DPWH investigations: Padilla alleged that someone was seeking PHP100 million to get the NLEE project approved. Ejercito said the DPWH Secretary would look into the matter. After the suspension, Majority Leader Senator Juan Miguel \"Migz\" F. Zubiri, acting as Rules Committee chair, moved to refer the subject to the Senate Blue Ribbon Committee as primary committee and the Public Works Committee as secondary committee; Senate President Sherwin \"Win\" T. Gatchalian heard no objection and approved the motion. Separately, Gatchalian reported that the DPWH Secretary had agreed to an internal DPWH investigation, revival of the project files, a committee briefing and coordination with Padilla. Senator Joel Villanueva supported a DPWH investigation in addition to the Senate inquiry, asked Padilla to share his information with both committees and the Secretary, and requested an update. Gatchalian said Padilla had indicated agreement, and Zubiri promised the committees would investigate.\n\nDPWH budget deemed submitted; written questions to follow: After the inquiry commitments, Majority Leader Zubiri said no other member wished to interpellate the DPWH budget and moved to deem the Department and Office of the Secretary budgets submitted. Senate President Gatchalian heard no objection and declared the DPWH budget deemed submitted. Zubiri then indicated that questions involving Senator Imee R. Marcos would be sent to the Secretary for answers and a subsequent report; Zubiri moved to suspend the session, and Gatchalian suspended it.",
+          "citations": [
+            {
+              "stable_id": "asr-002623",
+              "start_seconds": 12391.3,
+              "clock": "03:26:31",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002623"
+            },
+            {
+              "stable_id": "asr-002642",
+              "start_seconds": 12448.96,
+              "clock": "03:27:28",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002642"
+            },
+            {
+              "stable_id": "asr-002655",
+              "start_seconds": 12494.72,
+              "clock": "03:28:14",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002655"
+            },
+            {
+              "stable_id": "asr-002668",
+              "start_seconds": 12517.92,
+              "clock": "03:28:37",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002668"
+            },
+            {
+              "stable_id": "asr-002704",
+              "start_seconds": 12600.0,
+              "clock": "03:30:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002704"
+            },
+            {
+              "stable_id": "asr-002705",
+              "start_seconds": 12613.64,
+              "clock": "03:30:13",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002705"
+            },
+            {
+              "stable_id": "asr-002706",
+              "start_seconds": 12627.4,
+              "clock": "03:30:27",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002706"
+            },
+            {
+              "stable_id": "asr-002717",
+              "start_seconds": 12717.4,
+              "clock": "03:31:57",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002717"
+            },
+            {
+              "stable_id": "asr-002720",
+              "start_seconds": 12757.0,
+              "clock": "03:32:37",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002720"
+            },
+            {
+              "stable_id": "asr-002726",
+              "start_seconds": 12807.4,
+              "clock": "03:33:27",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002726"
+            },
+            {
+              "stable_id": "asr-002738",
+              "start_seconds": 12876.02,
+              "clock": "03:34:36",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002738"
+            },
+            {
+              "stable_id": "asr-002781",
+              "start_seconds": 13017.4,
+              "clock": "03:36:57",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002781"
+            },
+            {
+              "stable_id": "asr-002783",
+              "start_seconds": 13055.48,
+              "clock": "03:37:35",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002783"
+            },
+            {
+              "stable_id": "asr-002785",
+              "start_seconds": 13072.9,
+              "clock": "03:37:52",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002785"
+            },
+            {
+              "stable_id": "asr-002789",
+              "start_seconds": 13105.06,
+              "clock": "03:38:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002789"
+            },
+            {
+              "stable_id": "asr-002763",
+              "start_seconds": 12980.42,
+              "clock": "03:36:20",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002763"
+            },
+            {
+              "stable_id": "asr-002803",
+              "start_seconds": 13402.9,
+              "clock": "03:43:22",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002803"
+            },
+            {
+              "stable_id": "asr-002804",
+              "start_seconds": 13432.9,
+              "clock": "03:43:52",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002804"
+            },
+            {
+              "stable_id": "asr-002804-split-2",
+              "start_seconds": 13437.3,
+              "clock": "03:43:57",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002804-split-2"
+            },
+            {
+              "stable_id": "asr-002804-split-4",
+              "start_seconds": 13447.0,
+              "clock": "03:44:07",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002804-split-4"
+            },
+            {
+              "stable_id": "asr-002805",
+              "start_seconds": 13462.9,
+              "clock": "03:44:22",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002805"
+            },
+            {
+              "stable_id": "asr-002806",
+              "start_seconds": 13492.9,
+              "clock": "03:44:52",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002806"
+            },
+            {
+              "stable_id": "asr-002810",
+              "start_seconds": 13511.1,
+              "clock": "03:45:11",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002810"
+            },
+            {
+              "stable_id": "asr-002814",
+              "start_seconds": 13541.04,
+              "clock": "03:45:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002814"
+            },
+            {
+              "stable_id": "asr-002818",
+              "start_seconds": 13563.1,
+              "clock": "03:46:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002818"
+            },
+            {
+              "stable_id": "asr-002823",
+              "start_seconds": 13581.26,
+              "clock": "03:46:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002823"
+            },
+            {
+              "stable_id": "asr-002829",
+              "start_seconds": 13605.76,
+              "clock": "03:46:45",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002829"
+            },
+            {
+              "stable_id": "asr-002832",
+              "start_seconds": 13617.24,
+              "clock": "03:46:57",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002832"
+            },
+            {
+              "stable_id": "asr-002834",
+              "start_seconds": 13622.76,
+              "clock": "03:47:02",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002834"
+            },
+            {
+              "stable_id": "asr-002837",
+              "start_seconds": 13633.52,
+              "clock": "03:47:13",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002837"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "agency-congress",
+      "label": "Congress of the Philippines",
+      "items": [
+        {
+          "label": "Congress of the Philippines proposed 2027 budget, Senate staff and relocation exchange",
+          "text": "After Ejercito said the sponsors were ready for questions, Senator Joel Villanueva said he was tempted to move to suspend the rules for questions to the Senate Secretary-General, but instead thanked employees of the Senate, Commission on Appointments and Congress. Zubiri added that Senate staff had worked extended weeks during budget and impeachment proceedings; Ejercito agreed and thanked the Secretariat and Legislative Budget Research and Monitoring Office staff. Zubiri then said no member wished to interpellate the budget and moved that the Congress budgets be deemed submitted.",
+          "citations": [
+            {
+              "stable_id": "asr-002889",
+              "start_seconds": 13986.48,
+              "clock": "03:53:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002889"
+            },
+            {
+              "stable_id": "asr-002922",
+              "start_seconds": 14123.56,
+              "clock": "03:55:23",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002922"
+            },
+            {
+              "stable_id": "asr-002937",
+              "start_seconds": 14181.4,
+              "clock": "03:56:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002937"
+            },
+            {
+              "stable_id": "asr-002962",
+              "start_seconds": 14264.0,
+              "clock": "03:57:44",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002962"
+            },
+            {
+              "stable_id": "asr-002964",
+              "start_seconds": 14275.84,
+              "clock": "03:57:55",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002964"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "procedure-112-013",
+      "label": "Closing motions and adjournment",
+      "items": [
+        {
+          "label": "Congress of the Philippines budgets deemed submitted",
+          "text": "Senate President Sherwin \"Win\" T. Gatchalian called for objections to Majority Leader Senator Juan Miguel \"Migz\" F. Zubiri's motion covering the Senate, Senate Electoral Tribunal (SET), Commission on Appointments, House of Representatives, and House of Representatives Electoral Tribunal (HRET). Hearing none, Gatchalian declared those budgets deemed submitted.",
+          "citations": [
+            {
+              "stable_id": "asr-002965",
+              "start_seconds": 14281.16,
+              "clock": "03:58:01",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002965"
+            },
+            {
+              "stable_id": "asr-002967",
+              "start_seconds": 14287.48,
+              "clock": "03:58:07",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002967"
+            }
+          ]
+        },
+        {
+          "label": "Laguna Lake Development Authority budget noted as approved",
+          "text": "Zubiri said the Laguna Lake Development Authority (LLDA) had been left out during the earlier Department of Environment and Natural Resources (DENR) budget proceeding and stated that its budget was approved. Gatchalian confirmed that the LLDA budget was \"truly approved.\"",
+          "citations": [
+            {
+              "stable_id": "asr-002968",
+              "start_seconds": 14293.44,
+              "clock": "03:58:13",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002968"
+            },
+            {
+              "stable_id": "asr-002971",
+              "start_seconds": 14305.84,
+              "clock": "03:58:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002971"
+            }
+          ]
+        },
+        {
+          "label": "Leaders mark completion of five-day floor deliberations",
+          "text": "Senate President Gatchalian described the five-day floor budget deliberation as a record-setting process and credited the Majority Leader, Finance Committee chair and members. Majority Leader Zubiri thanked the minority for participating in fiscal oversight without slowing proceedings; Gatchalian said the questions remained substantive and the process did not diminish their quality.",
+          "citations": [
+            {
+              "stable_id": "asr-002981",
+              "start_seconds": 14350.76,
+              "clock": "03:59:10",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002981"
+            },
+            {
+              "stable_id": "asr-002991",
+              "start_seconds": 14388.08,
+              "clock": "03:59:48",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-002991"
+            },
+            {
+              "stable_id": "asr-003000",
+              "start_seconds": 14410.18,
+              "clock": "04:00:10",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-003000"
+            }
+          ]
+        },
+        {
+          "label": "House Bill No. 10858 interpellation closed; consideration suspended",
+          "text": "Zubiri moved to close the period of interpellation on House Bill No. 10858, and Gatchalian closed it after hearing no objection. After checking whether any budget had been missed, Zubiri moved to suspend consideration of the bill. Gatchalian heard no objection and approved the motion.",
+          "citations": [
+            {
+              "stable_id": "asr-003037",
+              "start_seconds": 14481.48,
+              "clock": "04:01:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-003037"
+            },
+            {
+              "stable_id": "asr-003043",
+              "start_seconds": 14493.94,
+              "clock": "04:01:33",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-003043"
+            },
+            {
+              "stable_id": "asr-003047",
+              "start_seconds": 14501.66,
+              "clock": "04:01:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-003047"
+            },
+            {
+              "stable_id": "asr-003054",
+              "start_seconds": 14516.16,
+              "clock": "04:01:56",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-003054"
+            }
+          ]
+        },
+        {
+          "label": "Session adjourned until December 4, 2026",
+          "text": "Zubiri moved to adjourn the session until 3:00 p.m. Friday, December 4, 2026, unless otherwise advised. Senate President Gatchalian called for objections; hearing none, he declared the session adjourned to that time.",
+          "citations": [
+            {
+              "stable_id": "asr-003063",
+              "start_seconds": 14532.0,
+              "clock": "04:02:12",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-003063"
+            },
+            {
+              "stable_id": "asr-003066",
+              "start_seconds": 14537.84,
+              "clock": "04:02:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/112/#asr-003066"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
