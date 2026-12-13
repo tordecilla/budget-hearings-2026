@@ -11,6 +11,7 @@ body:has(.public-bicam) .masthead {position:static}
 #bicam tr[data-kind="Agency"] {background:#e6edf4}
 @media(min-width:1101px) {
   .public-bicam {width:fit-content;min-width:1080px}
+  #bicam td[data-label="Item"] {white-space:normal;min-width:175px}
   #bicam tr[data-kind="Agency"]>* {border-top:1px solid #7690a6}
 }
 #bicam .bicam {color:#173653;background:#22538109}
