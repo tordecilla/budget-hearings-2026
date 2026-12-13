@@ -6,15 +6,15 @@
     const status = section.querySelector('[data-barsc-status]');
     const cellText = cell => {
       const copy = cell.cloneNode(true);
-      copy.querySelectorAll('sup').forEach(node => node.remove());
+      copy.querySelectorAll('sup, .note-trigger').forEach(node => node.remove());
       return copy.textContent.replace(/\s+/g, ' ').trim();
     };
-    const searchText = new Map(rows.map(row => [row, [...row.cells].map(cellText).join(' ').toLocaleLowerCase()]));
+    const searchText = new Map(rows.map(row => [row, [...row.cells].map(cell => [cellText(cell), cell.dataset.value].join(' ')).join(' ').toLocaleLowerCase()]));
     const empty = document.createElement('tr');
     const message = document.createElement('td');
     message.colSpan = table.tHead.rows[0].cells.length;
     message.className = 'barsc-empty';
-    message.textContent = 'No amendments match these filters.';
+    message.textContent = 'No rows match your search.';
     empty.append(message);
     table.tBodies[0].append(empty);
     const apply = () => {
@@ -33,12 +33,12 @@
     });
     section.querySelector('[data-barsc-csv]').addEventListener('click', event => {
       const headers = [...table.tHead.rows[0].cells].map(cellText);
-      const details = table.classList.contains('barsc-details');
+      const details = table.matches('.barsc-details, [data-nep-sources]');
       if (details) headers.push('NEP source');
       const records = rows.filter(row => !row.hidden).map(row => {
-        const values = [...row.cells].map(cell => cell.classList.contains('barsc-timecodes')
+        const values = [...row.cells].map(cell => cell.dataset.value ?? (cell.classList.contains('barsc-timecodes')
           ? [...cell.querySelectorAll('a')].map(a => `${a.textContent.trim()} (${a.href})`).join('; ')
-          : cellText(cell));
+          : cellText(cell)));
         if (details) {
           const sourceLink = row.querySelector('.barsc-nep-footnote');
           const source = sourceLink && document.getElementById(sourceLink.hash.slice(1));

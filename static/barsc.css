@@ -42,3 +42,6 @@
 .barsc-controls :is(input,button):focus-visible { outline:3px solid #dfb83f; outline-offset:3px; }
 .barsc-filter-status { margin:10px 0 16px; color:#58677a; font:12px/1.5 var(--sans); }
 .barsc-table tr[hidden] { display:none; }
+
+.barsc-table .hearing-ref {font-size:10px;padding-inline:8px;white-space:nowrap}
+.barsc-table .hearing-ref a {color:#52667a;font-weight:600}
