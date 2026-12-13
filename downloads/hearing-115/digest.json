@@ -513,7 +513,7 @@
     },
     {
       "key": "budget-agrarian-reform",
-      "label": "Agrarian reform",
+      "label": "Department of Agrarian Reform (DAR)",
       "items": [
         {
           "label": "Conferees keep the House amount",
@@ -603,7 +603,7 @@
     },
     {
       "key": "budget-economic-planning",
-      "label": "Economic planning",
+      "label": "Department of Economy, Planning and Development (DEPDev)",
       "items": [
         {
           "label": "Senate figures adopted for the department and attached agencies",
@@ -753,7 +753,7 @@
     },
     {
       "key": "budget-state-universities-and-colleges",
-      "label": "State universities and colleges",
+      "label": "State Universities and Colleges (SUCs)",
       "items": [
         {
           "label": "Enrollment shortfalls under free higher education",
@@ -1143,7 +1143,7 @@
     },
     {
       "key": "budget-energy",
-      "label": "Energy",
+      "label": "Department of Energy (DOE)",
       "items": [
         {
           "label": "Power rates and electricity in remote areas",
@@ -1269,7 +1269,7 @@
     },
     {
       "key": "budget-environment-and-water",
-      "label": "Environment and water",
+      "label": "Department of Environment and Natural Resources (DENR)",
       "items": [
         {
           "label": "Land, protected areas and Manila Bay",
@@ -1707,7 +1707,7 @@
     },
     {
       "key": "budget-finance",
-      "label": "Finance",
+      "label": "Department of Finance (DOF)",
       "items": [
         {
           "label": "Tax systems and training",
@@ -1827,7 +1827,7 @@
     },
     {
       "key": "budget-housing",
-      "label": "Housing",
+      "label": "Department of Human Settlements and Urban Development (DHSUD)",
       "items": [
         {
           "label": "Adjudication and emergency housing",
@@ -2049,7 +2049,7 @@
     },
     {
       "key": "budget-information-and-communications-technology",
-      "label": "Information and communications technology",
+      "label": "Department of Information and Communications Technology (DICT)",
       "items": [
         {
           "label": "Digital government, cybercrime and privacy",
@@ -2217,7 +2217,7 @@
     },
     {
       "key": "budget-justice",
-      "label": "Justice",
+      "label": "Department of Justice (DOJ)",
       "items": [
         {
           "label": "Victim compensation, cybercrime and child protection",
@@ -2583,7 +2583,7 @@
     },
     {
       "key": "budget-science-and-technology",
-      "label": "Science and technology",
+      "label": "Department of Science and Technology (DOST)",
       "items": [
         {
           "label": "Research grants and facilities",
@@ -2937,7 +2937,7 @@
     },
     {
       "key": "budget-tourism",
-      "label": "Tourism",
+      "label": "Department of Tourism (DOT)",
       "items": [
         {
           "label": "Branding and destination development",
@@ -3075,7 +3075,7 @@
     },
     {
       "key": "budget-trade-and-industry",
-      "label": "Trade and industry",
+      "label": "Department of Trade and Industry (DTI)",
       "items": [
         {
           "label": "Small businesses and cooperatives",
@@ -3423,7 +3423,7 @@
     },
     {
       "key": "budget-civil-service",
-      "label": "Civil service",
+      "label": "Civil Service Commission (CSC)",
       "items": [
         {
           "label": "Administration and support",
@@ -3507,7 +3507,7 @@
     },
     {
       "key": "budget-audit",
-      "label": "Audit",
+      "label": "Commission on Audit (COA)",
       "items": [
         {
           "label": "Management and audit operations",
@@ -3591,7 +3591,7 @@
     },
     {
       "key": "budget-ombudsman",
-      "label": "Ombudsman",
+      "label": "Office of the Ombudsman",
       "items": [
         {
           "label": "Management and supervision",
@@ -3699,7 +3699,7 @@
     },
     {
       "key": "budget-human-rights",
-      "label": "Human rights",
+      "label": "Commission on Human Rights (CHR)",
       "items": [
         {
           "label": "Commission budget",
@@ -3843,7 +3843,7 @@
     },
     {
       "key": "budget-energy-corporations",
-      "label": "Energy corporations",
+      "label": "Department of Energy (DOE) – Attached Corporations",
       "items": [
         {
           "label": "Corporate operating budgets",
@@ -3951,7 +3951,7 @@
     },
     {
       "key": "budget-elections",
-      "label": "Elections",
+      "label": "Commission on Elections (Comelec)",
       "items": [
         {
           "label": "Unused election funds",
@@ -4125,7 +4125,7 @@
     },
     {
       "key": "budget-interior-and-local-government",
-      "label": "Interior and local government",
+      "label": "Department of the Interior and Local Government (DILG)",
       "items": [
         {
           "label": "Figures under review",
@@ -4869,7 +4869,7 @@
     },
     {
       "key": "budget-national-defense",
-      "label": "National defense",
+      "label": "Department of National Defense (DND)",
       "items": [
         {
           "label": "Security review",
@@ -5169,7 +5169,7 @@
     },
     {
       "key": "budget-agriculture",
-      "label": "Agriculture",
+      "label": "Department of Agriculture (DA)",
       "items": [
         {
           "label": "Livestock funding delayed by reorganization",

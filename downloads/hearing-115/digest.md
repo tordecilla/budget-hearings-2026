@@ -80,7 +80,7 @@ Conferees kept the House figure of ₱14,421,735,000 for agrarian reform and agr
 
 [01:54:32 · asr-001201](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001201) · [01:54:42 · asr-001205](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001205) · [02:05:32 · asr-001277](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001277) · [02:07:09 · asr-001290](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001290) · [02:09:48 · asr-001390](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001390) · [02:49:38 · asr-002396](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002396) · [02:56:36 · asr-002426-split-2](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002426-split-2) · [03:01:00 · asr-002442](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002442) · [03:07:56 · asr-002538](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002538) · [03:18:39 · asr-002748](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002748) · [03:18:43 · asr-002750](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002750) · [03:18:49 · asr-002753](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002753) · [05:26:10 · asr-003826](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003826) · [05:26:13 · asr-003829](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003829) · [05:27:13 · asr-003869](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003869) · [05:27:14 · asr-003871](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003871)
 
-## Agrarian reform
+## Department of Agrarian Reform (DAR)
 
 ### Conferees keep the House amount
 
@@ -88,7 +88,7 @@ The panels kept the House bill’s ₱14,421,735,000 for the Department of Agrar
 
 [01:50:31 · asr-001149](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001149) · [01:50:50 · asr-001157](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001157) · [01:50:53 · asr-001160](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001160) · [01:50:57 · asr-001162](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001162) · [01:51:38 · asr-001170](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001170) · [01:53:06 · asr-001186](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001186) · [01:53:27 · asr-001191](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001191) · [01:53:40 · asr-001192](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001192) · [01:53:51 · asr-001193](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001193) · [01:53:57 · asr-001195](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001195) · [01:54:27 · asr-001199](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001199) · [01:54:32 · asr-001201](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001201) · [01:54:42 · asr-001205](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001205)
 
-## Economic planning
+## Department of Economy, Planning and Development (DEPDev)
 
 ### Senate figures adopted for the department and attached agencies
 
@@ -102,7 +102,7 @@ Conferees cut the Philippine Statistics Authority (PSA) budget from ₱11,856,20
 
 [01:55:28 · asr-001210](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001210) · [01:55:35 · asr-001211](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001211) · [01:55:44 · asr-001212](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001212) · [01:56:01 · asr-001213](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001213) · [01:56:05 · asr-001214](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001214) · [01:57:16 · asr-001219](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001219) · [01:57:24 · asr-001220](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001220) · [01:57:31 · asr-001221](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001221) · [01:57:35 · asr-001222](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001222) · [01:57:50 · asr-001223](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001223) · [01:58:03 · asr-001224](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001224) · [01:58:14 · asr-001225](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001225)
 
-## State universities and colleges
+## State Universities and Colleges (SUCs)
 
 ### Enrollment shortfalls under free higher education
 
@@ -140,7 +140,7 @@ Rodriguez thanked senators for Smart Campus funding at the University of Science
 
 [02:17:06 · asr-001601](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001601) · [02:17:32 · asr-001614](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001614) · [02:17:39 · asr-001617](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001617) · [02:18:36 · asr-001644](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001644) · [02:18:53 · asr-001652](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001652) · [02:19:04 · asr-001657](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001657) · [02:19:22 · asr-001666](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001666) · [02:19:45 · asr-001677](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001677)
 
-## Energy
+## Department of Energy (DOE)
 
 ### Power rates and electricity in remote areas
 
@@ -148,7 +148,7 @@ The House accepted Ejercito’s FY 2027 proposal for the Department of Energy (D
 
 [02:21:24 · asr-001727](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001727) · [02:21:26 · asr-001728](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001728) · [02:21:28 · asr-001729](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001729) · [02:21:36 · asr-001733](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001733) · [02:21:38 · asr-001734](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001734) · [02:21:42 · asr-001736](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001736) · [02:21:54 · asr-001742](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001742) · [02:21:58 · asr-001744](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001744) · [02:22:04 · asr-001747](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001747) · [02:22:12 · asr-001751](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001751) · [02:22:14 · asr-001752](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001752) · [02:22:20 · asr-001755](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001755) · [02:22:22 · asr-001756](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001756) · [02:22:24 · asr-001757](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001757) · [02:22:26 · asr-001758](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001758) · [02:22:32 · asr-001761](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001761) · [02:22:34 · asr-001762](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001762) · [02:22:44 · asr-001767](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001767) · [02:22:46 · asr-001768](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001768)
 
-## Environment and water
+## Department of Environment and Natural Resources (DENR)
 
 ### Land, protected areas and Manila Bay
 
@@ -174,7 +174,7 @@ Conferees raised the National Water Resources Board (NWRB) budget from ₱284,35
 
 [02:26:30 · asr-001868](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001868) · [02:26:32 · asr-001869](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001869) · [02:26:34 · asr-001870](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001870) · [02:26:38 · asr-001872](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001872) · [02:26:40 · asr-001873](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001873) · [02:26:42 · asr-001874](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001874) · [02:26:46 · asr-001876](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001876) · [02:26:54 · asr-001880](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001880) · [02:26:56 · asr-001881](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001881) · [02:26:58 · asr-001882](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001882) · [02:27:00 · asr-001883](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001883)
 
-## Finance
+## Department of Finance (DOF)
 
 ### Tax systems and training
 
@@ -182,7 +182,7 @@ The House accepted the Senate’s FY 2027 proposal for the Department of Finance
 
 [02:28:19 · asr-001911](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001911) · [02:28:23 · asr-001914](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001914) · [02:28:26 · asr-001916](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001916) · [02:28:31 · asr-001918](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001918) · [02:28:34 · asr-001919](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001919) · [02:28:37 · asr-001920](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001920) · [02:28:58 · asr-001923](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001923) · [02:29:00 · asr-001924](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001924) · [02:29:02 · asr-001925](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001925) · [02:29:06 · asr-001927](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001927) · [02:29:08 · asr-001928](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001928) · [02:29:16 · asr-001932](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001932) · [02:29:18 · asr-001933](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001933) · [02:29:20 · asr-001934](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001934) · [02:29:22 · asr-001935](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001935) · [02:29:24 · asr-001936](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001936) · [02:29:32 · asr-001940](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001940) · [02:29:36 · asr-001942](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001942)
 
-## Housing
+## Department of Human Settlements and Urban Development (DHSUD)
 
 ### Adjudication and emergency housing
 
@@ -196,7 +196,7 @@ Conferees raised support for the Social Housing Finance Corporation (SHFC) from 
 
 [02:30:14 · asr-001960](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001960) · [02:30:19 · asr-001963](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001963) · [02:30:23 · asr-001964](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001964) · [02:30:38 · asr-001968](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001968) · [02:30:40 · asr-001969](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001969) · [02:30:42 · asr-001970](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001970) · [02:30:44 · asr-001971](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001971) · [02:30:46 · asr-001972](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001972) · [02:31:01 · asr-001979](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001979) · [02:31:28 · asr-001992](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001992) · [02:31:30 · asr-001993](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001993) · [02:31:32 · asr-001994](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001994) · [02:31:34 · asr-001995](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-001995) · [02:31:50 · asr-002003](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002003) · [02:31:54 · asr-002005](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002005) · [02:31:56 · asr-002006](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002006) · [02:31:58 · asr-002007](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002007) · [02:32:37 · asr-002018](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002018)
 
-## Information and communications technology
+## Department of Information and Communications Technology (DICT)
 
 ### Digital government, cybercrime and privacy
 
@@ -204,7 +204,7 @@ The House accepted the Senate proposal for the Department of Information and Com
 
 [02:33:15 · asr-002032](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002032) · [02:33:26 · asr-002038](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002038) · [02:33:30 · asr-002040](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002040) · [02:33:35 · asr-002042](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002042) · [02:33:41 · asr-002045](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002045) · [02:33:46 · asr-002048](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002048) · [02:34:09 · asr-002057](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002057) · [02:34:15 · asr-002059](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002059) · [02:34:21 · asr-002062](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002062) · [02:34:23 · asr-002063](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002063) · [02:34:27 · asr-002065](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002065) · [02:34:29 · asr-002066](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002066) · [02:34:32 · asr-002067](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002067) · [02:34:38 · asr-002070](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002070) · [02:34:40 · asr-002071](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002071) · [02:34:41 · asr-002072](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002072) · [02:34:43 · asr-002073](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002073) · [02:34:51 · asr-002077](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002077) · [02:34:54 · asr-002079](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002079) · [02:34:57 · asr-002080](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002080) · [02:34:59 · asr-002081](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002081) · [02:35:01 · asr-002082](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002082) · [02:35:09 · asr-002086](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002086) · [02:35:11 · asr-002087](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002087) · [02:35:29 · asr-002092](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002092) · [02:35:33 · asr-002094](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002094)
 
-## Justice
+## Department of Justice (DOJ)
 
 ### Victim compensation, cybercrime and child protection
 
@@ -224,7 +224,7 @@ The House added ₱50 million for the National Bureau of Investigation (NBI) and
 
 [02:37:19 · asr-002136](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002136) · [02:37:23 · asr-002137](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002137) · [02:37:31 · asr-002141](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002141) · [02:38:09 · asr-002160](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002160) · [02:38:11 · asr-002161](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002161) · [02:38:13 · asr-002162](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002162) · [02:39:35 · asr-002201](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002201) · [02:39:37 · asr-002202](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002202) · [02:39:38 · asr-002203](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002203) · [02:39:47 · asr-002207](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002207) · [02:39:49 · asr-002208](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002208) · [02:39:51 · asr-002209](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002209) · [02:39:53 · asr-002210](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002210) · [02:39:55 · asr-002211](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002211)
 
-## Science and technology
+## Department of Science and Technology (DOST)
 
 ### Research grants and facilities
 
@@ -256,7 +256,7 @@ Technology transfer and related projects rose from ₱2,027,156,000 in the House
 
 [02:46:25 · asr-002299](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002299) · [02:46:26 · asr-002300](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002300) · [02:49:10 · asr-002382](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002382) · [02:49:21 · asr-002387](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002387) · [02:49:22 · asr-002388](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002388) · [02:49:25 · asr-002389](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002389) · [02:49:27 · asr-002390](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002390) · [02:49:29 · asr-002391](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002391) · [02:49:35 · asr-002394](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002394) · [02:49:38 · asr-002396](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002396) · [02:56:36 · asr-002426-split-2](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002426-split-2) · [03:00:55 · asr-002441](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002441) · [03:01:00 · asr-002442](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002442) · [03:01:21 · asr-002444](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002444)
 
-## Tourism
+## Department of Tourism (DOT)
 
 ### Branding and destination development
 
@@ -270,7 +270,7 @@ Conferees raised the Intramuros Administration (IA) from ₱154,316,000 to ₱15
 
 [03:04:51 · asr-002496](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002496) · [03:04:57 · asr-002497](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002497) · [03:05:04 · asr-002498](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002498) · [03:05:19 · asr-002499](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002499) · [03:05:27 · asr-002500](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002500) · [03:05:33 · asr-002501](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002501) · [03:05:57 · asr-002504](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002504)
 
-## Trade and industry
+## Department of Trade and Industry (DTI)
 
 ### Small businesses and cooperatives
 
@@ -290,7 +290,7 @@ Benitez sought a special provision to implement the 5% earmark from digital serv
 
 [03:12:26 · asr-002614](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002614) · [03:12:29 · asr-002615](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002615) · [03:12:38 · asr-002620](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002620) · [03:12:41 · asr-002621](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002621) · [03:12:50 · asr-002626](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002626) · [03:12:53 · asr-002627](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002627) · [03:12:55 · asr-002628](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002628) · [03:14:29 · asr-002677](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002677) · [03:15:00 · asr-002690](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002690) · [03:15:16 · asr-002692](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002692) · [03:15:32 · asr-002694](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002694) · [03:16:10 · asr-002702](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002702) · [03:17:02 · asr-002713](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002713) · [03:17:50 · asr-002726](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002726) · [03:18:23 · asr-002741](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002741) · [03:18:39 · asr-002748](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002748) · [03:18:49 · asr-002753](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002753)
 
-## Civil service
+## Civil Service Commission (CSC)
 
 ### Administration and support
 
@@ -298,7 +298,7 @@ After checking the figures, House panel chair Rep. Mikaela Angela B. Suansing ac
 
 [03:32:20 · asr-002847-split-2](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002847-split-2) · [03:32:30 · asr-002848](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002848) · [03:32:52 · asr-002849](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002849) · [03:32:58 · asr-002850](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002850) · [03:33:00 · asr-002851](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002851) · [03:33:03 · asr-002852](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002852) · [03:33:19 · asr-002853](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002853) · [03:33:30 · asr-002854](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002854) · [03:34:04 · asr-002855](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002855) · [03:34:17 · asr-002855-split-2](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002855-split-2) · [03:34:33 · asr-002856](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002856) · [03:34:36 · asr-002856-split-2](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002856-split-2)
 
-## Audit
+## Commission on Audit (COA)
 
 ### Management and audit operations
 
@@ -306,7 +306,7 @@ The House accepted the Senate proposal for the Commission on Audit (COA). The FY
 
 [03:35:32 · asr-002865](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002865) · [03:36:14 · asr-002868](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002868) · [03:36:23 · asr-002869](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002869) · [03:36:32 · asr-002870](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002870) · [03:36:55 · asr-002871](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002871) · [03:37:02 · asr-002872](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002872) · [03:37:18 · asr-002873](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002873) · [03:37:33 · asr-002874](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002874) · [03:38:02 · asr-002876](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002876) · [03:38:22 · asr-002885](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002885) · [03:38:24 · asr-002886](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002886) · [03:38:26 · asr-002887](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002887)
 
-## Ombudsman
+## Office of the Ombudsman
 
 ### Management and supervision
 
@@ -314,7 +314,7 @@ Conferees raised the Office of the Ombudsman from ₱7,262,000,000 in the House 
 
 [03:40:04 · asr-002905](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002905) · [03:40:06 · asr-002906](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002906) · [03:40:09 · asr-002908](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002908) · [03:40:12 · asr-002909](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002909) · [03:40:15 · asr-002911](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002911) · [03:40:18 · asr-002912](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002912) · [03:40:20 · asr-002913](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002913) · [03:40:23 · asr-002914](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002914) · [03:40:26 · asr-002915](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002915) · [03:40:28 · asr-002916](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002916) · [03:40:29 · asr-002917](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002917) · [03:40:31 · asr-002918](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002918) · [03:40:33 · asr-002919](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002919) · [03:40:36 · asr-002920](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002920) · [03:40:57 · asr-002928](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002928) · [03:41:00 · asr-002929](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002929)
 
-## Human rights
+## Commission on Human Rights (CHR)
 
 ### Commission budget
 
@@ -322,7 +322,7 @@ The House accepted the Senate proposal for the Commission on Human Rights (CHR).
 
 [03:41:47 · asr-002935](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002935) · [03:42:01 · asr-002942](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002942) · [03:42:06 · asr-002944](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002944) · [03:42:07 · asr-002945](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002945) · [03:42:09 · asr-002946](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002946) · [03:42:12 · asr-002947](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002947) · [03:42:19 · asr-002950](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002950) · [03:42:21 · asr-002951](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002951) · [03:42:23 · asr-002952](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002952) · [03:42:27 · asr-002954](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002954) · [03:42:29 · asr-002955](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002955) · [03:42:31 · asr-002956](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002956) · [03:42:42 · asr-002957](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002957) · [03:42:45 · asr-002958](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002958) · [03:42:48 · asr-002959](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002959) · [03:42:51 · asr-002960](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002960) · [03:42:52 · asr-002961](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002961) · [03:42:53 · asr-002962](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002962) · [03:42:55 · asr-002963](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002963) · [03:42:57 · asr-002964](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002964) · [03:43:13 · asr-002972](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002972) · [03:43:15 · asr-002973](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002973)
 
-## Energy corporations
+## Department of Energy (DOE) – Attached Corporations
 
 ### Corporate operating budgets
 
@@ -330,7 +330,7 @@ The House accepted the Senate's FY 2027 corporate operating budgets for three co
 
 [03:44:18 · asr-002987](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002987) · [03:44:20 · asr-002988](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002988) · [03:44:22 · asr-002989](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002989) · [03:44:30 · asr-002991](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002991) · [03:44:35 · asr-002993](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002993) · [03:44:38 · asr-002995](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002995) · [03:44:43 · asr-002997](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002997) · [03:44:46 · asr-002999](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-002999) · [03:44:48 · asr-003000](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003000) · [03:44:52 · asr-003002](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003002) · [03:44:54 · asr-003003](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003003) · [03:45:00 · asr-003006](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003006) · [03:45:13 · asr-003011](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003011) · [03:46:10 · asr-003015](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003015) · [03:46:33 · asr-003016](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003016) · [03:46:35 · asr-003017](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003017)
 
-## Elections
+## Commission on Elections (Comelec)
 
 ### Unused election funds
 
@@ -344,7 +344,7 @@ The House accepted the Senate proposal for Comelec. Conferees raised the total f
 
 [03:47:29 · asr-003026](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003026) · [03:47:39 · asr-003031](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003031) · [03:47:42 · asr-003032](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003032) · [03:47:43 · asr-003033](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003033) · [03:47:46 · asr-003034](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003034) · [03:47:48 · asr-003035](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003035) · [03:47:51 · asr-003037](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003037) · [03:47:53 · asr-003038](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003038) · [03:50:35 · asr-003101](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003101) · [03:50:39 · asr-003102](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003102) · [03:50:46 · asr-003104](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003104) · [03:50:49 · asr-003105](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003105) · [03:50:51 · asr-003106](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003106) · [03:50:53 · asr-003107](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003107) · [03:50:56 · asr-003108](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003108) · [03:50:59 · asr-003109](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003109) · [03:51:12 · asr-003110](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003110) · [03:51:20 · asr-003113](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003113)
 
-## Interior and local government
+## Department of the Interior and Local Government (DILG)
 
 ### Figures under review
 
@@ -402,7 +402,7 @@ The House bill provided ₱268,731,000 for youth policy and coordination of yout
 
 [05:12:10 · asr-003378](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003378) · [05:12:13 · asr-003379](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003379) · [05:12:18 · asr-003380](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003380) · [05:25:43 · asr-003806](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003806) · [05:25:52 · asr-003813](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003813) · [05:26:00 · asr-003818](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003818) · [05:26:08 · asr-003823](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003823) · [05:26:10 · asr-003826](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003826) · [05:26:13 · asr-003829](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003829) · [05:26:37 · asr-003846](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003846) · [05:26:42 · asr-003848](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003848) · [05:26:45 · asr-003851](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003851) · [05:26:54 · asr-003858](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003858) · [05:27:00 · asr-003863](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003863) · [05:27:07 · asr-003865](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003865) · [05:27:13 · asr-003869](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003869) · [05:27:13 · asr-003870](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003870) · [05:27:14 · asr-003871](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-003871)
 
-## National defense
+## Department of National Defense (DND)
 
 ### Security review
 
@@ -442,7 +442,7 @@ Rep. Rufus B. Rodriguez asked whether the hospice would serve Mindanao, where he
 
 [05:33:05 · asr-004063](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-004063) · [05:33:24 · asr-004068](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-004068) · [05:33:58 · asr-004078](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-004078) · [05:34:12 · asr-004081](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-004081) · [05:35:21 · asr-004087](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-004087) · [05:35:45 · asr-004093](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-004093) · [05:36:45 · asr-004111](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-004111) · [05:36:51 · asr-004112](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-004112) · [05:37:12 · asr-004117](https://tordecilla.github.io/budget-hearings-2026/records/115/#asr-004117)
 
-## Agriculture
+## Department of Agriculture (DA)
 
 ### Livestock funding delayed by reorganization
 
