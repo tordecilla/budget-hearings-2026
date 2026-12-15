@@ -1,0 +1,3857 @@
+{
+  "hearing": {
+    "hearing_id": 117,
+    "title": "Bicameral Conference Committee: FY 2027 General Appropriations Bill - December 14, 2026",
+    "hearing_date": "2026-12-14",
+    "official_url": "https://www.youtube.com/watch?v=4dN3u3TRew8"
+  },
+  "digest_url": "https://tordecilla.github.io/budget-hearings-2026/digests/h117/",
+  "notice": "AI-assisted working draft. AI can make errors. Always verify consequential interpretations and wording against the cited transcript and official video.",
+  "at_a_glance": [
+    {
+      "label": "Medical assistance and universal health care",
+      "text": "Members weighed direct patient aid against stronger insurance and hospital funding. The House accepted both the local hospital zero balance billing realignment and a transfer of centrally purchased commodities to PhilHealth. Members urged reforms to medicine purchasing, provider charges and health workforce support.",
+      "citations": []
+    },
+    {
+      "label": "Project documentation and funding",
+      "text": "The House identified projects for removal after checking their documentation. The panels redirected the money to irrigation in Isabela. They revised transport funding after checking how much the government needed to cover its share of foreign-assisted projects.",
+      "citations": []
+    },
+    {
+      "label": "School meals and classroom locations",
+      "text": "The agreed education budget restored school feeding and supported broader coverage for younger pupils. A proposed classroom provision would publish project lists and allow site substitutions when construction conditions change. Members discussed public input, but the detailed provision remained with the chairs for reconciliation.",
+      "citations": []
+    },
+    {
+      "label": "Final reconciliation",
+      "text": "Both panels authorized their chairs to reconcile general and special provisions, subject to bicameral members' review and approval. They suspended after completing the listed budget accounts.",
+      "citations": []
+    }
+  ],
+  "method_note": "The digest follows the December 14 conference through its suspension early on December 15. It reports proposals and corrections as read aloud. The conference report still required reconciliation and member approval.",
+  "sections": [
+    {
+      "key": "budget-summary",
+      "label": "Conference budget decisions",
+      "items": [
+        {
+          "label": "Two deferred budgets",
+          "text": "Rep. Rufus B. Rodriguez lifted his objection to the Climate Change Commission budget. The panels also shifted funds from the National Commission on Indigenous Peoples to Camiguin Polytechnic State College.",
+          "citations": [
+            {
+              "stable_id": "asr-000317",
+              "start_seconds": 2188.26,
+              "clock": "00:36:28",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000317"
+            },
+            {
+              "stable_id": "asr-000336",
+              "start_seconds": 2226.66,
+              "clock": "00:37:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000336"
+            },
+            {
+              "stable_id": "asr-000591",
+              "start_seconds": 3138.16,
+              "clock": "00:52:18",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000591"
+            },
+            {
+              "stable_id": "asr-000622",
+              "start_seconds": 3210.3,
+              "clock": "00:53:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000622"
+            }
+          ]
+        },
+        {
+          "label": "Health, agriculture and social welfare",
+          "text": "The House accepted Senate health realignments that shifted assistance funds toward local hospital zero balance billing and PhilHealth benefits, then both panels agreed to an amended Department of Health (DOH) budget. They also settled the Department of Agriculture (DA) and Department of Social Welfare and Development (DSWD) budgets, while leaving a proposed social welfare special provision for later review.",
+          "citations": [
+            {
+              "stable_id": "asr-001619",
+              "start_seconds": 9318.58,
+              "clock": "02:35:18",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001619"
+            },
+            {
+              "stable_id": "asr-001843",
+              "start_seconds": 13822.72,
+              "clock": "03:50:22",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001843"
+            },
+            {
+              "stable_id": "asr-002486",
+              "start_seconds": 16472.34,
+              "clock": "04:34:32",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002486"
+            },
+            {
+              "stable_id": "asr-002498",
+              "start_seconds": 16506.54,
+              "clock": "04:35:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002498"
+            },
+            {
+              "stable_id": "asr-003578",
+              "start_seconds": 20607.65,
+              "clock": "05:43:27",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003578"
+            },
+            {
+              "stable_id": "asr-003699",
+              "start_seconds": 22286.95,
+              "clock": "06:11:26",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003699"
+            },
+            {
+              "stable_id": "asr-003862",
+              "start_seconds": 22904.62,
+              "clock": "06:21:44",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003862"
+            }
+          ]
+        },
+        {
+          "label": "Infrastructure, education and closing funds",
+          "text": "The panels accepted a revised Department of Public Works and Highways (DPWH) budget after reviewing project documentation and release checks. They then agreed on a smaller Department of Transportation (DOTr) proposal after officials clarified minimum funding for foreign assisted projects. The House accepted the Senate Department of Education (DepEd) proposal, including restored school feeding funds. The panels subsequently resolved National Irrigation Administration funding, local government and personnel funds, judiciary changes and unprogrammed appropriations.",
+          "citations": [
+            {
+              "stable_id": "asr-005348",
+              "start_seconds": 31228.14,
+              "clock": "08:40:28",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005348"
+            },
+            {
+              "stable_id": "asr-005550",
+              "start_seconds": 31667.96,
+              "clock": "08:47:47",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005550"
+            },
+            {
+              "stable_id": "asr-005886-split-2",
+              "start_seconds": 32477.88,
+              "clock": "09:01:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005886-split-2"
+            },
+            {
+              "stable_id": "asr-006121",
+              "start_seconds": 33983.72,
+              "clock": "09:26:23",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006121"
+            },
+            {
+              "stable_id": "asr-006668",
+              "start_seconds": 35905.5,
+              "clock": "09:58:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006668"
+            },
+            {
+              "stable_id": "asr-006763",
+              "start_seconds": 36312.58,
+              "clock": "10:05:12",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006763"
+            },
+            {
+              "stable_id": "asr-006825",
+              "start_seconds": 36401.88,
+              "clock": "10:06:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006825"
+            },
+            {
+              "stable_id": "asr-006844",
+              "start_seconds": 36474.14,
+              "clock": "10:07:54",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006844"
+            },
+            {
+              "stable_id": "asr-006898",
+              "start_seconds": 36972.32,
+              "clock": "10:16:12",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006898"
+            },
+            {
+              "stable_id": "asr-006973",
+              "start_seconds": 37742.56,
+              "clock": "10:29:02",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006973"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "budget-climate-change-commission-ccc",
+      "label": "Climate Change Commission (CCC)",
+      "items": [
+        {
+          "label": "Climate Change Commission budget",
+          "text": "Rep. Rufus B. Rodriguez withdrew his objection to the Senate version of the Climate Change Commission (CCC) budget and moved its approval. Rep. Mikaela Angela B. Suansing restated a ₱337.765 million recommendation, which presiding Sen. Joseph Victor JV G. Ejercito confirmed before the House moved to the next item.",
+          "citations": [
+            {
+              "stable_id": "asr-000312",
+              "start_seconds": 2177.76,
+              "clock": "00:36:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000312"
+            },
+            {
+              "stable_id": "asr-000317",
+              "start_seconds": 2188.26,
+              "clock": "00:36:28",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000317"
+            },
+            {
+              "stable_id": "asr-000336",
+              "start_seconds": 2226.66,
+              "clock": "00:37:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000336"
+            },
+            {
+              "stable_id": "asr-000338",
+              "start_seconds": 2230.24,
+              "clock": "00:37:10",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000338"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "budget-national-commission-on-indigenous-peoples-ncip-and-camiguin-",
+      "label": "National Commission on Indigenous Peoples (NCIP) and Camiguin Polytechnic State College",
+      "items": [
+        {
+          "label": "NCIP reduction and Camiguin college increase",
+          "text": "Rep. Jurdin Jesus JJ M. Romualdo proposed moving ₱6.507 million from the National Commission on Indigenous Peoples (NCIP) Region 10 social justice and human rights program to Camiguin Polytechnic State College for training, scholarships, supplies and operating expenses. Ejercito pressed for the precise source. Romualdo identified the Region 10 program. In reply to Sen. Risa Hontiveros, he confirmed that the reduction covered only part of its maintenance and other operating expenses. Suansing separated the transfer into two motions. The House seconded the NCIP reduction and the Senate raised no objection. Suansing then moved the adjusted NCIP budget of ₱2,095,697,000, which the Senate accepted. Romualdo separately moved the ₱6,507,000 college increase. The Senate again raised no objection, and Suansing stated the college budget would become ₱270,756,000.",
+          "citations": [
+            {
+              "stable_id": "asr-000349",
+              "start_seconds": 2255.82,
+              "clock": "00:37:35",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000349"
+            },
+            {
+              "stable_id": "asr-000352",
+              "start_seconds": 2263.46,
+              "clock": "00:37:43",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000352"
+            },
+            {
+              "stable_id": "asr-000408",
+              "start_seconds": 2426.26,
+              "clock": "00:40:26",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000408"
+            },
+            {
+              "stable_id": "asr-000430",
+              "start_seconds": 2492.34,
+              "clock": "00:41:32",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000430"
+            },
+            {
+              "stable_id": "asr-000520",
+              "start_seconds": 2975.22,
+              "clock": "00:49:35",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000520"
+            },
+            {
+              "stable_id": "asr-000539",
+              "start_seconds": 3012.5,
+              "clock": "00:50:12",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000539"
+            },
+            {
+              "stable_id": "asr-000546",
+              "start_seconds": 3025.06,
+              "clock": "00:50:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000546"
+            },
+            {
+              "stable_id": "asr-000562",
+              "start_seconds": 3067.86,
+              "clock": "00:51:07",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000562"
+            },
+            {
+              "stable_id": "asr-000571",
+              "start_seconds": 3091.5,
+              "clock": "00:51:31",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000571"
+            },
+            {
+              "stable_id": "asr-000574",
+              "start_seconds": 3098.44,
+              "clock": "00:51:38",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000574"
+            },
+            {
+              "stable_id": "asr-000591",
+              "start_seconds": 3138.16,
+              "clock": "00:52:18",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000591"
+            },
+            {
+              "stable_id": "asr-000594",
+              "start_seconds": 3149.94,
+              "clock": "00:52:29",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000594"
+            },
+            {
+              "stable_id": "asr-000603",
+              "start_seconds": 3168.2,
+              "clock": "00:52:48",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000603"
+            },
+            {
+              "stable_id": "asr-000609",
+              "start_seconds": 3179.4,
+              "clock": "00:52:59",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000609"
+            },
+            {
+              "stable_id": "asr-000616",
+              "start_seconds": 3201.16,
+              "clock": "00:53:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000616"
+            },
+            {
+              "stable_id": "asr-000622",
+              "start_seconds": 3210.3,
+              "clock": "00:53:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000622"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "budget-department-of-health-doh-and-philippine-health-insurance-cor",
+      "label": "Department of Health (DOH) and Philippine Health Insurance Corporation (PhilHealth)",
+      "items": [
+        {
+          "label": "Medical assistance and PhilHealth funding",
+          "text": "For FY 2027, Sen. Joseph Victor \"JV\" G. Ejercito said the National Expenditure Program (NEP) allotted ₱24.2 billion to the Medical Assistance Program (MAP), which the House raised to ₱48.2 billion. The Senate shifted ₱9.9 billion from MAP and another ₱9.9 billion from the Department of Social Welfare and Development's crisis assistance to PhilHealth to fully appropriate earmarked sin tax collections. It also redirected about ₱11.44 billion of centrally managed MAP funds to DOH hospitals (₱2.37 billion in Metro Manila and ₱9.07 billion in the regions) and ₱10.664 billion toward zero balance billing: ₱2.9 billion for Metro Manila hospitals, ₱4.764 billion for regional facilities, ₱2 billion for four specialty hospitals, and ₱1 billion for local government hospitals. Ejercito described roughly ₱32 billion in committee stage reductions and realignments, while retaining MAP for needs outside current insurance and zero balance billing coverage.",
+          "citations": [
+            {
+              "stable_id": "asr-000741",
+              "start_seconds": 5085.2,
+              "clock": "01:24:45",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000741"
+            },
+            {
+              "stable_id": "asr-000742",
+              "start_seconds": 5100.0,
+              "clock": "01:25:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000742"
+            },
+            {
+              "stable_id": "asr-000743",
+              "start_seconds": 5130.0,
+              "clock": "01:25:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000743"
+            },
+            {
+              "stable_id": "asr-000744",
+              "start_seconds": 5160.0,
+              "clock": "01:26:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000744"
+            },
+            {
+              "stable_id": "asr-000745",
+              "start_seconds": 5190.0,
+              "clock": "01:26:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000745"
+            },
+            {
+              "stable_id": "asr-000746",
+              "start_seconds": 5220.0,
+              "clock": "01:27:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000746"
+            },
+            {
+              "stable_id": "asr-000748",
+              "start_seconds": 5280.0,
+              "clock": "01:28:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000748"
+            },
+            {
+              "stable_id": "asr-000749",
+              "start_seconds": 5310.0,
+              "clock": "01:28:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000749"
+            }
+          ]
+        },
+        {
+          "label": "Zero balance billing in local hospitals",
+          "text": "Ejercito then put forward DOH's request to move the Senate-approved ₱11.4 billion for DOH hospital operations into the Universal Health Care Fund for zero balance billing in local government hospitals, with needs-based allocations, conditions on releases, no replacement of local health appropriations, and monitoring and grievance safeguards. Deputy Speaker Janette L. Garin, Minority Leader Marcelino C. Libanan and Rep. Brian Raymund S. Yamsuan supported extending assistance to provincial and municipal hospitals. Presiding House chair Rep. Mikaela Angela B. Suansing formally accepted the precise ₱11,439,479,000 realignment. Ejercito acknowledged the House acceptance; Yamsuan and Sen. Risa Hontiveros also urged future funding for the health workforce.",
+          "citations": [
+            {
+              "stable_id": "asr-001431",
+              "start_seconds": 6836.76,
+              "clock": "01:53:56",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001431"
+            },
+            {
+              "stable_id": "asr-001444",
+              "start_seconds": 6857.24,
+              "clock": "01:54:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001444"
+            },
+            {
+              "stable_id": "asr-001579",
+              "start_seconds": 9041.0,
+              "clock": "02:30:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001579"
+            },
+            {
+              "stable_id": "asr-001585",
+              "start_seconds": 9076.68,
+              "clock": "02:31:16",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001585"
+            },
+            {
+              "stable_id": "asr-001594",
+              "start_seconds": 9140.22,
+              "clock": "02:32:20",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001594"
+            },
+            {
+              "stable_id": "asr-001605",
+              "start_seconds": 9223.02,
+              "clock": "02:33:43",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001605"
+            },
+            {
+              "stable_id": "asr-001616",
+              "start_seconds": 9285.54,
+              "clock": "02:34:45",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001616"
+            },
+            {
+              "stable_id": "asr-001617",
+              "start_seconds": 9293.82,
+              "clock": "02:34:53",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001617"
+            },
+            {
+              "stable_id": "asr-001619",
+              "start_seconds": 9318.58,
+              "clock": "02:35:18",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001619"
+            },
+            {
+              "stable_id": "asr-001626",
+              "start_seconds": 9341.96,
+              "clock": "02:35:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001626"
+            }
+          ]
+        },
+        {
+          "label": "Direct health financing from gaming and charity shares",
+          "text": "Ejercito reported a signed 2026 joint circular requiring quarterly direct remittance to PhilHealth of 50% of the national government's share in Philippine Amusement and Gaming Corporation income and 40% of the Philippine Charity Sweepstakes Office net charity fund. He said bypassing the Bureau of the Treasury should make funds for insurance benefits more predictable and would affect the FY 2027 budget subsidy.",
+          "citations": [
+            {
+              "stable_id": "asr-001636",
+              "start_seconds": 9398.26,
+              "clock": "02:36:38",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001636"
+            },
+            {
+              "stable_id": "asr-001639",
+              "start_seconds": 9421.1,
+              "clock": "02:37:01",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001639"
+            },
+            {
+              "stable_id": "asr-001642",
+              "start_seconds": 9457.66,
+              "clock": "02:37:37",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001642"
+            },
+            {
+              "stable_id": "asr-001643",
+              "start_seconds": 9472.74,
+              "clock": "02:37:52",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001643"
+            },
+            {
+              "stable_id": "asr-001644",
+              "start_seconds": 9480.02,
+              "clock": "02:38:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001644"
+            }
+          ]
+        },
+        {
+          "label": "Commodities transferred to insurance benefits",
+          "text": "Ejercito presented DOH's proposed ₱1,991,118,000 transfer from centrally procured commodities to PhilHealth's National Health Insurance Program: ₱105 million for noncommunicable disease control, ₱464 million for communicable disease control, ₱104,191,000 for family planning, and ₱1,317,927,000 for family health, immunization, nutrition and responsible parenting. Garin said the medicines and vaccines would be covered through PhilHealth benefits, avoiding duplicate DOH purchasing. After reviewing DOH's letters, the House formally accepted the Senate recommendation.",
+          "citations": [
+            {
+              "stable_id": "asr-001652",
+              "start_seconds": 9587.58,
+              "clock": "02:39:47",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001652"
+            },
+            {
+              "stable_id": "asr-001653",
+              "start_seconds": 9596.74,
+              "clock": "02:39:56",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001653"
+            },
+            {
+              "stable_id": "asr-001655",
+              "start_seconds": 9631.08,
+              "clock": "02:40:31",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001655"
+            },
+            {
+              "stable_id": "asr-001799",
+              "start_seconds": 13683.2,
+              "clock": "03:48:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001799"
+            },
+            {
+              "stable_id": "asr-001820",
+              "start_seconds": 13762.38,
+              "clock": "03:49:22",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001820"
+            },
+            {
+              "stable_id": "asr-001826",
+              "start_seconds": 13779.62,
+              "clock": "03:49:39",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001826"
+            },
+            {
+              "stable_id": "asr-001843",
+              "start_seconds": 13822.72,
+              "clock": "03:50:22",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001843"
+            }
+          ]
+        },
+        {
+          "label": "Senate health appropriations and program lines",
+          "text": "Ejercito presented the Senate's FY 2027 DOH proposal of ₱283,989,938,000, a stated net increase of ₱7,029,000, including ₱283,481,881,000 for the Office of the Secretary. Its listed lines included ₱17,730,582,000 for the Health Facilities Enhancement Program after a ₱7,641,750,000 increase; ₱40,338,775,000 for MAP; ₱103,002,031,000 for DOH regional hospitals and other facilities after an ₱85 million increase; ₱27,046,032,000 for Metro Manila DOH hospitals; and ₱11,439,479,000 for zero balance billing in local government hospitals. Other stated increases included ₱1,099,175,000 for health promotion, ₱736,224,000 for local health systems, ₱203,480,000 for workforce development, and ₱150 million for emergency preparedness. These were Senate proposed figures before the House's later amendments.",
+          "citations": [
+            {
+              "stable_id": "asr-001853",
+              "start_seconds": 13849.8,
+              "clock": "03:50:49",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001853"
+            },
+            {
+              "stable_id": "asr-001854",
+              "start_seconds": 13856.0,
+              "clock": "03:50:56",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001854"
+            },
+            {
+              "stable_id": "asr-001856",
+              "start_seconds": 13863.34,
+              "clock": "03:51:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001856"
+            },
+            {
+              "stable_id": "asr-001865",
+              "start_seconds": 13894.42,
+              "clock": "03:51:34",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001865"
+            },
+            {
+              "stable_id": "asr-001871",
+              "start_seconds": 13917.24,
+              "clock": "03:51:57",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001871"
+            },
+            {
+              "stable_id": "asr-001875",
+              "start_seconds": 13929.28,
+              "clock": "03:52:09",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001875"
+            },
+            {
+              "stable_id": "asr-001882",
+              "start_seconds": 13949.2,
+              "clock": "03:52:29",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001882"
+            },
+            {
+              "stable_id": "asr-001908",
+              "start_seconds": 14013.8,
+              "clock": "03:53:33",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001908"
+            },
+            {
+              "stable_id": "asr-001912",
+              "start_seconds": 14023.46,
+              "clock": "03:53:43",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001912"
+            },
+            {
+              "stable_id": "asr-001914",
+              "start_seconds": 14031.04,
+              "clock": "03:53:51",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001914"
+            },
+            {
+              "stable_id": "asr-001916",
+              "start_seconds": 14037.72,
+              "clock": "03:53:57",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001916"
+            },
+            {
+              "stable_id": "asr-001920",
+              "start_seconds": 14045.84,
+              "clock": "03:54:05",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001920"
+            },
+            {
+              "stable_id": "asr-001923",
+              "start_seconds": 14055.18,
+              "clock": "03:54:15",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001923"
+            },
+            {
+              "stable_id": "asr-001924",
+              "start_seconds": 14059.58,
+              "clock": "03:54:19",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001924"
+            }
+          ]
+        },
+        {
+          "label": "Northern Mindanao Medical Center completion",
+          "text": "Rep. Rufus B. Rodriguez sought ₱200 million to complete two Northern Mindanao Medical Center buildings. Ejercito said ₱200 million had been in the NEP but was removed in the House bill; the Senate restored ₱50 million. Rodriguez asked that this ₱50 million go to the center so at least some floors could open. Ejercito confirmed the addition and said he would support local proposals. Garin welcomed the ₱50 million and hoped for more funding in FY 2027. No additional ₱200 million was approved in this exchange.",
+          "citations": [
+            {
+              "stable_id": "asr-001982",
+              "start_seconds": 14191.84,
+              "clock": "03:56:31",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001982"
+            },
+            {
+              "stable_id": "asr-002010",
+              "start_seconds": 14245.0,
+              "clock": "03:57:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002010"
+            },
+            {
+              "stable_id": "asr-002016",
+              "start_seconds": 14256.46,
+              "clock": "03:57:36",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002016"
+            },
+            {
+              "stable_id": "asr-002019",
+              "start_seconds": 14261.58,
+              "clock": "03:57:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002019"
+            },
+            {
+              "stable_id": "asr-002081",
+              "start_seconds": 14344.48,
+              "clock": "03:59:04",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002081"
+            },
+            {
+              "stable_id": "asr-002084",
+              "start_seconds": 14348.26,
+              "clock": "03:59:08",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002084"
+            },
+            {
+              "stable_id": "asr-002193",
+              "start_seconds": 14534.12,
+              "clock": "04:02:14",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002193"
+            },
+            {
+              "stable_id": "asr-002196",
+              "start_seconds": 14539.92,
+              "clock": "04:02:19",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002196"
+            },
+            {
+              "stable_id": "asr-002211",
+              "start_seconds": 14569.78,
+              "clock": "04:02:49",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002211"
+            },
+            {
+              "stable_id": "asr-002222",
+              "start_seconds": 14592.9,
+              "clock": "04:03:12",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002222"
+            },
+            {
+              "stable_id": "asr-002236",
+              "start_seconds": 14619.74,
+              "clock": "04:03:39",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002236"
+            },
+            {
+              "stable_id": "asr-002240",
+              "start_seconds": 14627.6,
+              "clock": "04:03:47",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002240"
+            }
+          ]
+        },
+        {
+          "label": "Nutrition, specialty hospitals and insurance subsidy",
+          "text": "The Senate proposed ₱432,541,000 for the National Nutrition Council, a ₱99,352,000 increase. Ejercito gave ₱85,950,093,000 for budgetary support to DOH government corporations and listed hospital service increases of ₱55 million for the Lung Center of the Philippines, ₱60 million for the National Kidney and Transplant Institute, ₱86,842,000 for the Philippine Children's Medical Center, and ₱85 million for the Philippine Heart Center. He stated a ₱2,891,118,000 increase for PhilHealth's National Health Insurance Program, taking that program to ₱77,307,333,000. He treated the separate ₱19.8 billion earmarked fund flow under the joint circular as additional, not part of that listed program total.",
+          "citations": [
+            {
+              "stable_id": "asr-002248",
+              "start_seconds": 14645.38,
+              "clock": "04:04:05",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002248"
+            },
+            {
+              "stable_id": "asr-002250",
+              "start_seconds": 14650.06,
+              "clock": "04:04:10",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002250"
+            },
+            {
+              "stable_id": "asr-002270",
+              "start_seconds": 14692.58,
+              "clock": "04:04:52",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002270"
+            },
+            {
+              "stable_id": "asr-002276",
+              "start_seconds": 14707.44,
+              "clock": "04:05:07",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002276"
+            },
+            {
+              "stable_id": "asr-002282",
+              "start_seconds": 14721.64,
+              "clock": "04:05:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002282"
+            },
+            {
+              "stable_id": "asr-002290",
+              "start_seconds": 14740.28,
+              "clock": "04:05:40",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002290"
+            },
+            {
+              "stable_id": "asr-002298",
+              "start_seconds": 14757.58,
+              "clock": "04:05:57",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002298"
+            },
+            {
+              "stable_id": "asr-002299",
+              "start_seconds": 14759.72,
+              "clock": "04:05:59",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002299"
+            },
+            {
+              "stable_id": "asr-002301",
+              "start_seconds": 14765.64,
+              "clock": "04:06:05",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002301"
+            },
+            {
+              "stable_id": "asr-002306",
+              "start_seconds": 14775.1,
+              "clock": "04:06:15",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002306"
+            },
+            {
+              "stable_id": "asr-002309",
+              "start_seconds": 14781.32,
+              "clock": "04:06:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002309"
+            },
+            {
+              "stable_id": "asr-002313",
+              "start_seconds": 14793.22,
+              "clock": "04:06:33",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002313"
+            },
+            {
+              "stable_id": "asr-002317",
+              "start_seconds": 14799.76,
+              "clock": "04:06:39",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002317"
+            }
+          ]
+        },
+        {
+          "label": "House amendments accepted in the final health motion",
+          "text": "Garin withdrew an initial House package and substituted a ₱500 million proposal: ₱100 million for regional hospital operations, ₱30 million for MAP and ₱370 million for health facilities capital outlay. She also proposed correcting allocations within the Health Facilities Enhancement Program: Dr. Jose Rodriguez Memorial Hospital and Sanitarium from ₱610 million to ₱300 million; West Visayas State University Medical Center from ₱200 million to ₱510 million; and a duplicate ₱50 million Kidapawan City Hospital line redirected as ₱30 million for Guimba District Hospital and ₱20 million for Miagao Dialysis Center. She relayed DOH's request for ₱150 million in equipment and ₱50 million in operating expenses for Lucena City Hospital through Batangas Medical Center. Ejercito accepted the amendments Garin read. Suansing then stated the House's updated line amounts as read aloud: ₱18,100,582,000 for health facilities, ₱40,368,775,000 for MAP, ₱1,179,823,000 for the Lung Center, ₱2,092,733,000 for the kidney institute and ₱2,925,163,000 for the Heart Center. The Senate accepted the House amendments without objection, and the House accepted the amended health budget. Suansing clarified the recomputed ₱283,981,881,000 figure was for the Office of the Secretary, rather than DOH as a whole.",
+          "citations": [
+            {
+              "stable_id": "asr-002381",
+              "start_seconds": 15831.26,
+              "clock": "04:23:51",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002381"
+            },
+            {
+              "stable_id": "asr-002382",
+              "start_seconds": 15911.14,
+              "clock": "04:25:11",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002382"
+            },
+            {
+              "stable_id": "asr-002383",
+              "start_seconds": 15928.3,
+              "clock": "04:25:28",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002383"
+            },
+            {
+              "stable_id": "asr-002385",
+              "start_seconds": 15930.72,
+              "clock": "04:25:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002385"
+            },
+            {
+              "stable_id": "asr-002386",
+              "start_seconds": 15936.06,
+              "clock": "04:25:36",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002386"
+            },
+            {
+              "stable_id": "asr-002432",
+              "start_seconds": 16082.78,
+              "clock": "04:28:02",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002432"
+            },
+            {
+              "stable_id": "asr-002433",
+              "start_seconds": 16090.96,
+              "clock": "04:28:10",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002433"
+            },
+            {
+              "stable_id": "asr-002435",
+              "start_seconds": 16096.08,
+              "clock": "04:28:16",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002435"
+            },
+            {
+              "stable_id": "asr-002436",
+              "start_seconds": 16104.86,
+              "clock": "04:28:24",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002436"
+            },
+            {
+              "stable_id": "asr-002437",
+              "start_seconds": 16111.0,
+              "clock": "04:28:31",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002437"
+            },
+            {
+              "stable_id": "asr-002446",
+              "start_seconds": 16168.6,
+              "clock": "04:29:28",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002446"
+            },
+            {
+              "stable_id": "asr-002448",
+              "start_seconds": 16200.0,
+              "clock": "04:30:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002448"
+            },
+            {
+              "stable_id": "asr-002468",
+              "start_seconds": 16396.32,
+              "clock": "04:33:16",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002468"
+            },
+            {
+              "stable_id": "asr-002473",
+              "start_seconds": 16418.38,
+              "clock": "04:33:38",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002473"
+            },
+            {
+              "stable_id": "asr-002475",
+              "start_seconds": 16428.12,
+              "clock": "04:33:48",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002475"
+            },
+            {
+              "stable_id": "asr-002476",
+              "start_seconds": 16433.5,
+              "clock": "04:33:53",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002476"
+            },
+            {
+              "stable_id": "asr-002478",
+              "start_seconds": 16443.42,
+              "clock": "04:34:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002478"
+            },
+            {
+              "stable_id": "asr-002486",
+              "start_seconds": 16472.34,
+              "clock": "04:34:32",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002486"
+            },
+            {
+              "stable_id": "asr-002498",
+              "start_seconds": 16506.54,
+              "clock": "04:35:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002498"
+            },
+            {
+              "stable_id": "asr-002506",
+              "start_seconds": 16528.66,
+              "clock": "04:35:28",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002506"
+            },
+            {
+              "stable_id": "asr-002509",
+              "start_seconds": 16537.8,
+              "clock": "04:35:37",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002509"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "budget-department-of-agriculture-da",
+      "label": "Department of Agriculture (DA)",
+      "items": [
+        {
+          "label": "Department of Agriculture conference budget",
+          "text": "For FY 2027, Senator Joseph Victor “JV” G. Ejercito proposed ₱180,870,611,000 for the Department of Agriculture (DA), while Senator Francis Kiko Pangilinan detailed ₱161,397,849,000 for its Office of the Secretary. The Senate proposed increases of ₱106,638,000 and ₱28 million for two urban agriculture lines, bringing them to ₱195,451,000 and ₱82,413,000. Rep. Mikaela Angela B. Suansing corrected the House panel proposals to ₱2,750,516,000 for water resources projects and ₱4,819,842,000 for agri-transport support infrastructure. The House retained ₱10 billion for presidential assistance to farmers and fisherfolk and proposed ₱1 billion for the Benguet Agri-Pinoy postharvest and vegetable processing facility. The House read ₱2,362,417,000 for cold storage expansion; Pangilinan separately suggested ₱2,057,417,000 as the panels reconciled their versions. The House also sought ₱300 million for Kadiwa and ₱200 million for the Young Farmers Challenge. Pangilinan said the road annex included coordinates. He credited civil society with helping check ₱16.1 billion in farm-to-market roads and understood DA had validated another ₱1.44 billion. Pangilinan moved adoption of the integrated DA proposals; Suansing accepted them for the House.",
+          "citations": [
+            {
+              "stable_id": "asr-002573",
+              "start_seconds": 16656.18,
+              "clock": "04:37:36",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002573"
+            },
+            {
+              "stable_id": "asr-002591",
+              "start_seconds": 16686.72,
+              "clock": "04:38:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002591"
+            },
+            {
+              "stable_id": "asr-002624",
+              "start_seconds": 16768.82,
+              "clock": "04:39:28",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002624"
+            },
+            {
+              "stable_id": "asr-002626",
+              "start_seconds": 16773.4,
+              "clock": "04:39:33",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002626"
+            },
+            {
+              "stable_id": "asr-002660",
+              "start_seconds": 16831.3,
+              "clock": "04:40:31",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002660"
+            },
+            {
+              "stable_id": "asr-002662",
+              "start_seconds": 16835.12,
+              "clock": "04:40:35",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002662"
+            },
+            {
+              "stable_id": "asr-002750",
+              "start_seconds": 17329.42,
+              "clock": "04:48:49",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002750"
+            },
+            {
+              "stable_id": "asr-002764",
+              "start_seconds": 17404.42,
+              "clock": "04:50:04",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002764"
+            },
+            {
+              "stable_id": "asr-002770",
+              "start_seconds": 17433.42,
+              "clock": "04:50:33",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002770"
+            },
+            {
+              "stable_id": "asr-002772",
+              "start_seconds": 17440.42,
+              "clock": "04:50:40",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002772"
+            },
+            {
+              "stable_id": "asr-002775",
+              "start_seconds": 17450.42,
+              "clock": "04:50:50",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002775"
+            },
+            {
+              "stable_id": "asr-002779",
+              "start_seconds": 17474.42,
+              "clock": "04:51:14",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002779"
+            },
+            {
+              "stable_id": "asr-002797",
+              "start_seconds": 17549.42,
+              "clock": "04:52:29",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002797"
+            },
+            {
+              "stable_id": "asr-002800",
+              "start_seconds": 17563.42,
+              "clock": "04:52:43",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002800"
+            },
+            {
+              "stable_id": "asr-002801",
+              "start_seconds": 17569.42,
+              "clock": "04:52:49",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002801"
+            },
+            {
+              "stable_id": "asr-002806",
+              "start_seconds": 17594.42,
+              "clock": "04:53:14",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002806"
+            },
+            {
+              "stable_id": "asr-002828",
+              "start_seconds": 17772.42,
+              "clock": "04:56:12",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002828"
+            },
+            {
+              "stable_id": "asr-002834",
+              "start_seconds": 17800.42,
+              "clock": "04:56:40",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002834"
+            },
+            {
+              "stable_id": "asr-002836",
+              "start_seconds": 17825.42,
+              "clock": "04:57:05",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002836"
+            },
+            {
+              "stable_id": "asr-003544",
+              "start_seconds": 20093.82,
+              "clock": "05:34:53",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003544"
+            },
+            {
+              "stable_id": "asr-003578",
+              "start_seconds": 20607.65,
+              "clock": "05:43:27",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003578"
+            }
+          ]
+        },
+        {
+          "label": "Agriculture attached agencies and targeted increases",
+          "text": "Pangilinan proposed ₱836,121,000 for the Agricultural Credit Policy Council (ACPC) and ₱12,028,614,000 for the Bureau of Fisheries and Aquatic Resources (BFAR), including a ₱375 million increase for fishing gear and postharvest facilities. He proposed ₱767,673,000 for the National Meat Inspection Service and ₱3,342,930,000 for the Philippine Carabao Center; the latter included ₱1,783,878,000 for locally sourced milk in school feeding. The National Dairy Authority proposal was ₱2,846,657,000, including ₱2,315,222,000 for its school-feeding milk component. The National Food Authority proposal was ₱11,196,528,000, with an additional ₱20 million for targeted rice distribution. He proposed ₱300 million for the National Tobacco Administration (NTA), including its building, and ₱1,400,792,000 for the Philippine Coconut Authority (PCA), including a ₱500 million coconut-planting project. He sought an additional ₱50 million for the Sugar Regulatory Administration (SRA) to control red-striped soft-scale insects. Pangilinan also proposed ₱6.5 billion for the Philippine Crop Insurance Corporation, an increase of ₱2 billion for crop insurance in view of El Niño damage. These formed part of the integrated DA motion accepted by the House.",
+          "citations": [
+            {
+              "stable_id": "asr-003452",
+              "start_seconds": 19654.38,
+              "clock": "05:27:34",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003452"
+            },
+            {
+              "stable_id": "asr-003458",
+              "start_seconds": 19674.02,
+              "clock": "05:27:54",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003458"
+            },
+            {
+              "stable_id": "asr-003461",
+              "start_seconds": 19685.32,
+              "clock": "05:28:05",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003461"
+            },
+            {
+              "stable_id": "asr-003462",
+              "start_seconds": 19691.04,
+              "clock": "05:28:11",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003462"
+            },
+            {
+              "stable_id": "asr-003476",
+              "start_seconds": 19732.72,
+              "clock": "05:28:52",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003476"
+            },
+            {
+              "stable_id": "asr-003494",
+              "start_seconds": 19800.0,
+              "clock": "05:30:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003494"
+            },
+            {
+              "stable_id": "asr-003508",
+              "start_seconds": 19910.54,
+              "clock": "05:31:50",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003508"
+            },
+            {
+              "stable_id": "asr-003513",
+              "start_seconds": 19944.5,
+              "clock": "05:32:24",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003513"
+            },
+            {
+              "stable_id": "asr-003518",
+              "start_seconds": 19974.2,
+              "clock": "05:32:54",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003518"
+            },
+            {
+              "stable_id": "asr-003520",
+              "start_seconds": 19985.84,
+              "clock": "05:33:05",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003520"
+            },
+            {
+              "stable_id": "asr-003524",
+              "start_seconds": 19992.5,
+              "clock": "05:33:12",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003524"
+            },
+            {
+              "stable_id": "asr-003525",
+              "start_seconds": 19998.28,
+              "clock": "05:33:18",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003525"
+            },
+            {
+              "stable_id": "asr-003540",
+              "start_seconds": 20062.3,
+              "clock": "05:34:22",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003540"
+            },
+            {
+              "stable_id": "asr-003542",
+              "start_seconds": 20077.82,
+              "clock": "05:34:37",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003542"
+            },
+            {
+              "stable_id": "asr-003526",
+              "start_seconds": 20005.4,
+              "clock": "05:33:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003526"
+            },
+            {
+              "stable_id": "asr-003527",
+              "start_seconds": 20010.12,
+              "clock": "05:33:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003527"
+            },
+            {
+              "stable_id": "asr-003529",
+              "start_seconds": 20022.5,
+              "clock": "05:33:42",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003529"
+            },
+            {
+              "stable_id": "asr-003530",
+              "start_seconds": 20031.46,
+              "clock": "05:33:51",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003530"
+            },
+            {
+              "stable_id": "asr-003531",
+              "start_seconds": 20044.26,
+              "clock": "05:34:04",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003531"
+            },
+            {
+              "stable_id": "asr-003539",
+              "start_seconds": 20051.98,
+              "clock": "05:34:11",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003539"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "budget-department-of-social-welfare-and-development-dswd",
+      "label": "Department of Social Welfare and Development (DSWD)",
+      "items": [
+        {
+          "label": "Department of Social Welfare and Development budget",
+          "text": "For FY 2027, the House panel said its General Appropriations Bill raised Assistance to Individuals in Crisis Situations to ₱58,090,583,000. Ejercito corrected the Senate proposal to ₱270,666,145,000 for the Department of Social Welfare and Development (DSWD) and attached agencies, including ₱265,507,239,000 for the Office of the Secretary. The Senate readout put protective services for individuals and families in difficult circumstances at ₱64,340,583,000 and the Sustainable Livelihood Program at ₱6,532,109,000. It included an additional ₱50 million for a Bahay Pag-asa facility in Del Carmen, Surigao del Norte. The package also covered the Council for the Welfare of Children (₱169,908,000), Juvenile Justice and Welfare Council (₱192,577,000), National Authority for Child Care (₱865,492,000) and National Council on Disability Affairs (₱123,127,000). Ejercito moved adoption and Suansing accepted the Senate recommendation for the House.",
+          "citations": [
+            {
+              "stable_id": "asr-003677",
+              "start_seconds": 21716.8,
+              "clock": "06:01:56",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003677"
+            },
+            {
+              "stable_id": "asr-003678",
+              "start_seconds": 21724.88,
+              "clock": "06:02:04",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003678"
+            },
+            {
+              "stable_id": "asr-003681",
+              "start_seconds": 21818.9,
+              "clock": "06:03:38",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003681"
+            },
+            {
+              "stable_id": "asr-003682",
+              "start_seconds": 21836.92,
+              "clock": "06:03:56",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003682"
+            },
+            {
+              "stable_id": "asr-003683",
+              "start_seconds": 21866.32,
+              "clock": "06:04:26",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003683"
+            },
+            {
+              "stable_id": "asr-003685",
+              "start_seconds": 21935.72,
+              "clock": "06:05:35",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003685"
+            },
+            {
+              "stable_id": "asr-003686",
+              "start_seconds": 21965.72,
+              "clock": "06:06:05",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003686"
+            },
+            {
+              "stable_id": "asr-003687",
+              "start_seconds": 21996.9,
+              "clock": "06:06:36",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003687"
+            },
+            {
+              "stable_id": "asr-003688",
+              "start_seconds": 22020.0,
+              "clock": "06:07:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003688"
+            },
+            {
+              "stable_id": "asr-003690",
+              "start_seconds": 22079.18,
+              "clock": "06:07:59",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003690"
+            },
+            {
+              "stable_id": "asr-003692",
+              "start_seconds": 22125.2,
+              "clock": "06:08:45",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003692"
+            },
+            {
+              "stable_id": "asr-003699",
+              "start_seconds": 22286.95,
+              "clock": "06:11:26",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003699"
+            },
+            {
+              "stable_id": "asr-003853",
+              "start_seconds": 22863.48,
+              "clock": "06:21:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003853"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "budget-department-of-transportation",
+      "label": "Department of Transportation",
+      "items": [
+        {
+          "label": "Transportation proposal deferred for loan figures",
+          "text": "Presiding Sen. Joseph Victor \"JV\" G. Ejercito proposed a ₱288,219,559,000 conference allocation for the Department of Transportation (DOTr), including ₱239,364,976,000 for the Office of the Secretary. His list included airport improvements, railway restorations to National Expenditure Program (NEP) levels, and increases for the Philippine Coast Guard. After the House asked for a suspension, Ejercito deferred action until the panels could confirm the next-year loan proceeds and government counterpart due for flagship projects; they turned to public works first. The initial package included ₱46,006,369,000 for the Coast Guard, ₱944,547,000 for the Light Rail Transit Authority and ₱393,432,000 for Philippine National Railways general management and supervision.",
+          "citations": [
+            {
+              "stable_id": "asr-003927",
+              "start_seconds": 24000.0,
+              "clock": "06:40:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003927"
+            },
+            {
+              "stable_id": "asr-003928",
+              "start_seconds": 24007.24,
+              "clock": "06:40:07",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003928"
+            },
+            {
+              "stable_id": "asr-003932",
+              "start_seconds": 24033.0,
+              "clock": "06:40:33",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003932"
+            },
+            {
+              "stable_id": "asr-003949",
+              "start_seconds": 24107.52,
+              "clock": "06:41:47",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003949"
+            },
+            {
+              "stable_id": "asr-003951",
+              "start_seconds": 24116.8,
+              "clock": "06:41:56",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003951"
+            },
+            {
+              "stable_id": "asr-003985",
+              "start_seconds": 24257.78,
+              "clock": "06:44:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003985"
+            },
+            {
+              "stable_id": "asr-003997",
+              "start_seconds": 24311.18,
+              "clock": "06:45:11",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003997"
+            },
+            {
+              "stable_id": "asr-003998",
+              "start_seconds": 24317.24,
+              "clock": "06:45:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003998"
+            },
+            {
+              "stable_id": "asr-004004",
+              "start_seconds": 24359.38,
+              "clock": "06:45:59",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004004"
+            },
+            {
+              "stable_id": "asr-004006",
+              "start_seconds": 24383.12,
+              "clock": "06:46:23",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004006"
+            },
+            {
+              "stable_id": "asr-004089",
+              "start_seconds": 26432.36,
+              "clock": "07:20:32",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004089"
+            },
+            {
+              "stable_id": "asr-004090",
+              "start_seconds": 26460.0,
+              "clock": "07:21:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004090"
+            }
+          ]
+        },
+        {
+          "label": "Minimum rail project funding and loan counterparts",
+          "text": "For FY 2027, Sen. Joseph Victor \"JV\" G. Ejercito asked Department of Public Works and Highways Secretary Giovanni Z. Lopez, who was conveying DOTr Secretary Vince Dizon's position, to distinguish affordable programmed funding from the larger foreign assisted project figures. Lopez confirmed a minimum ₱69,438,314,000 government counterpart for the North–South Commuter Railway, Metro Manila Subway, MRT Line 3 and other projects, and ₱73,063,704,000 in loan proceeds that DOTr could work with in regular appropriations. Ejercito said the balance of loan proceeds would remain in unprogrammed appropriations and treated these amounts as the basis for his revised recommendation.",
+          "citations": [
+            {
+              "stable_id": "asr-005448",
+              "start_seconds": 31439.96,
+              "clock": "08:43:59",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005448"
+            },
+            {
+              "stable_id": "asr-005482",
+              "start_seconds": 31515.18,
+              "clock": "08:45:15",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005482"
+            },
+            {
+              "stable_id": "asr-005488",
+              "start_seconds": 31532.6,
+              "clock": "08:45:32",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005488"
+            },
+            {
+              "stable_id": "asr-005490",
+              "start_seconds": 31539.7,
+              "clock": "08:45:39",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005490"
+            },
+            {
+              "stable_id": "asr-005548",
+              "start_seconds": 31663.56,
+              "clock": "08:47:43",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005548"
+            },
+            {
+              "stable_id": "asr-005550",
+              "start_seconds": 31667.96,
+              "clock": "08:47:47",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005550"
+            },
+            {
+              "stable_id": "asr-005553",
+              "start_seconds": 31677.08,
+              "clock": "08:47:57",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005553"
+            },
+            {
+              "stable_id": "asr-005557",
+              "start_seconds": 31684.48,
+              "clock": "08:48:04",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005557"
+            },
+            {
+              "stable_id": "asr-005590",
+              "start_seconds": 31747.82,
+              "clock": "08:49:07",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005590"
+            },
+            {
+              "stable_id": "asr-005591",
+              "start_seconds": 31749.62,
+              "clock": "08:49:09",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005591"
+            },
+            {
+              "stable_id": "asr-005597",
+              "start_seconds": 31776.08,
+              "clock": "08:49:36",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005597"
+            },
+            {
+              "stable_id": "asr-005620",
+              "start_seconds": 31819.62,
+              "clock": "08:50:19",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005620"
+            },
+            {
+              "stable_id": "asr-005621",
+              "start_seconds": 31821.84,
+              "clock": "08:50:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005621"
+            },
+            {
+              "stable_id": "asr-005624",
+              "start_seconds": 31829.34,
+              "clock": "08:50:29",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005624"
+            },
+            {
+              "stable_id": "asr-005625",
+              "start_seconds": 31831.28,
+              "clock": "08:50:31",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005625"
+            },
+            {
+              "stable_id": "asr-005631",
+              "start_seconds": 31845.84,
+              "clock": "08:50:45",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005631"
+            },
+            {
+              "stable_id": "asr-005633",
+              "start_seconds": 31850.52,
+              "clock": "08:50:50",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005633"
+            },
+            {
+              "stable_id": "asr-005634",
+              "start_seconds": 31852.12,
+              "clock": "08:50:52",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005634"
+            },
+            {
+              "stable_id": "asr-005644",
+              "start_seconds": 31876.04,
+              "clock": "08:51:16",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005644"
+            },
+            {
+              "stable_id": "asr-005645",
+              "start_seconds": 31887.86,
+              "clock": "08:51:27",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005645"
+            }
+          ]
+        },
+        {
+          "label": "Amended transport budget accepted by the House",
+          "text": "Ejercito presented a revised FY 2027 DOTr and attached bodies total of ₱222,078,538,000. He clarified the Office of the Secretary at ₱173,128,955,000 and New Naga Airport at ₱705 million, replacing larger amounts stated earlier in the same presentation. Other stated allocations included ₱300 million for the NCR busway, ₱45,550,747,000 for the Metro Manila Subway, ₱93,843,450,000 for the North–South Commuter Railway, ₱377,190,000 for Davao public transport modernization and smaller airport and maritime projects. Ejercito said government counterpart funding would be in programmed appropriations and moved adoption of the amended transport budget. Presiding House chair Rep. Mikaela Angela B. Suansing accepted the Senate recommendation for the House panel. Ejercito said the two rail projects retained their NEP funding across programmed and unprogrammed appropriations.",
+          "citations": [
+            {
+              "stable_id": "asr-005804",
+              "start_seconds": 32222.24,
+              "clock": "08:57:02",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005804"
+            },
+            {
+              "stable_id": "asr-005809",
+              "start_seconds": 32235.58,
+              "clock": "08:57:15",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005809"
+            },
+            {
+              "stable_id": "asr-005815",
+              "start_seconds": 32246.76,
+              "clock": "08:57:26",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005815"
+            },
+            {
+              "stable_id": "asr-005818",
+              "start_seconds": 32253.04,
+              "clock": "08:57:33",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005818"
+            },
+            {
+              "stable_id": "asr-005835",
+              "start_seconds": 32287.04,
+              "clock": "08:58:07",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005835"
+            },
+            {
+              "stable_id": "asr-005840",
+              "start_seconds": 32298.92,
+              "clock": "08:58:18",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005840"
+            },
+            {
+              "stable_id": "asr-005844",
+              "start_seconds": 32308.66,
+              "clock": "08:58:28",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005844"
+            },
+            {
+              "stable_id": "asr-005854",
+              "start_seconds": 32333.46,
+              "clock": "08:58:53",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005854"
+            },
+            {
+              "stable_id": "asr-005858",
+              "start_seconds": 32340.34,
+              "clock": "08:59:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005858"
+            },
+            {
+              "stable_id": "asr-005861",
+              "start_seconds": 32348.52,
+              "clock": "08:59:08",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005861"
+            },
+            {
+              "stable_id": "asr-005885",
+              "start_seconds": 32438.68,
+              "clock": "09:00:38",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005885"
+            },
+            {
+              "stable_id": "asr-005886",
+              "start_seconds": 32455.9,
+              "clock": "09:00:55",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005886"
+            },
+            {
+              "stable_id": "asr-005886-split-2",
+              "start_seconds": 32477.88,
+              "clock": "09:01:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005886-split-2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "budget-department-of-public-works-and-highways",
+      "label": "Department of Public Works and Highways",
+      "items": [
+        {
+          "label": "Public works baselines and removal of deficient projects",
+          "text": "Rep. Mikaela Angela B. Suansing corrected House General Appropriations Bill (HGAB) public works figures, including ₱18,078,293,000 for general administration and support and ₱22,933,634,000 for maintenance and rehabilitation. She said the House and Department of Public Works and Highways (DPWH) found projects worth ₱318,060,000 that still lacked required documents. The House would remove them and later propose transferring the same amount to the National Irrigation Administration for projects responding to Super El Niño.",
+          "citations": [
+            {
+              "stable_id": "asr-004135",
+              "start_seconds": 26734.7,
+              "clock": "07:25:34",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004135"
+            },
+            {
+              "stable_id": "asr-004147",
+              "start_seconds": 26777.24,
+              "clock": "07:26:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004147"
+            },
+            {
+              "stable_id": "asr-004148",
+              "start_seconds": 26781.28,
+              "clock": "07:26:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004148"
+            },
+            {
+              "stable_id": "asr-004149",
+              "start_seconds": 26785.2,
+              "clock": "07:26:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004149"
+            },
+            {
+              "stable_id": "asr-004153",
+              "start_seconds": 26792.8,
+              "clock": "07:26:32",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004153"
+            },
+            {
+              "stable_id": "asr-004182",
+              "start_seconds": 26946.58,
+              "clock": "07:29:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004182"
+            },
+            {
+              "stable_id": "asr-004189",
+              "start_seconds": 27000.0,
+              "clock": "07:30:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004189"
+            }
+          ]
+        },
+        {
+          "label": "Senate and House project validation",
+          "text": "Ejercito said the Senate had initially identified 3,132 House projects worth ₱87.2 billion lacking documents available to it, while a separate review left 295 red-flagged projects worth ₱8.8 billion. Later submissions showed 2,380 of the first group compliant and 752 still non-compliant or partially compliant in the Senate review. Suansing said district engineering offices uploaded the five required documents and that nearly all red-flagged projects were now tagged compliant except the ₱318,060,000 slated for removal. She agreed to give the Senate the removal list. DPWH Secretary Giovanni Z. Lopez confirmed receipt of submissions, but said project documents would undergo another validation before funding release and implementation. Lopez recommended no further specific deletions and committed to enforcing all five requirements.",
+          "citations": [
+            {
+              "stable_id": "asr-004213",
+              "start_seconds": 27218.22,
+              "clock": "07:33:38",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004213"
+            },
+            {
+              "stable_id": "asr-004214",
+              "start_seconds": 27224.54,
+              "clock": "07:33:44",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004214"
+            },
+            {
+              "stable_id": "asr-004217",
+              "start_seconds": 27252.3,
+              "clock": "07:34:12",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004217"
+            },
+            {
+              "stable_id": "asr-004226",
+              "start_seconds": 27329.62,
+              "clock": "07:35:29",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004226"
+            },
+            {
+              "stable_id": "asr-004232",
+              "start_seconds": 27392.66,
+              "clock": "07:36:32",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004232"
+            },
+            {
+              "stable_id": "asr-004252",
+              "start_seconds": 27505.24,
+              "clock": "07:38:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004252"
+            },
+            {
+              "stable_id": "asr-004262",
+              "start_seconds": 27589.84,
+              "clock": "07:39:49",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004262"
+            },
+            {
+              "stable_id": "asr-004266",
+              "start_seconds": 27612.04,
+              "clock": "07:40:12",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004266"
+            },
+            {
+              "stable_id": "asr-004390",
+              "start_seconds": 28745.38,
+              "clock": "07:59:05",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004390"
+            },
+            {
+              "stable_id": "asr-004393",
+              "start_seconds": 28766.66,
+              "clock": "07:59:26",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004393"
+            },
+            {
+              "stable_id": "asr-004408",
+              "start_seconds": 28825.3,
+              "clock": "08:00:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004408"
+            },
+            {
+              "stable_id": "asr-004435",
+              "start_seconds": 28879.16,
+              "clock": "08:01:19",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004435"
+            },
+            {
+              "stable_id": "asr-004671",
+              "start_seconds": 29833.88,
+              "clock": "08:17:13",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004671"
+            }
+          ]
+        },
+        {
+          "label": "Continuing funds and flagship project needs",
+          "text": "Lopez said DPWH had about ₱47 billion in continuing funds, including ₱31.5 billion in unobligated FY 2026 funds for foreign-assisted work; the remainder could still be obligated that month. He said the department reprioritized projects by what it could obligate and by progress billings. At Ejercito's request he read minimum government-counterpart needs for several flagship roads and bridges, including ₱1.5 billion for the Laguna Lakeshore Road Network, ₱405,694,000 for Mindanao growth corridors and ₱475,429,000 for Greater Marawi. Rep. Albert S. Garcia welcomed the assurance on the Bataan-Cavite Interlink Bridge.",
+          "citations": [
+            {
+              "stable_id": "asr-004495",
+              "start_seconds": 29017.22,
+              "clock": "08:03:37",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004495"
+            },
+            {
+              "stable_id": "asr-004499",
+              "start_seconds": 29024.76,
+              "clock": "08:03:44",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004499"
+            },
+            {
+              "stable_id": "asr-004500",
+              "start_seconds": 29028.76,
+              "clock": "08:03:48",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004500"
+            },
+            {
+              "stable_id": "asr-004503",
+              "start_seconds": 29033.94,
+              "clock": "08:03:53",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004503"
+            },
+            {
+              "stable_id": "asr-004510",
+              "start_seconds": 29047.92,
+              "clock": "08:04:07",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004510"
+            },
+            {
+              "stable_id": "asr-004517",
+              "start_seconds": 29063.6,
+              "clock": "08:04:23",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004517"
+            },
+            {
+              "stable_id": "asr-004552",
+              "start_seconds": 29159.28,
+              "clock": "08:05:59",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004552"
+            },
+            {
+              "stable_id": "asr-004570",
+              "start_seconds": 29255.12,
+              "clock": "08:07:35",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004570"
+            },
+            {
+              "stable_id": "asr-004571",
+              "start_seconds": 29261.44,
+              "clock": "08:07:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004571"
+            },
+            {
+              "stable_id": "asr-004576",
+              "start_seconds": 29308.82,
+              "clock": "08:08:28",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004576"
+            },
+            {
+              "stable_id": "asr-004578",
+              "start_seconds": 29321.44,
+              "clock": "08:08:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004578"
+            },
+            {
+              "stable_id": "asr-005178",
+              "start_seconds": 30857.88,
+              "clock": "08:34:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005178"
+            }
+          ]
+        },
+        {
+          "label": "Eastern Visayas bridge studies and civil works",
+          "text": "House Minority Leader Marcelino C. Libanan asked about the Sorsogon–Northern Samar Bridge feasibility study. Lopez confirmed ₱130 million for the study and coordination with the Asian Development Bank (ADB) over another ₱500 million; he said procurement could begin with the existing allocation while the additional funding was arranged. Libanan also pressed for faster work on the Southern Leyte–Surigao Bridge, citing a ₱400 million construction proposal. Lopez said the feasibility work would be accelerated so the civil works could be defined.",
+          "citations": [
+            {
+              "stable_id": "asr-004800",
+              "start_seconds": 30099.84,
+              "clock": "08:21:39",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004800"
+            },
+            {
+              "stable_id": "asr-004822",
+              "start_seconds": 30143.4,
+              "clock": "08:22:23",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004822"
+            },
+            {
+              "stable_id": "asr-004829",
+              "start_seconds": 30157.5,
+              "clock": "08:22:37",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004829"
+            },
+            {
+              "stable_id": "asr-004845",
+              "start_seconds": 30189.5,
+              "clock": "08:23:09",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004845"
+            },
+            {
+              "stable_id": "asr-004854",
+              "start_seconds": 30209.18,
+              "clock": "08:23:29",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004854"
+            },
+            {
+              "stable_id": "asr-004870",
+              "start_seconds": 30240.82,
+              "clock": "08:24:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004870"
+            }
+          ]
+        },
+        {
+          "label": "Engineering studies and release-stage checks",
+          "text": "Rep. Romeo S. Momo Sr. proposed restoring pre-feasibility, feasibility and detailed-engineering funding to the NEP level if fiscal space allowed, arguing that the five-document standard requires funded surveys and designs. Rep. Rufus B. Rodriguez urged faster implementation and challenged a second validation after district offices had submitted documents. Lopez distinguished ₱31.5 billion of unobligated foreign-assisted funds from local projects and said the same documents must be submitted again for release of funds held for projects outside the NEP. He reported early procurement activity and maintained the release-stage check.",
+          "citations": [
+            {
+              "stable_id": "asr-004900",
+              "start_seconds": 30303.26,
+              "clock": "08:25:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004900"
+            },
+            {
+              "stable_id": "asr-004902",
+              "start_seconds": 30306.04,
+              "clock": "08:25:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004902"
+            },
+            {
+              "stable_id": "asr-004940",
+              "start_seconds": 30383.08,
+              "clock": "08:26:23",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004940"
+            },
+            {
+              "stable_id": "asr-004955",
+              "start_seconds": 30412.76,
+              "clock": "08:26:52",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004955"
+            },
+            {
+              "stable_id": "asr-005042",
+              "start_seconds": 30586.7,
+              "clock": "08:29:46",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005042"
+            },
+            {
+              "stable_id": "asr-005080",
+              "start_seconds": 30662.08,
+              "clock": "08:31:02",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005080"
+            },
+            {
+              "stable_id": "asr-005111",
+              "start_seconds": 30724.06,
+              "clock": "08:32:04",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005111"
+            },
+            {
+              "stable_id": "asr-005120",
+              "start_seconds": 30742.28,
+              "clock": "08:32:22",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005120"
+            },
+            {
+              "stable_id": "asr-005138",
+              "start_seconds": 30777.8,
+              "clock": "08:32:57",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005138"
+            }
+          ]
+        },
+        {
+          "label": "Senate public works amendment accepted",
+          "text": "After the panels restored their rules, Ejercito recommended ₱649,056,577,000 for DPWH. He read program allocations including ₱17,759,753,000 for general administration and support, ₱5,385,161,000 for studies and engineering design, ₱84,099,512,000 for asset preservation, ₱100,980,889,000 for network development, ₱37,001,329,000 for bridges and ₱87,849,783,000 for flood management, plus separate foreign-assisted project lines. He proposed ₱10,735,634,000 for maintenance and rehabilitation, ₱4,224,210,000 for right-of-way and ₱7,590,749,000 for national buildings. Ejercito moved adoption; after confirming the total, Suansing said the House panel accepted the Senate recommendation.",
+          "citations": [
+            {
+              "stable_id": "asr-005275",
+              "start_seconds": 31062.58,
+              "clock": "08:37:42",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005275"
+            },
+            {
+              "stable_id": "asr-005278",
+              "start_seconds": 31071.22,
+              "clock": "08:37:51",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005278"
+            },
+            {
+              "stable_id": "asr-005280",
+              "start_seconds": 31076.94,
+              "clock": "08:37:56",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005280"
+            },
+            {
+              "stable_id": "asr-005284",
+              "start_seconds": 31087.42,
+              "clock": "08:38:07",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005284"
+            },
+            {
+              "stable_id": "asr-005288",
+              "start_seconds": 31097.62,
+              "clock": "08:38:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005288"
+            },
+            {
+              "stable_id": "asr-005293",
+              "start_seconds": 31111.9,
+              "clock": "08:38:31",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005293"
+            },
+            {
+              "stable_id": "asr-005295",
+              "start_seconds": 31117.6,
+              "clock": "08:38:37",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005295"
+            },
+            {
+              "stable_id": "asr-005297",
+              "start_seconds": 31123.86,
+              "clock": "08:38:43",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005297"
+            },
+            {
+              "stable_id": "asr-005299",
+              "start_seconds": 31129.26,
+              "clock": "08:38:49",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005299"
+            },
+            {
+              "stable_id": "asr-005305",
+              "start_seconds": 31143.02,
+              "clock": "08:39:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005305"
+            },
+            {
+              "stable_id": "asr-005314",
+              "start_seconds": 31157.74,
+              "clock": "08:39:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005314"
+            },
+            {
+              "stable_id": "asr-005331",
+              "start_seconds": 31193.74,
+              "clock": "08:39:53",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005331"
+            },
+            {
+              "stable_id": "asr-005340",
+              "start_seconds": 31208.96,
+              "clock": "08:40:08",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005340"
+            },
+            {
+              "stable_id": "asr-005348",
+              "start_seconds": 31228.14,
+              "clock": "08:40:28",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005348"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "budget-department-of-education-deped",
+      "label": "Department of Education (DepEd)",
+      "items": [
+        {
+          "label": "House additions to education programs",
+          "text": "Suansing said the House added ₱3,884,225,000 across selected DepEd programs over their FY 2027 National Expenditure Program (NEP) lines. These included ₱500 million for school safety where the NEP had none; ₱350 million for academic recovery where the NEP had none; ₱952 million for basic education facilities, bringing that House line to ₱31,503,016,000; and increases of ₱50 million for madrasah education, ₱75 million for special needs education and ₱25 million for Indigenous Peoples education. She also described a ₱1,932,225,000 House addition related to expanding the voucher program beyond senior high school. These were House bill changes presented before the Senate's education motion.",
+          "citations": [
+            {
+              "stable_id": "asr-005913",
+              "start_seconds": 33288.52,
+              "clock": "09:14:48",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005913"
+            },
+            {
+              "stable_id": "asr-005918",
+              "start_seconds": 33312.96,
+              "clock": "09:15:12",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005918"
+            },
+            {
+              "stable_id": "asr-005920",
+              "start_seconds": 33322.38,
+              "clock": "09:15:22",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005920"
+            },
+            {
+              "stable_id": "asr-005922",
+              "start_seconds": 33332.82,
+              "clock": "09:15:32",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005922"
+            },
+            {
+              "stable_id": "asr-005924",
+              "start_seconds": 33342.18,
+              "clock": "09:15:42",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005924"
+            },
+            {
+              "stable_id": "asr-005929",
+              "start_seconds": 33363.68,
+              "clock": "09:16:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005929"
+            },
+            {
+              "stable_id": "asr-005930",
+              "start_seconds": 33371.6,
+              "clock": "09:16:11",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005930"
+            },
+            {
+              "stable_id": "asr-005931",
+              "start_seconds": 33377.52,
+              "clock": "09:16:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005931"
+            },
+            {
+              "stable_id": "asr-005943",
+              "start_seconds": 33418.94,
+              "clock": "09:16:58",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005943"
+            },
+            {
+              "stable_id": "asr-005951",
+              "start_seconds": 33456.6,
+              "clock": "09:17:36",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005951"
+            }
+          ]
+        },
+        {
+          "label": "Senate education appropriations and feeding restoration",
+          "text": "The Senate proposed ₱915,992,630,000 for DepEd in FY 2027, including ₱912,995,751,000 for the Office of the Secretary. Sen. Paolo Benigno \"Bam\" Aquino IV listed ₱24,788,000,000 for school-based feeding after a ₱13,356,782,000 increase, ₱6,726,584,000 for computerization after a ₱4.1 billion increase, ₱20,958,040,000 for basic education facilities, and ₱5,687,413,000 for the foreign assisted learning upgrade project. He said the prior FY 2026 feeding allocation was about ₱27 billion, the FY 2027 NEP figure had fallen to about ₱11 billion, and the restored budget would support daily meals for kindergarten through Grade 2 for nearly six million pupils beginning in school year 2027–28. School operations included ₱390,387,943,000 for elementary, ₱215,698,338,000 for junior high and ₱78,703,281,000 for senior high. The Senate set ₱31,739,474,000 for new school personnel and ₱6,471,618,000 for textbooks and instructional materials. Aquino moved adoption of the Senate version; Suansing said the House accepted it.",
+          "citations": [
+            {
+              "stable_id": "asr-005955",
+              "start_seconds": 33468.92,
+              "clock": "09:17:48",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005955"
+            },
+            {
+              "stable_id": "asr-005962",
+              "start_seconds": 33490.22,
+              "clock": "09:18:10",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005962"
+            },
+            {
+              "stable_id": "asr-005987",
+              "start_seconds": 33561.72,
+              "clock": "09:19:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005987"
+            },
+            {
+              "stable_id": "asr-005991",
+              "start_seconds": 33574.72,
+              "clock": "09:19:34",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005991"
+            },
+            {
+              "stable_id": "asr-005992",
+              "start_seconds": 33579.72,
+              "clock": "09:19:39",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005992"
+            },
+            {
+              "stable_id": "asr-005994",
+              "start_seconds": 33584.72,
+              "clock": "09:19:44",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005994"
+            },
+            {
+              "stable_id": "asr-005996",
+              "start_seconds": 33591.72,
+              "clock": "09:19:51",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005996"
+            },
+            {
+              "stable_id": "asr-006005",
+              "start_seconds": 33618.72,
+              "clock": "09:20:18",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006005"
+            },
+            {
+              "stable_id": "asr-006007",
+              "start_seconds": 33625.72,
+              "clock": "09:20:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006007"
+            },
+            {
+              "stable_id": "asr-006010",
+              "start_seconds": 33632.72,
+              "clock": "09:20:32",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006010"
+            },
+            {
+              "stable_id": "asr-006013",
+              "start_seconds": 33641.72,
+              "clock": "09:20:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006013"
+            },
+            {
+              "stable_id": "asr-006016",
+              "start_seconds": 33650.72,
+              "clock": "09:20:50",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006016"
+            },
+            {
+              "stable_id": "asr-006021",
+              "start_seconds": 33663.72,
+              "clock": "09:21:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006021"
+            },
+            {
+              "stable_id": "asr-006111",
+              "start_seconds": 33917.72,
+              "clock": "09:25:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006111"
+            },
+            {
+              "stable_id": "asr-006121",
+              "start_seconds": 33983.72,
+              "clock": "09:26:23",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006121"
+            },
+            {
+              "stable_id": "asr-006141",
+              "start_seconds": 34028.72,
+              "clock": "09:27:08",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006141"
+            },
+            {
+              "stable_id": "asr-006145",
+              "start_seconds": 34039.72,
+              "clock": "09:27:19",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006145"
+            },
+            {
+              "stable_id": "asr-006149",
+              "start_seconds": 34052.72,
+              "clock": "09:27:32",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006149"
+            },
+            {
+              "stable_id": "asr-006153",
+              "start_seconds": 34061.72,
+              "clock": "09:27:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006153"
+            },
+            {
+              "stable_id": "asr-006157",
+              "start_seconds": 34073.72,
+              "clock": "09:27:53",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006157"
+            },
+            {
+              "stable_id": "asr-006158",
+              "start_seconds": 34075.72,
+              "clock": "09:27:55",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006158"
+            },
+            {
+              "stable_id": "asr-006159",
+              "start_seconds": 34077.72,
+              "clock": "09:27:57",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006159"
+            }
+          ]
+        },
+        {
+          "label": "Attached education and cultural agencies",
+          "text": "Aquino also presented Senate proposed totals for attached bodies: ₱323,372,000 for the National Academy of Sports, ₱282,897,000 for the National Book Development Board, ₱82,398,000 for the National Council for Children's Television, ₱1,756,226,000 for the National Museum of the Philippines, ₱152,111,000 for the Philippine High School for the Arts, and ₱399,875,000 for the Teacher Education Council. The museum proposal included new project allocations of ₱10 million for church restoration in Taal, Batangas, ₱30 million for the old Lubao Municipal Hall, and ₱20 million for facilities at the museum's Rizal Park complex. These figures formed part of the Senate education version accepted by the House.",
+          "citations": [
+            {
+              "stable_id": "asr-006029",
+              "start_seconds": 33680.72,
+              "clock": "09:21:20",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006029"
+            },
+            {
+              "stable_id": "asr-006037",
+              "start_seconds": 33703.72,
+              "clock": "09:21:43",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006037"
+            },
+            {
+              "stable_id": "asr-006051",
+              "start_seconds": 33742.72,
+              "clock": "09:22:22",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006051"
+            },
+            {
+              "stable_id": "asr-006058",
+              "start_seconds": 33761.72,
+              "clock": "09:22:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006058"
+            },
+            {
+              "stable_id": "asr-006075",
+              "start_seconds": 33812.72,
+              "clock": "09:23:32",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006075"
+            },
+            {
+              "stable_id": "asr-006079",
+              "start_seconds": 33822.72,
+              "clock": "09:23:42",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006079"
+            },
+            {
+              "stable_id": "asr-006082",
+              "start_seconds": 33829.72,
+              "clock": "09:23:49",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006082"
+            },
+            {
+              "stable_id": "asr-006088",
+              "start_seconds": 33846.72,
+              "clock": "09:24:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006088"
+            },
+            {
+              "stable_id": "asr-006101",
+              "start_seconds": 33886.72,
+              "clock": "09:24:46",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006101"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "budget-national-irrigation-administration-nia",
+      "label": "National Irrigation Administration (NIA)",
+      "items": [
+        {
+          "label": "National Irrigation Administration budget",
+          "text": "Senator Joseph Victor “JV” G. Ejercito initially put the FY 2027 National Irrigation Administration (NIA) proposal at ₱45,212,104,000, above the House version. Senator Francis Kiko Pangilinan proposed ₱5,621,255,000 for national irrigation systems. Rep. Mikaela Angela B. Suansing proposed amendments that brought the NIA total to ₱45,530,164,000: ₱3,313,000,000 for communal irrigation systems, ₱1,318,060,000 for the Tumawini River Multipurpose Project and ₱158,100,000 for the Special Irrigation Subprogram. Suansing explained that the Tumawini amount includes infrastructure funding transferred from the Department of Public Works and Highways (DPWH), answering Rep. Rufus B. Rodriguez’s question about where the transferred item would appear. Pangilinan also confirmed inclusion of ₱9,086,950,000 for pump irrigation. Both panels accepted the NIA budget as amended.",
+          "citations": [
+            {
+              "stable_id": "asr-006554",
+              "start_seconds": 35091.32,
+              "clock": "09:44:51",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006554"
+            },
+            {
+              "stable_id": "asr-006555",
+              "start_seconds": 35095.32,
+              "clock": "09:44:55",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006555"
+            },
+            {
+              "stable_id": "asr-006558",
+              "start_seconds": 35104.9,
+              "clock": "09:45:04",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006558"
+            },
+            {
+              "stable_id": "asr-006561",
+              "start_seconds": 35142.08,
+              "clock": "09:45:42",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006561"
+            },
+            {
+              "stable_id": "asr-006623",
+              "start_seconds": 35706.34,
+              "clock": "09:55:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006623"
+            },
+            {
+              "stable_id": "asr-006624",
+              "start_seconds": 35725.98,
+              "clock": "09:55:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006624"
+            },
+            {
+              "stable_id": "asr-006625",
+              "start_seconds": 35737.16,
+              "clock": "09:55:37",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006625"
+            },
+            {
+              "stable_id": "asr-006626",
+              "start_seconds": 35743.94,
+              "clock": "09:55:43",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006626"
+            },
+            {
+              "stable_id": "asr-006627",
+              "start_seconds": 35758.55,
+              "clock": "09:55:58",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006627"
+            },
+            {
+              "stable_id": "asr-006627-split-3",
+              "start_seconds": 35766.36,
+              "clock": "09:56:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006627-split-3"
+            },
+            {
+              "stable_id": "asr-006638",
+              "start_seconds": 35794.8,
+              "clock": "09:56:34",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006638"
+            },
+            {
+              "stable_id": "asr-006647",
+              "start_seconds": 35823.4,
+              "clock": "09:57:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006647"
+            },
+            {
+              "stable_id": "asr-006650",
+              "start_seconds": 35839.16,
+              "clock": "09:57:19",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006650"
+            },
+            {
+              "stable_id": "asr-006657",
+              "start_seconds": 35861.2,
+              "clock": "09:57:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006657"
+            },
+            {
+              "stable_id": "asr-006661",
+              "start_seconds": 35886.74,
+              "clock": "09:58:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006661"
+            },
+            {
+              "stable_id": "asr-006668",
+              "start_seconds": 35905.5,
+              "clock": "09:58:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006668"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "budget-local-government-support-fund-lgsf",
+      "label": "Local Government Support Fund (LGSF)",
+      "items": [
+        {
+          "label": "Local Government Support Fund",
+          "text": "For the FY 2027 Local Government Support Fund (LGSF), Suansing read House General Appropriations Bill amounts of ₱41,583,978,000 for financial assistance to local governments and ₱10,300,000,000 for the Growth Equity Fund. After several spoken corrections and a final recheck, Ejercito reiterated a Senate proposal of ₱57,417,078,000, including ₱44,377,078,000 for local-government financial assistance and ₱2,300,000,000 for the Growth Equity Fund. The House accepted the Senate recommendation.",
+          "citations": [
+            {
+              "stable_id": "asr-006700",
+              "start_seconds": 36060.0,
+              "clock": "10:01:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006700"
+            },
+            {
+              "stable_id": "asr-006708",
+              "start_seconds": 36074.3,
+              "clock": "10:01:14",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006708"
+            },
+            {
+              "stable_id": "asr-006711",
+              "start_seconds": 36080.56,
+              "clock": "10:01:20",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006711"
+            },
+            {
+              "stable_id": "asr-006715",
+              "start_seconds": 36092.12,
+              "clock": "10:01:32",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006715"
+            },
+            {
+              "stable_id": "asr-006719",
+              "start_seconds": 36100.6,
+              "clock": "10:01:40",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006719"
+            },
+            {
+              "stable_id": "asr-006721",
+              "start_seconds": 36107.6,
+              "clock": "10:01:47",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006721"
+            },
+            {
+              "stable_id": "asr-006728",
+              "start_seconds": 36119.98,
+              "clock": "10:01:59",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006728"
+            },
+            {
+              "stable_id": "asr-006730",
+              "start_seconds": 36130.12,
+              "clock": "10:02:10",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006730"
+            },
+            {
+              "stable_id": "asr-006752",
+              "start_seconds": 36288.9,
+              "clock": "10:04:48",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006752"
+            },
+            {
+              "stable_id": "asr-006756",
+              "start_seconds": 36297.78,
+              "clock": "10:04:57",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006756"
+            },
+            {
+              "stable_id": "asr-006757",
+              "start_seconds": 36299.98,
+              "clock": "10:04:59",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006757"
+            },
+            {
+              "stable_id": "asr-006759",
+              "start_seconds": 36303.14,
+              "clock": "10:05:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006759"
+            },
+            {
+              "stable_id": "asr-006763",
+              "start_seconds": 36312.58,
+              "clock": "10:05:12",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006763"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "budget-miscellaneous-personnel-benefits-fund-mpbf",
+      "label": "Miscellaneous Personnel Benefits Fund (MPBF)",
+      "items": [
+        {
+          "label": "Miscellaneous Personnel Benefits Fund",
+          "text": "The House retained the FY 2027 National Expenditure Program amount of ₱55,865,025,000 for the Miscellaneous Personnel Benefits Fund (MPBF). Ejercito first read a different Senate figure, then corrected it in response to Suansing’s question to ₱50,365,025,000. He moved adoption, and the House accepted the corrected Senate recommendation.",
+          "citations": [
+            {
+              "stable_id": "asr-006771",
+              "start_seconds": 36324.14,
+              "clock": "10:05:24",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006771"
+            },
+            {
+              "stable_id": "asr-006785",
+              "start_seconds": 36349.02,
+              "clock": "10:05:49",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006785"
+            },
+            {
+              "stable_id": "asr-006787",
+              "start_seconds": 36354.14,
+              "clock": "10:05:54",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006787"
+            },
+            {
+              "stable_id": "asr-006789",
+              "start_seconds": 36357.0,
+              "clock": "10:05:57",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006789"
+            },
+            {
+              "stable_id": "asr-006800",
+              "start_seconds": 36371.34,
+              "clock": "10:06:11",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006800"
+            },
+            {
+              "stable_id": "asr-006806",
+              "start_seconds": 36378.78,
+              "clock": "10:06:18",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006806"
+            },
+            {
+              "stable_id": "asr-006808",
+              "start_seconds": 36381.02,
+              "clock": "10:06:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006808"
+            },
+            {
+              "stable_id": "asr-006810",
+              "start_seconds": 36384.14,
+              "clock": "10:06:24",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006810"
+            },
+            {
+              "stable_id": "asr-006825",
+              "start_seconds": 36401.88,
+              "clock": "10:06:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006825"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "budget-pension-and-gratuity-fund-pgf",
+      "label": "Pension and Gratuity Fund (PGF)",
+      "items": [
+        {
+          "label": "Pension and Gratuity Fund",
+          "text": "For the FY 2027 Pension and Gratuity Fund (PGF), Suansing gave the House bill amount as ₱170,265,691,000 for pensions, retirement and terminal leave, separation benefits and leave monetization. Ejercito proposed ₱166,265,691,000 for the same fund and purposes. The House accepted the Senate recommendation.",
+          "citations": [
+            {
+              "stable_id": "asr-006833",
+              "start_seconds": 36427.14,
+              "clock": "10:07:07",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006833"
+            },
+            {
+              "stable_id": "asr-006834",
+              "start_seconds": 36449.32,
+              "clock": "10:07:29",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006834"
+            },
+            {
+              "stable_id": "asr-006835",
+              "start_seconds": 36451.14,
+              "clock": "10:07:31",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006835"
+            },
+            {
+              "stable_id": "asr-006842",
+              "start_seconds": 36465.98,
+              "clock": "10:07:45",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006842"
+            },
+            {
+              "stable_id": "asr-006844",
+              "start_seconds": 36474.14,
+              "clock": "10:07:54",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006844"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "budget-judiciary",
+      "label": "Judiciary",
+      "items": [
+        {
+          "label": "Judiciary increases",
+          "text": "The House proposed raising the FY 2027 Supreme Court and lower-courts halls-of-justice construction and repair line from ₱200 million to ₱500 million, a ₱300 million increase. The Senate proposed ₱3,566,885,000 for the Sandiganbayan, including a ₱150 million increase over the House version. Ejercito stated a resulting Judiciary total of ₱84,482,326,000, with a combined ₱450 million increase from the two motions. Suansing accepted the joint House and Senate recommendations.",
+          "citations": [
+            {
+              "stable_id": "asr-006859",
+              "start_seconds": 36757.46,
+              "clock": "10:12:37",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006859"
+            },
+            {
+              "stable_id": "asr-006868",
+              "start_seconds": 36776.56,
+              "clock": "10:12:56",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006868"
+            },
+            {
+              "stable_id": "asr-006872",
+              "start_seconds": 36785.32,
+              "clock": "10:13:05",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006872"
+            },
+            {
+              "stable_id": "asr-006873",
+              "start_seconds": 36787.48,
+              "clock": "10:13:07",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006873"
+            },
+            {
+              "stable_id": "asr-006885-split-3",
+              "start_seconds": 36876.0,
+              "clock": "10:14:36",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006885-split-3"
+            },
+            {
+              "stable_id": "asr-006886",
+              "start_seconds": 36893.6,
+              "clock": "10:14:53",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006886"
+            },
+            {
+              "stable_id": "asr-006887",
+              "start_seconds": 36900.0,
+              "clock": "10:15:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006887"
+            },
+            {
+              "stable_id": "asr-006890",
+              "start_seconds": 36918.08,
+              "clock": "10:15:18",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006890"
+            },
+            {
+              "stable_id": "asr-006892",
+              "start_seconds": 36938.62,
+              "clock": "10:15:38",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006892"
+            },
+            {
+              "stable_id": "asr-006893",
+              "start_seconds": 36943.44,
+              "clock": "10:15:43",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006893"
+            },
+            {
+              "stable_id": "asr-006894",
+              "start_seconds": 36951.16,
+              "clock": "10:15:51",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006894"
+            },
+            {
+              "stable_id": "asr-006897",
+              "start_seconds": 36961.88,
+              "clock": "10:16:01",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006897"
+            },
+            {
+              "stable_id": "asr-006898",
+              "start_seconds": 36972.32,
+              "clock": "10:16:12",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006898"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "budget-unprogrammed-appropriations",
+      "label": "Unprogrammed appropriations",
+      "items": [
+        {
+          "label": "Unprogrammed appropriations",
+          "text": "Suansing read a House FY 2027 unprogrammed appropriations total of ₱111,984,494,000, including ₱57 billion for Philippine Deposit Insurance Corporation (PDIC) fund-balance restoration, ₱3.6 billion for risk management and ₱42,553,494,000 for foreign-assisted projects. Ejercito proposed the same total but read a different allocation among the cited purposes: ₱27,112,796,000 for PDIC fund restoration, ₱1 billion for an LRT passenger subsidy under risk management, and ₱75,040,690,000 for itemized foreign-assisted projects. The three lines read aloud do not account for the full total in either version. The House accepted the Senate recommendation.",
+          "citations": [
+            {
+              "stable_id": "asr-006959",
+              "start_seconds": 37647.75,
+              "clock": "10:27:27",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006959"
+            },
+            {
+              "stable_id": "asr-006960",
+              "start_seconds": 37653.9,
+              "clock": "10:27:33",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006960"
+            },
+            {
+              "stable_id": "asr-006961",
+              "start_seconds": 37662.52,
+              "clock": "10:27:42",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006961"
+            },
+            {
+              "stable_id": "asr-006962",
+              "start_seconds": 37668.02,
+              "clock": "10:27:48",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006962"
+            },
+            {
+              "stable_id": "asr-006963",
+              "start_seconds": 37678.32,
+              "clock": "10:27:58",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006963"
+            },
+            {
+              "stable_id": "asr-006964",
+              "start_seconds": 37685.92,
+              "clock": "10:28:05",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006964"
+            },
+            {
+              "stable_id": "asr-006966",
+              "start_seconds": 37698.02,
+              "clock": "10:28:18",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006966"
+            },
+            {
+              "stable_id": "asr-006967",
+              "start_seconds": 37710.72,
+              "clock": "10:28:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006967"
+            },
+            {
+              "stable_id": "asr-006968",
+              "start_seconds": 37717.88,
+              "clock": "10:28:37",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006968"
+            },
+            {
+              "stable_id": "asr-006969",
+              "start_seconds": 37724.66,
+              "clock": "10:28:44",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006969"
+            },
+            {
+              "stable_id": "asr-006970",
+              "start_seconds": 37728.02,
+              "clock": "10:28:48",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006970"
+            },
+            {
+              "stable_id": "asr-006971",
+              "start_seconds": 37733.12,
+              "clock": "10:28:53",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006971"
+            },
+            {
+              "stable_id": "asr-006973",
+              "start_seconds": 37742.56,
+              "clock": "10:29:02",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006973"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "proc-scheduling-and-public-scrutiny",
+      "label": "Scheduling and public scrutiny",
+      "items": [
+        {
+          "label": "Agriculture budget deferred until later that day",
+          "text": "Sen. Francis Kiko Pangilinan said the Senate had expected to take up the Department of Agriculture (DA) budget first, but the House requested that the Department of Health (DOH) go ahead. He said the panels had agreed in principle to delete Section 7 of the General Appropriations Bill on livestock funding while the House reviewed the Senate version. After two deferrals of DA, he urged a prompt response. Suansing apologized for the delay and committed to take up DA before the dinner break.",
+          "citations": [
+            {
+              "stable_id": "asr-000708",
+              "start_seconds": 4907.05,
+              "clock": "01:21:47",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000708"
+            },
+            {
+              "stable_id": "asr-000710",
+              "start_seconds": 4910.98,
+              "clock": "01:21:50",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000710"
+            },
+            {
+              "stable_id": "asr-000711",
+              "start_seconds": 4950.0,
+              "clock": "01:22:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000711"
+            },
+            {
+              "stable_id": "asr-000712",
+              "start_seconds": 4980.0,
+              "clock": "01:23:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000712"
+            },
+            {
+              "stable_id": "asr-000713",
+              "start_seconds": 5001.57,
+              "clock": "01:23:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000713"
+            }
+          ]
+        },
+        {
+          "label": "Conference timetable and ratification",
+          "text": "Ejercito set out the day's contentious departments and other executive offices, seeking to finish the conference on its third day while allowing extra time if needed. He said the Senate President would accept a digital copy of the General Appropriations Act for review, avoiding the delay of a printed copy, and identified December 23 as the ratification target.",
+          "citations": [
+            {
+              "stable_id": "asr-000059",
+              "start_seconds": 1653.12,
+              "clock": "00:27:33",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000059"
+            },
+            {
+              "stable_id": "asr-000062",
+              "start_seconds": 1684.2,
+              "clock": "00:28:04",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000062"
+            },
+            {
+              "stable_id": "asr-000067",
+              "start_seconds": 1694.1399999999999,
+              "clock": "00:28:14",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000067"
+            },
+            {
+              "stable_id": "asr-000093",
+              "start_seconds": 1744.3600000000001,
+              "clock": "00:29:04",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000093"
+            },
+            {
+              "stable_id": "asr-000106",
+              "start_seconds": 1769.8200000000002,
+              "clock": "00:29:29",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000106"
+            },
+            {
+              "stable_id": "asr-000107",
+              "start_seconds": 1771.94,
+              "clock": "00:29:31",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000107"
+            },
+            {
+              "stable_id": "asr-000115",
+              "start_seconds": 1787.88,
+              "clock": "00:29:47",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000115"
+            }
+          ]
+        },
+        {
+          "label": "Why the panels suspended for consultations",
+          "text": "Ejercito explained that short panel huddles helped resolve disagreements during heated debate. Pangilinan addressed public concern about lengthy suspensions after the flood control controversy. He said each chamber had to consult members who approved its version before agreeing to changes, or risk rejection at ratification. He called for a transparent livestreamed process.",
+          "citations": [
+            {
+              "stable_id": "asr-000130",
+              "start_seconds": 1815.88,
+              "clock": "00:30:15",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000130"
+            },
+            {
+              "stable_id": "asr-000162",
+              "start_seconds": 1879.46,
+              "clock": "00:31:19",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000162"
+            },
+            {
+              "stable_id": "asr-000170",
+              "start_seconds": 1896.3,
+              "clock": "00:31:36",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000170"
+            },
+            {
+              "stable_id": "asr-000181",
+              "start_seconds": 1920.28,
+              "clock": "00:32:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000181"
+            },
+            {
+              "stable_id": "asr-000214",
+              "start_seconds": 1983.54,
+              "clock": "00:33:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000214"
+            },
+            {
+              "stable_id": "asr-000220",
+              "start_seconds": 1996.3,
+              "clock": "00:33:16",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000220"
+            },
+            {
+              "stable_id": "asr-000231",
+              "start_seconds": 2017.72,
+              "clock": "00:33:37",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000231"
+            },
+            {
+              "stable_id": "asr-000263",
+              "start_seconds": 2082.46,
+              "clock": "00:34:42",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000263"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "proc-health-and-philhealth-budget-decisions",
+      "label": "Health and PhilHealth budget decisions",
+      "items": [
+        {
+          "label": "Rules, prices and access during the UHC transition",
+          "text": "Garin argued that the Medical Assistance Program remains needed while PhilHealth and the Universal Health Care (UHC) system have gaps. She described costly indigency paperwork, slow Health Technology Assessment Council review for newer medicines, hospital price increases after PhilHealth reimbursements, and cataract package incentives. She urged amendments to the UHC law, bulk medicine purchases, ceilings on medicine costs and professional fees, and loss of accreditation for providers that breach them. Garin also questioned paying providers for patient lists without evidence of care. Sen. Risa Hontiveros backed using PhilHealth as a single buyer and paying by diagnosis group. She supported procurement reform, oversight of UHC implementation and stronger institutional health funding while retaining assistance for patients who still fall through gaps. Ejercito agreed the UHC program needs a transition and proposed convening the oversight committee. Sen. Erwin T. Tulfo asked whether renaming the line MAP removed coverage for indigent and financially incapacitated patients; Ejercito said that coverage remains in the special provision.",
+          "citations": [
+            {
+              "stable_id": "asr-000782",
+              "start_seconds": 5459.9,
+              "clock": "01:30:59",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000782"
+            },
+            {
+              "stable_id": "asr-000802",
+              "start_seconds": 5499.9,
+              "clock": "01:31:39",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000802"
+            },
+            {
+              "stable_id": "asr-000839",
+              "start_seconds": 5573.74,
+              "clock": "01:32:53",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000839"
+            },
+            {
+              "stable_id": "asr-000845",
+              "start_seconds": 5585.66,
+              "clock": "01:33:05",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000845"
+            },
+            {
+              "stable_id": "asr-000953",
+              "start_seconds": 5801.26,
+              "clock": "01:36:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000953"
+            },
+            {
+              "stable_id": "asr-000970",
+              "start_seconds": 5835.46,
+              "clock": "01:37:15",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-000970"
+            },
+            {
+              "stable_id": "asr-001051",
+              "start_seconds": 5994.58,
+              "clock": "01:39:54",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001051"
+            },
+            {
+              "stable_id": "asr-001064",
+              "start_seconds": 6022.82,
+              "clock": "01:40:22",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001064"
+            },
+            {
+              "stable_id": "asr-001083",
+              "start_seconds": 6061.8,
+              "clock": "01:41:01",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001083"
+            },
+            {
+              "stable_id": "asr-001108",
+              "start_seconds": 6111.74,
+              "clock": "01:41:51",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001108"
+            },
+            {
+              "stable_id": "asr-001196",
+              "start_seconds": 6288.32,
+              "clock": "01:44:48",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001196"
+            },
+            {
+              "stable_id": "asr-001203",
+              "start_seconds": 6302.18,
+              "clock": "01:45:02",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001203"
+            },
+            {
+              "stable_id": "asr-001231",
+              "start_seconds": 6410.1,
+              "clock": "01:46:50",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001231"
+            },
+            {
+              "stable_id": "asr-001235",
+              "start_seconds": 6421.92,
+              "clock": "01:47:01",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001235"
+            },
+            {
+              "stable_id": "asr-001236",
+              "start_seconds": 6425.22,
+              "clock": "01:47:05",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001236"
+            },
+            {
+              "stable_id": "asr-001268",
+              "start_seconds": 6534.06,
+              "clock": "01:48:54",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001268"
+            },
+            {
+              "stable_id": "asr-001280",
+              "start_seconds": 6566.76,
+              "clock": "01:49:26",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-001280"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "proc-agriculture-and-social-welfare",
+      "label": "Agriculture and social welfare",
+      "items": [
+        {
+          "label": "Urban farming and fisheries access",
+          "text": "Rep. Brian Raymund S. Yamsuan welcomed the Senate increase for the National Urban and Peri-Urban Agriculture Program (NUPAP). He described a House bill to institutionalize the program and encourage owners of unused urban lots to make them available for food production through local property tax incentives. Pangilinan said urban hunger and food costs made the program important and said he would study Yamsuan’s bill. Yamsuan urged more investment in aquaculture and training for younger workers. Later, Yamsuan asked whether fishing communities would also benefit from cold storage and transport support; Pangilinan answered that fisheries were included in the cold-storage program.",
+          "citations": [
+            {
+              "stable_id": "asr-002699",
+              "start_seconds": 16994.24,
+              "clock": "04:43:14",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002699"
+            },
+            {
+              "stable_id": "asr-002723",
+              "start_seconds": 17204.94,
+              "clock": "04:46:44",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002723"
+            },
+            {
+              "stable_id": "asr-002734",
+              "start_seconds": 17260.34,
+              "clock": "04:47:40",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002734"
+            },
+            {
+              "stable_id": "asr-003020",
+              "start_seconds": 18580.9,
+              "clock": "05:09:40",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003020"
+            },
+            {
+              "stable_id": "asr-003251",
+              "start_seconds": 19241.92,
+              "clock": "05:20:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003251"
+            },
+            {
+              "stable_id": "asr-003289",
+              "start_seconds": 19318.76,
+              "clock": "05:21:58",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003289"
+            }
+          ]
+        },
+        {
+          "label": "Agriculture project transparency and timely guidelines",
+          "text": "Pangilinan said the agriculture infrastructure provisions would require a public transparency portal with validation reports, works programs and a feedback channel, alongside beneficiary consultation and local endorsements. Deputy Speaker Janette L. Garin pressed for guidelines early enough to prevent delayed implementation; Pangilinan agreed to seek approval of the guidelines within 30 or 45 days of enactment. Garin later urged oversight of project delivery and ways for regional and municipal agriculture offices to propose projects when local political disputes impede them. Rep. Javier Miguel Lopez Benitez called for geotagging and tracking projects as sugar growers faced low prices and insect damage. He also sought nationwide patient data to guide health budgets. Pangilinan committed to monitoring DA implementation.",
+          "citations": [
+            {
+              "stable_id": "asr-002810",
+              "start_seconds": 17620.42,
+              "clock": "04:53:40",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002810"
+            },
+            {
+              "stable_id": "asr-002811",
+              "start_seconds": 17638.42,
+              "clock": "04:53:58",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002811"
+            },
+            {
+              "stable_id": "asr-002814",
+              "start_seconds": 17656.42,
+              "clock": "04:54:16",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002814"
+            },
+            {
+              "stable_id": "asr-002819",
+              "start_seconds": 17709.01,
+              "clock": "04:55:09",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002819"
+            },
+            {
+              "stable_id": "asr-002956",
+              "start_seconds": 18393.04,
+              "clock": "05:06:33",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002956"
+            },
+            {
+              "stable_id": "asr-002962",
+              "start_seconds": 18418.56,
+              "clock": "05:06:58",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-002962"
+            },
+            {
+              "stable_id": "asr-003065",
+              "start_seconds": 18770.9,
+              "clock": "05:12:50",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003065"
+            },
+            {
+              "stable_id": "asr-003166",
+              "start_seconds": 19072.2,
+              "clock": "05:17:52",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003166"
+            },
+            {
+              "stable_id": "asr-003201",
+              "start_seconds": 19141.4,
+              "clock": "05:19:01",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003201"
+            },
+            {
+              "stable_id": "asr-003594",
+              "start_seconds": 20725.96,
+              "clock": "05:45:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003594"
+            }
+          ]
+        },
+        {
+          "label": "Agriculture extension and farmer organizations",
+          "text": "Pangilinan welcomed the House plan to advance an agriculture and fisheries commission and cooperative legislation. He sought House action on a bureau of agriculture and fisheries extension services so DA support could reach municipal and farmer level. Suansing said the extension measure was a priority of the House Committee on Appropriations and offered to continue refining it with his team.",
+          "citations": [
+            {
+              "stable_id": "asr-003300",
+              "start_seconds": 19340.7,
+              "clock": "05:22:20",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003300"
+            },
+            {
+              "stable_id": "asr-003429",
+              "start_seconds": 19602.8,
+              "clock": "05:26:42",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003429"
+            }
+          ]
+        },
+        {
+          "label": "Livelihood partnerships and protective services",
+          "text": "Rep. Albert S. Garcia proposed a DSWD Sustainable Livelihood Program (SLP) special provision allowing SLP associations to combine seed capital with counterpart funds from agencies and local governments for approved livelihood assets, subject to rules and guidelines. Yamsuan and Senators Paolo Benigno “Bam” Aquino IV and Erwin T. Tulfo supported the idea. Ejercito deferred adoption of the special provision for review against the DSWD budget and budget regulations, while leaving the agency budget approved. Tulfo said protective services also fund education, travel, medical and medicine assistance; he welcomed the increased allocation in anticipation of calamities and El Niño. Yamsuan attributed three to six months of processing time to staff shortages. Aquino and Tulfo saw the program as a route to independent income for families leaving conditional cash transfers.",
+          "citations": [
+            {
+              "stable_id": "asr-003694",
+              "start_seconds": 22127.65,
+              "clock": "06:08:47",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003694"
+            },
+            {
+              "stable_id": "asr-003696",
+              "start_seconds": 22159.0,
+              "clock": "06:09:19",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003696"
+            },
+            {
+              "stable_id": "asr-003717",
+              "start_seconds": 22321.96,
+              "clock": "06:12:01",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003717"
+            },
+            {
+              "stable_id": "asr-003800",
+              "start_seconds": 22489.18,
+              "clock": "06:14:49",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003800"
+            },
+            {
+              "stable_id": "asr-003802",
+              "start_seconds": 22492.9,
+              "clock": "06:14:52",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003802"
+            },
+            {
+              "stable_id": "asr-003839",
+              "start_seconds": 22785.7,
+              "clock": "06:19:45",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003839"
+            },
+            {
+              "stable_id": "asr-003862",
+              "start_seconds": 22904.62,
+              "clock": "06:21:44",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003862"
+            },
+            {
+              "stable_id": "asr-003869",
+              "start_seconds": 22938.66,
+              "clock": "06:22:18",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003869"
+            },
+            {
+              "stable_id": "asr-003874",
+              "start_seconds": 22964.62,
+              "clock": "06:22:44",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003874"
+            },
+            {
+              "stable_id": "asr-003884",
+              "start_seconds": 23012.76,
+              "clock": "06:23:32",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003884"
+            },
+            {
+              "stable_id": "asr-003889",
+              "start_seconds": 23041.38,
+              "clock": "06:24:01",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003889"
+            }
+          ]
+        },
+        {
+          "label": "Next agenda and temporary suspension",
+          "text": "Senator Bam Aquino suggested taking up social welfare and education before resuming the remaining agencies the next day because members were tired. Ejercito said another venue was being sought. After the social welfare discussion, both panels suspended briefly; they then resumed with the Department of Transportation.",
+          "citations": [
+            {
+              "stable_id": "asr-003614",
+              "start_seconds": 20808.06,
+              "clock": "05:46:48",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003614"
+            },
+            {
+              "stable_id": "asr-003629",
+              "start_seconds": 20844.9,
+              "clock": "05:47:24",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003629"
+            },
+            {
+              "stable_id": "asr-003633",
+              "start_seconds": 20851.38,
+              "clock": "05:47:31",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003633"
+            },
+            {
+              "stable_id": "asr-003900",
+              "start_seconds": 23312.69,
+              "clock": "06:28:32",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003900"
+            },
+            {
+              "stable_id": "asr-003905",
+              "start_seconds": 23322.43,
+              "clock": "06:28:42",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003905"
+            },
+            {
+              "stable_id": "asr-003906",
+              "start_seconds": 23325.61,
+              "clock": "06:28:45",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003906"
+            },
+            {
+              "stable_id": "asr-003923",
+              "start_seconds": 23980.45,
+              "clock": "06:39:40",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003923"
+            },
+            {
+              "stable_id": "asr-003925",
+              "start_seconds": 23992.3,
+              "clock": "06:39:52",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003925"
+            },
+            {
+              "stable_id": "asr-003926",
+              "start_seconds": 23998.4,
+              "clock": "06:39:58",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-003926"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "proc-transportation-proposal-and-public-works",
+      "label": "Transportation proposal and public works",
+      "items": [
+        {
+          "label": "Public access to project documents",
+          "text": "Suansing demonstrated the House transparency portal for HGAB projects. She said a project search would show its BP-202, program of works, certificate of implementability, coordinates and geotagging, and that the House was ready to publish a portal link. The demonstration supported the House account of its documentary review; it did not replace DPWH's later release-stage validation.",
+          "citations": [
+            {
+              "stable_id": "asr-004091",
+              "start_seconds": 26476.0,
+              "clock": "07:21:16",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004091"
+            },
+            {
+              "stable_id": "asr-004094",
+              "start_seconds": 26573.22,
+              "clock": "07:22:53",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004094"
+            },
+            {
+              "stable_id": "asr-004095",
+              "start_seconds": 26604.2,
+              "clock": "07:23:24",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004095"
+            },
+            {
+              "stable_id": "asr-004096",
+              "start_seconds": 26631.06,
+              "clock": "07:23:51",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004096"
+            },
+            {
+              "stable_id": "asr-004128",
+              "start_seconds": 26703.44,
+              "clock": "07:25:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004128"
+            }
+          ]
+        },
+        {
+          "label": "Construction prices and safeguards",
+          "text": "Sen. Francis Kiko Pangilinan asked whether lower unit prices after the prior conference had deterred bids and how DPWH would prevent overpricing. Lopez said some projects had not attracted bids, and a new department order allowed regional offices to use prevailing local market prices. He said materials costs vary by location and described local price comparisons and approval as safeguards.",
+          "citations": [
+            {
+              "stable_id": "asr-004617-split-3",
+              "start_seconds": 29448.14,
+              "clock": "08:10:48",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004617-split-3"
+            },
+            {
+              "stable_id": "asr-004623",
+              "start_seconds": 29512.48,
+              "clock": "08:11:52",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004623"
+            },
+            {
+              "stable_id": "asr-004628",
+              "start_seconds": 29559.78,
+              "clock": "08:12:39",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004628"
+            },
+            {
+              "stable_id": "asr-004629",
+              "start_seconds": 29569.46,
+              "clock": "08:12:49",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004629"
+            },
+            {
+              "stable_id": "asr-004639",
+              "start_seconds": 29632.74,
+              "clock": "08:13:52",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004639"
+            },
+            {
+              "stable_id": "asr-004645",
+              "start_seconds": 29667.28,
+              "clock": "08:14:27",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004645"
+            },
+            {
+              "stable_id": "asr-004648",
+              "start_seconds": 29679.78,
+              "clock": "08:14:39",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004648"
+            }
+          ]
+        },
+        {
+          "label": "Eligibility of local government facilities",
+          "text": "Sen. Erwin T. Tulfo relayed local officials' concern that DPWH restrictions affected municipal and legislative buildings, youth centers and road solar lighting. Lopez linked the rule to local-government funding responsibilities and said DPWH would work with the Department of Budget and Management (DBM) on how to accommodate those projects.",
+          "citations": [
+            {
+              "stable_id": "asr-004680",
+              "start_seconds": 29851.18,
+              "clock": "08:17:31",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004680"
+            },
+            {
+              "stable_id": "asr-004699",
+              "start_seconds": 29890.84,
+              "clock": "08:18:10",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004699"
+            },
+            {
+              "stable_id": "asr-004720",
+              "start_seconds": 29932.48,
+              "clock": "08:18:52",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004720"
+            },
+            {
+              "stable_id": "asr-004743",
+              "start_seconds": 29978.44,
+              "clock": "08:19:38",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004743"
+            },
+            {
+              "stable_id": "asr-004749",
+              "start_seconds": 29991.76,
+              "clock": "08:19:51",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-004749"
+            }
+          ]
+        },
+        {
+          "label": "Return to transportation",
+          "text": "After accepting the DPWH recommendation, Ejercito returned to the deferred DOTr budget. With Transport Secretary Vince Dizon absent, both panels again suspended their rules to hear former transport secretary Lopez on minimum funding for railway and other foreign-assisted projects.",
+          "citations": [
+            {
+              "stable_id": "asr-005352",
+              "start_seconds": 31235.92,
+              "clock": "08:40:35",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005352"
+            },
+            {
+              "stable_id": "asr-005357",
+              "start_seconds": 31266.8,
+              "clock": "08:41:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005357"
+            },
+            {
+              "stable_id": "asr-005365",
+              "start_seconds": 31283.52,
+              "clock": "08:41:23",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005365"
+            },
+            {
+              "stable_id": "asr-005370",
+              "start_seconds": 31294.14,
+              "clock": "08:41:34",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005370"
+            },
+            {
+              "stable_id": "asr-005385",
+              "start_seconds": 31320.14,
+              "clock": "08:42:00",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005385"
+            },
+            {
+              "stable_id": "asr-005391",
+              "start_seconds": 31327.2,
+              "clock": "08:42:07",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005391"
+            },
+            {
+              "stable_id": "asr-005403",
+              "start_seconds": 31343.94,
+              "clock": "08:42:23",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005403"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "proc-revised-transport-budget-and-education",
+      "label": "Revised transport budget and education",
+      "items": [
+        {
+          "label": "Mindanao projects and transport funding scope",
+          "text": "Rep. Rufus B. Rodriguez asked why the identified government counterpart requirements did not cover Mindanao road projects. Lopez explained that the quoted counterpart was tied to existing Japan International Cooperation Agency and Asian Development Bank loan contracts for the rail and other identified projects; the Mindanao entries Rodriguez cited were a different set of foreign assisted works. Ejercito said he hoped to pursue the Mindanao Railway after the North–South Commuter Railway. No Mindanao addition was approved in this exchange.",
+          "citations": [
+            {
+              "stable_id": "asr-005662",
+              "start_seconds": 31924.38,
+              "clock": "08:52:04",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005662"
+            },
+            {
+              "stable_id": "asr-005695",
+              "start_seconds": 31998.66,
+              "clock": "08:53:18",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005695"
+            },
+            {
+              "stable_id": "asr-005701",
+              "start_seconds": 32010.98,
+              "clock": "08:53:30",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005701"
+            },
+            {
+              "stable_id": "asr-005718",
+              "start_seconds": 32046.86,
+              "clock": "08:54:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005718"
+            },
+            {
+              "stable_id": "asr-005726",
+              "start_seconds": 32062.4,
+              "clock": "08:54:22",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005726"
+            },
+            {
+              "stable_id": "asr-005742",
+              "start_seconds": 32095.06,
+              "clock": "08:54:55",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005742"
+            }
+          ]
+        },
+        {
+          "label": "Public transport modernization provision sent for reconciliation",
+          "text": "Rep. Albert S. Garcia proposed a special provision to speed use of Public Transport Modernization Program funds. His draft would permit subsidies for electric and other modern vehicles under several financing arrangements, route planning assistance, local government participation, charging facilities and quarterly public reporting. It would prioritize electric vehicles, allow other low-emission vehicles where terrain or charging access warrants it and support loan restructuring. Sen. Francis Kiko Pangilinan asked how special provisions would be handled. Both panels moved to authorize their chairs and a technical working group to reconcile these provisions after the budget figures. Garcia's detailed text was presented, but no separate vote adopting its terms was recorded here.",
+          "citations": [
+            {
+              "stable_id": "asr-005888",
+              "start_seconds": 32515.9,
+              "clock": "09:01:55",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005888"
+            },
+            {
+              "stable_id": "asr-005892",
+              "start_seconds": 32635.9,
+              "clock": "09:03:55",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005892"
+            },
+            {
+              "stable_id": "asr-005898",
+              "start_seconds": 32815.9,
+              "clock": "09:06:55",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005898"
+            },
+            {
+              "stable_id": "asr-005899",
+              "start_seconds": 32845.9,
+              "clock": "09:07:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005899"
+            },
+            {
+              "stable_id": "asr-005901",
+              "start_seconds": 32905.9,
+              "clock": "09:08:25",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005901"
+            },
+            {
+              "stable_id": "asr-005904-split-3",
+              "start_seconds": 33004.82,
+              "clock": "09:10:04",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005904-split-3"
+            },
+            {
+              "stable_id": "asr-005905-split-2",
+              "start_seconds": 33043.5,
+              "clock": "09:10:43",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005905-split-2"
+            },
+            {
+              "stable_id": "asr-005906-split-2",
+              "start_seconds": 33061.22,
+              "clock": "09:11:01",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005906-split-2"
+            },
+            {
+              "stable_id": "asr-005907-split-2",
+              "start_seconds": 33089.04,
+              "clock": "09:11:29",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005907-split-2"
+            },
+            {
+              "stable_id": "asr-005908-split-6",
+              "start_seconds": 33141.38,
+              "clock": "09:12:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005908-split-6"
+            },
+            {
+              "stable_id": "asr-005909-split-2",
+              "start_seconds": 33154.5,
+              "clock": "09:12:34",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-005909-split-2"
+            }
+          ]
+        },
+        {
+          "label": "Classroom lists, substitutions and public input",
+          "text": "Aquino read proposed DepEd special provisions that would attach master lists of classroom and last mile school sites to the FY 2027 budget, use validated shortages and buildable space to prioritize work, and require public rollout dashboards within 30 days of the law's effectivity with quarterly updates. The last-mile proposal would prioritize fourth- and fifth-class municipalities and sites with severe shortages. DepEd could add or substitute sites when validation or readiness changes, subject to stated criteria and disclosure. Rodriguez asked for a way for parents, local officials and others to suggest priorities. Aquino was open to adding language, while Suansing said she and Ejercito would study whether it belonged in the provision or implementing guidelines. Garin supported the substitution flexibility, citing school sites in her district with soil and land tenure problems. The proposed provisions and public input change were left for the chairs' reconciliation process.",
+          "citations": [
+            {
+              "stable_id": "asr-006175",
+              "start_seconds": 34106.72,
+              "clock": "09:28:26",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006175"
+            },
+            {
+              "stable_id": "asr-006241",
+              "start_seconds": 34333.54,
+              "clock": "09:32:13",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006241"
+            },
+            {
+              "stable_id": "asr-006258",
+              "start_seconds": 34408.6,
+              "clock": "09:33:28",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006258"
+            },
+            {
+              "stable_id": "asr-006265",
+              "start_seconds": 34436.54,
+              "clock": "09:33:56",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006265"
+            },
+            {
+              "stable_id": "asr-006298",
+              "start_seconds": 34515.0,
+              "clock": "09:35:15",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006298"
+            },
+            {
+              "stable_id": "asr-006301",
+              "start_seconds": 34522.54,
+              "clock": "09:35:22",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006301"
+            },
+            {
+              "stable_id": "asr-006304",
+              "start_seconds": 34544.24,
+              "clock": "09:35:44",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006304"
+            },
+            {
+              "stable_id": "asr-006330",
+              "start_seconds": 34601.14,
+              "clock": "09:36:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006330"
+            },
+            {
+              "stable_id": "asr-006331",
+              "start_seconds": 34604.74,
+              "clock": "09:36:44",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006331"
+            },
+            {
+              "stable_id": "asr-006358",
+              "start_seconds": 34660.9,
+              "clock": "09:37:40",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006358"
+            },
+            {
+              "stable_id": "asr-006380",
+              "start_seconds": 34706.9,
+              "clock": "09:38:26",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006380"
+            },
+            {
+              "stable_id": "asr-006385",
+              "start_seconds": 34715.76,
+              "clock": "09:38:35",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006385"
+            },
+            {
+              "stable_id": "asr-006388",
+              "start_seconds": 34723.56,
+              "clock": "09:38:43",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006388"
+            },
+            {
+              "stable_id": "asr-006398",
+              "start_seconds": 34742.74,
+              "clock": "09:39:02",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006398"
+            },
+            {
+              "stable_id": "asr-006399",
+              "start_seconds": 34744.76,
+              "clock": "09:39:04",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006399"
+            },
+            {
+              "stable_id": "asr-006434",
+              "start_seconds": 34808.06,
+              "clock": "09:40:08",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006434"
+            },
+            {
+              "stable_id": "asr-006439",
+              "start_seconds": 34821.7,
+              "clock": "09:40:21",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006439"
+            },
+            {
+              "stable_id": "asr-006461",
+              "start_seconds": 34862.52,
+              "clock": "09:41:02",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006461"
+            },
+            {
+              "stable_id": "asr-006473",
+              "start_seconds": 34884.92,
+              "clock": "09:41:24",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006473"
+            },
+            {
+              "stable_id": "asr-006479",
+              "start_seconds": 34916.5,
+              "clock": "09:41:56",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006479"
+            },
+            {
+              "stable_id": "asr-006487",
+              "start_seconds": 34958.08,
+              "clock": "09:42:38",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006487"
+            },
+            {
+              "stable_id": "asr-006490",
+              "start_seconds": 34961.9,
+              "clock": "09:42:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006490"
+            },
+            {
+              "stable_id": "asr-006502-split-2",
+              "start_seconds": 34986.65,
+              "clock": "09:43:06",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006502-split-2"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "key": "proc-irrigation-special-funds-judiciary-and-closing-motions",
+      "label": "Irrigation, special funds, judiciary and closing motions",
+      "items": [
+        {
+          "label": "Irrigation project transparency",
+          "text": "Pangilinan said the panels would again introduce an NIA transparency-portal special provision requiring project scope, works programs and validation reports to be uploaded. He credited civil society organizations with cross-checking irrigation projects and said they remained committed to monitoring NIA and farm-to-market roads.",
+          "citations": [
+            {
+              "stable_id": "asr-006672",
+              "start_seconds": 35912.34,
+              "clock": "09:58:32",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006672"
+            },
+            {
+              "stable_id": "asr-006673",
+              "start_seconds": 35913.42,
+              "clock": "09:58:33",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006673"
+            },
+            {
+              "stable_id": "asr-006674",
+              "start_seconds": 35922.4,
+              "clock": "09:58:42",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006674"
+            },
+            {
+              "stable_id": "asr-006681",
+              "start_seconds": 35974.86,
+              "clock": "09:59:34",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006681"
+            },
+            {
+              "stable_id": "asr-006687",
+              "start_seconds": 36004.72,
+              "clock": "10:00:04",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006687"
+            },
+            {
+              "stable_id": "asr-006690",
+              "start_seconds": 36011.4,
+              "clock": "10:00:11",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006690"
+            }
+          ]
+        },
+        {
+          "label": "Reconciliation authority and suspension",
+          "text": "The Senate approved Senator Risa Hontiveros’s motion authorizing the two committee chairs to reconcile general and special provisions, subject to bicameral members’ review and approval; the House approved Rep. Albert S. Garcia’s corresponding motion. Both panels also approved motions by Pangilinan and Rep. Kristine Singson-Meehan for their technical staff to write the reconciled appropriations for member review and approval. The Senate approved Senator Erwin T. Tulfo’s motion allowing technical staff to make editorial and consequential corrections, and the House approved Rep. Romeo S. Momo Sr.’s parallel motion. Ejercito and Suansing then suspended the meeting, with Suansing placing the time at 3:27 a.m.",
+          "citations": [
+            {
+              "stable_id": "asr-006975",
+              "start_seconds": 37757.3,
+              "clock": "10:29:17",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006975"
+            },
+            {
+              "stable_id": "asr-006976",
+              "start_seconds": 37758.02,
+              "clock": "10:29:18",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006976"
+            },
+            {
+              "stable_id": "asr-006979",
+              "start_seconds": 37792.22,
+              "clock": "10:29:52",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006979"
+            },
+            {
+              "stable_id": "asr-006984",
+              "start_seconds": 37803.74,
+              "clock": "10:30:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-006984"
+            },
+            {
+              "stable_id": "asr-007001",
+              "start_seconds": 37838.72,
+              "clock": "10:30:38",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-007001"
+            },
+            {
+              "stable_id": "asr-007004",
+              "start_seconds": 37844.26,
+              "clock": "10:30:44",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-007004"
+            },
+            {
+              "stable_id": "asr-007019",
+              "start_seconds": 37872.96,
+              "clock": "10:31:12",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-007019"
+            },
+            {
+              "stable_id": "asr-007024",
+              "start_seconds": 37887.14,
+              "clock": "10:31:27",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-007024"
+            },
+            {
+              "stable_id": "asr-007043",
+              "start_seconds": 37922.94,
+              "clock": "10:32:02",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-007043"
+            },
+            {
+              "stable_id": "asr-007044",
+              "start_seconds": 37923.82,
+              "clock": "10:32:03",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-007044"
+            },
+            {
+              "stable_id": "asr-007048",
+              "start_seconds": 37934.18,
+              "clock": "10:32:14",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-007048"
+            },
+            {
+              "stable_id": "asr-007057-split-5",
+              "start_seconds": 37961.79,
+              "clock": "10:32:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-007057-split-5"
+            },
+            {
+              "stable_id": "asr-007059",
+              "start_seconds": 37971.48,
+              "clock": "10:32:51",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-007059"
+            },
+            {
+              "stable_id": "asr-007070",
+              "start_seconds": 38007.28,
+              "clock": "10:33:27",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-007070"
+            },
+            {
+              "stable_id": "asr-007071",
+              "start_seconds": 38013.18,
+              "clock": "10:33:33",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-007071"
+            },
+            {
+              "stable_id": "asr-007073",
+              "start_seconds": 38021.74,
+              "clock": "10:33:41",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-007073"
+            },
+            {
+              "stable_id": "asr-007074",
+              "start_seconds": 38034.38,
+              "clock": "10:33:54",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-007074"
+            },
+            {
+              "stable_id": "asr-007076",
+              "start_seconds": 38037.14,
+              "clock": "10:33:57",
+              "transcript_url": "https://tordecilla.github.io/budget-hearings-2026/records/117/#asr-007076"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
